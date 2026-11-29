@@ -1,6 +1,6 @@
 {
  "week": "2026-W48",
- "generated_at": "2026-11-28T20:41:21+00:00",
+ "generated_at": "2026-11-29T01:46:59+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -171,7 +171,7 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.326,
+   "divergence": 0.327,
    "category": "politique",
    "terms_left": [
     "projet réforme",
@@ -201,12 +201,12 @@
    },
    "blindspot_score": 0.222,
    "blindspot_for": null,
-   "divergence": 0.229,
+   "divergence": 0.234,
    "category": "politique",
    "terms_left": [
     "edouard",
     "edouard philippe",
-    "droite"
+    "extrême"
    ],
    "terms_right": [
     "édouard",
@@ -397,7 +397,7 @@
   {
    "title": "Élections législatives en Espagne : que donnent les derniers sondages ?",
    "url": "https://www.franceinfo.fr/monde/espagne/comment-le-premier-ministre-espagnol-pedro-sanchez-affaibli-sur-la-scene-interieure-a-su-faire-de-la-politique-etrangere-un-point-fort_8284973.html",
-   "n_members": 90,
+   "n_members": 91,
    "n_sources": 29,
    "counts": {
     "left": 10,
@@ -501,12 +501,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.617,
+   "divergence": 0.619,
    "category": "international",
    "terms_left": [
-    "déployer",
+    "orbite",
     "million",
-    "orbite"
+    "jusqu"
    ],
    "terms_right": [
     "musk",
@@ -547,7 +547,7 @@
   {
    "title": "Affaire Bardella : de nouveaux écrits antisémites révélés par « Le Monde » et Mediapart",
    "url": "https://www.lemonde.fr/politique/article/2026/11/26/messages-antisemites-de-jordan-bardella-les-19-preuves-que-le-president-du-rn-est-bien-l-auteur-des-propos-incrimines-sur-messenger_6815482_823448.html",
-   "n_members": 80,
+   "n_members": 81,
    "n_sources": 27,
    "counts": {
     "left": 8,
@@ -561,7 +561,7 @@
    },
    "blindspot_score": -0.067,
    "blindspot_for": null,
-   "divergence": 0.243,
+   "divergence": 0.244,
    "category": "politique",
    "terms_left": [
     "antisémites jordan",
@@ -665,9 +665,39 @@
    ]
   },
   {
+   "title": "Nouvelle journée de mobilisation samedi, contre les violences faites aux femmes",
+   "url": "https://www.nicematin.com/societe/30-des-salariees-y-ont-deja-ete-harcelees-ou-agressees-sexuellement-les-syndicats-veulent-une-lutte-renforcee-contre-les-violences-sexuelles-sur-le-lieu-de-travail-10767518",
+   "n_members": 66,
+   "n_sources": 26,
+   "counts": {
+    "left": 7,
+    "centre": 12,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 9,
+    "opinion": 4
+   },
+   "blindspot_score": 0.0,
+   "blindspot_for": null,
+   "divergence": 0.644,
+   "category": "société",
+   "terms_left": [
+    "mouvement",
+    "grève",
+    "femmes victimes"
+   ],
+   "terms_right": [
+    "manifestations",
+    "mobilisation",
+    "personnes"
+   ]
+  },
+  {
    "title": "Recul du PIB : la France est en légère récession depuis le deuxième trimestre",
    "url": "https://www.lemonde.fr/argent/article/2026/11/24/les-epargnants-ont-retire-pres-de-10-milliards-d-euros-de-leurs-livret-a-depuis-janvier-un-record-depuis-dix-ans_6814708_1657007.html",
-   "n_members": 54,
+   "n_members": 55,
    "n_sources": 26,
    "counts": {
     "left": 4,
@@ -681,12 +711,12 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.541,
+   "divergence": 0.533,
    "category": "économie",
    "terms_left": [
     "ans",
     "pays",
-    "annonce"
+    "trimestres"
    ],
    "terms_right": [
     "prix",
@@ -741,7 +771,7 @@
    },
    "blindspot_score": 0.571,
    "blindspot_for": null,
-   "divergence": 0.646,
+   "divergence": 0.647,
    "category": "politique",
    "terms_left": [
     "compromis",
@@ -752,36 +782,6 @@
     "français",
     "rn",
     "faut"
-   ]
-  },
-  {
-   "title": "Nouvelle journée de mobilisation samedi, contre les violences faites aux femmes",
-   "url": "https://www.nicematin.com/societe/30-des-salariees-y-ont-deja-ete-harcelees-ou-agressees-sexuellement-les-syndicats-veulent-une-lutte-renforcee-contre-les-violences-sexuelles-sur-le-lieu-de-travail-10767518",
-   "n_members": 64,
-   "n_sources": 25,
-   "counts": {
-    "left": 7,
-    "centre": 12,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 8,
-    "opinion": 4
-   },
-   "blindspot_score": -0.077,
-   "blindspot_for": null,
-   "divergence": 0.652,
-   "category": "société",
-   "terms_left": [
-    "mouvement",
-    "grève",
-    "femmes victimes"
-   ],
-   "terms_right": [
-    "personnes",
-    "mobilisation",
-    "sexistes sexuelles"
    ]
   },
   {
@@ -831,17 +831,17 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.772,
+   "divergence": 0.771,
    "category": "économie",
    "terms_left": [
+    "affaire",
     "chine",
-    "affaire nvidia",
-    "affaire"
+    "affaire nvidia"
    ],
    "terms_right": [
     "euros",
     "millions",
-    "prix"
+    "billet euros"
    ]
   },
   {
@@ -1077,9 +1077,39 @@
    ]
   },
   {
+   "title": "Des policiers manifestent leur colère devant les commissariats en France : « On veut que notre travail soit reconnu »",
+   "url": "https://www.nouvelobs.com/economie/20261118.OBS120220/gabriel-zucman-la-concentration-des-richesses-est-telle-que-ces-milliardaires-menacent-nos-democraties.html",
+   "n_members": 59,
+   "n_sources": 24,
+   "counts": {
+    "left": 7,
+    "centre": 11,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": -0.077,
+   "blindspot_for": null,
+   "divergence": 0.738,
+   "category": "économie",
+   "terms_left": [
+    "ultrariches",
+    "paris",
+    "sommet"
+   ],
+   "terms_right": [
+    "policiers",
+    "taxe",
+    "france"
+   ]
+  },
+  {
    "title": "Trump dit souhaiter que Poutine \"mette fin à toute agression militaire\" en Europe",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/bruno-colmant-academie-royale-de-belgique-comment-se-defendre-des-droits-de-douane-americains-26-11_EN-202611260312.html",
-   "n_members": 57,
+   "n_members": 59,
    "n_sources": 24,
    "counts": {
     "left": 4,
@@ -1093,7 +1123,7 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.417,
+   "divergence": 0.434,
    "category": "international",
    "terms_left": [
     "guerre commerciale",
@@ -1101,9 +1131,9 @@
     "commerciale"
    ],
    "terms_right": [
+    "poutine",
     "président",
-    "europe",
-    "poutine"
+    "fin"
    ]
   },
   {
@@ -1153,7 +1183,7 @@
    },
    "blindspot_score": 0.8,
    "blindspot_for": "gauche",
-   "divergence": 0.652,
+   "divergence": 0.654,
    "category": "politique",
    "terms_left": [
     "edouard",
@@ -1164,36 +1194,6 @@
     "lisnard",
     "david lisnard",
     "david"
-   ]
-  },
-  {
-   "title": "Scènes de violences à Marseille : les images des affrontements entre supporters lors du match OM-Levski Sofia",
-   "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/l-om-se-relance-en-ligue-europa-grace-a-sa-victoire-sur-le-levski-sofia_8302011.html",
-   "n_members": 75,
-   "n_sources": 23,
-   "counts": {
-    "left": 4,
-    "centre": 13,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": 0.2,
-   "blindspot_for": null,
-   "divergence": 0.439,
-   "category": "sport",
-   "terms_left": [
-    "olympique",
-    "olympique marseille",
-    "nazi"
-   ],
-   "terms_right": [
-    "om",
-    "supporters",
-    "vélodrome"
    ]
   }
  ]
