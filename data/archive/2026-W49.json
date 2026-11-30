@@ -1,13 +1,43 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-11-30T09:16:25+00:00",
+ "generated_at": "2026-11-30T22:48:01+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
-   "title": "Espagne : la droite en tête, en passe d'obtenir la majorité absolue avec l'extrême droite",
+   "title": "Scandale Nvidia : menace sur la sécurité nationale, futur de l'IA... Ce qu'il faut savoir avant l'audition de Jensen Huang devant le Congrès américain",
+   "url": "https://www.lemonde.fr/international/article/2026/11/08/jensen-huang-le-patron-de-nvidia-soupconne-aux-etats-unis-d-avoir-ete-espionne-par-une-entrepreneuse-chinoise-dans-le-cadre-d-une-relation-sentimentale_6808394_3210.html",
+   "n_members": 353,
+   "n_sources": 36,
+   "counts": {
+    "left": 7,
+    "centre": 17,
+    "right": 12
+   },
+   "style_counts": {
+    "factuel": 18,
+    "mixte": 13,
+    "opinion": 5
+   },
+   "blindspot_score": 0.263,
+   "blindspot_for": null,
+   "divergence": 0.144,
+   "category": "international",
+   "terms_left": [
+    "espionnage",
+    "chute jensen",
+    "chute"
+   ],
+   "terms_right": [
+    "américain",
+    "nvidia jensen",
+    "géant"
+   ]
+  },
+  {
+   "title": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
    "url": "https://www.franceinfo.fr/monde/espagne/comment-le-premier-ministre-espagnol-pedro-sanchez-affaibli-sur-la-scene-interieure-a-su-faire-de-la-politique-etrangere-un-point-fort_8284973.html",
-   "n_members": 167,
+   "n_members": 205,
    "n_sources": 36,
    "counts": {
     "left": 10,
@@ -21,17 +51,17 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.24,
+   "divergence": 0.208,
    "category": "international",
    "terms_left": [
-    "droite extrême",
     "gauche",
-    "droite"
+    "droite extrême",
+    "extrême"
    ],
    "terms_right": [
-    "ministre",
+    "alberto",
     "majorité",
-    "soutien"
+    "droites"
    ]
   },
   {
@@ -51,7 +81,7 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.329,
+   "divergence": 0.33,
    "category": "politique",
    "terms_left": [
     "réforme retraites",
@@ -62,6 +92,66 @@
     "départ",
     "retraite",
     "âge"
+   ]
+  },
+  {
+   "title": "Il bouscule le jeu politique bien huilé : David Lisnard, un espoir pour la droite",
+   "url": "https://www.cnews.fr/france/2026-11-01/presidentielle-2027-edouard-philippe-refuse-de-participer-une-primaire-pour",
+   "n_members": 302,
+   "n_sources": 33,
+   "counts": {
+    "left": 7,
+    "centre": 15,
+    "right": 11
+   },
+   "style_counts": {
+    "factuel": 17,
+    "mixte": 10,
+    "opinion": 6
+   },
+   "blindspot_score": 0.222,
+   "blindspot_for": null,
+   "divergence": 0.236,
+   "category": "politique",
+   "terms_left": [
+    "edouard",
+    "edouard philippe",
+    "présidentielle edouard"
+   ],
+   "terms_right": [
+    "édouard philippe",
+    "édouard",
+    "présidentielle"
+   ]
+  },
+  {
+   "title": "Affaire libyenne : condamné en appel à 5 ans de prison ferme, Nicolas Sarkozy donne rendez-vous en cassation",
+   "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/24/fausse-retractation-de-takieddine-nicolas-sarkozy-et-carla-bruni-renvoyes-en-proces",
+   "n_members": 113,
+   "n_sources": 31,
+   "counts": {
+    "left": 7,
+    "centre": 15,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 11,
+    "opinion": 4
+   },
+   "blindspot_score": 0.125,
+   "blindspot_for": null,
+   "divergence": 0.236,
+   "category": "politique",
+   "terms_left": [
+    "takieddine",
+    "carla",
+    "bruni"
+   ],
+   "terms_right": [
+    "coupable",
+    "coupable association",
+    "reconnu"
    ]
   },
   {
@@ -81,12 +171,12 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.834,
+   "divergence": 0.824,
    "category": "économie",
    "terms_left": [
-    "robots tueurs",
+    "robots",
     "tueurs",
-    "robots"
+    "robots tueurs"
    ],
    "terms_right": [
     "france",
@@ -111,17 +201,17 @@
    },
    "blindspot_score": 0.412,
    "blindspot_for": null,
-   "divergence": 0.415,
+   "divergence": 0.429,
    "category": "économie",
    "terms_left": [
     "entrée",
-    "inquiète",
-    "prochains"
+    "entrée récession",
+    "inévitable prix"
    ],
    "terms_right": [
-    "france",
     "dette",
-    "inflation alimentaire"
+    "perspective",
+    "négative"
    ]
   },
   {
@@ -143,15 +233,37 @@
    "blindspot_for": null,
    "divergence": 0.546,
    "category": "économie",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
+   "title": "Procès d'Émilie König : 17 ans de réclusion criminelle requis, le verdict attendu ce lundi soir",
+   "url": "https://www.nouvelobs.com/justice/20261124.OBS120398/emilie-konig-comment-une-jeune-bretonne-a-bascule-dans-le-djihadisme-international.html",
+   "n_members": 88,
+   "n_sources": 25,
+   "counts": {
+    "left": 5,
+    "centre": 13,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.167,
+   "blindspot_for": null,
+   "divergence": 0.483,
+   "category": "faits-divers",
    "terms_left": [
-    "ans",
-    "trimestres",
-    "reculé"
+    "emilie",
+    "emilie könig",
+    "passé"
    ],
    "terms_right": [
-    "présidentielle",
-    "mois",
-    "année"
+    "criminelle",
+    "émilie könig",
+    "émilie"
    ]
   },
   {
@@ -171,7 +283,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.709,
+   "divergence": 0.707,
    "category": "société",
    "terms_left": [
     "noustoutes",
@@ -181,13 +293,43 @@
    "terms_right": [
     "marseille",
     "france",
-    "benoît payan"
+    "payan"
+   ]
+  },
+  {
+   "title": "Affrontements en marge d'un banquet du Canon français à Biarritz, plusieurs blessés, dont des policiers",
+   "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
+   "n_members": 106,
+   "n_sources": 24,
+   "counts": {
+    "left": 5,
+    "centre": 10,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 7,
+    "opinion": 5
+   },
+   "blindspot_score": 0.286,
+   "blindspot_for": null,
+   "divergence": 0.361,
+   "category": "société",
+   "terms_left": [
+    "stérin",
+    "milliardaire",
+    "basque"
+   ],
+   "terms_right": [
+    "violences",
+    "blessés",
+    "policiers"
    ]
   },
   {
    "title": "«Je n'ai jamais commencé un combat pour ne pas le finir» : Teddy Riner maintient sa candidature à la présidentielle",
    "url": "https://www.nicematin.com/societe/politique/c-est-de-la-posture-david-lisnard-juge-etrange-l-idee-d-emmanuel-macron-a-propos-d-une-regle-d-or-budgetaire-10767491",
-   "n_members": 90,
+   "n_members": 93,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -201,23 +343,23 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.493,
+   "divergence": 0.485,
    "category": "politique",
    "terms_left": [
     "jours",
-    "nicolas",
-    "dupont-aignan"
+    "guerre teddy",
+    "aide"
    ],
    "terms_right": [
+    "propos",
     "riner",
-    "teddy riner",
-    "teddy"
+    "teddy riner"
    ]
   },
   {
    "title": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne «jamais» se poser en «victimes»",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/23/presidentielle-2027-le-mouvement-generation-s-s-engage-dans-la-campagne-de-jean-luc-melenchon_6814385_6205049.html",
-   "n_members": 68,
+   "n_members": 69,
    "n_sources": 24,
    "counts": {
     "left": 4,
@@ -231,12 +373,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.527,
+   "divergence": 0.543,
    "category": "politique",
    "terms_left": [
-    "droite",
-    "extrême",
-    "extrême droite"
+    "france",
+    "macron",
+    "présidentielle marine"
    ],
    "terms_right": [
     "rn",
@@ -245,9 +387,9 @@
    ]
   },
   {
-   "title": "Présidentielle 2027 : une dizaine de sénateurs LR pourraient prochainement soutenir David Lisnard",
+   "title": "Présidentielle 2027 : David Lisnard monte à 18% d'intentions de vote s'il est candidat unique à droite",
    "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 56,
+   "n_members": 58,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -267,9 +409,9 @@
    "terms_right": []
   },
   {
-   "title": "Présidentielle 2027 : Édouard Philippe chute à 8% et se fait doubler par David Lisnard, troisième",
+   "title": "DIRECT. Présidentielle 2027: Gérard Larcher réunit ce lundi soir les candidats de la droite et du centre pour trancher sur le mode de départage",
    "url": "https://www.nicematin.com/societe/politique/les-electeurs-du-rn-vont-voter-pour-une-socialiste-eric-zemmour-sans-filtre-face-aux-lecteurs-de-var-matin-et-nice-matin-10765012",
-   "n_members": 124,
+   "n_members": 134,
    "n_sources": 23,
    "counts": {
     "left": 1,
@@ -283,12 +425,12 @@
    },
    "blindspot_score": 0.8,
    "blindspot_for": "gauche",
-   "divergence": 0.66,
+   "divergence": 0.61,
    "category": "politique",
    "terms_left": [
+    "réunion",
     "edouard",
-    "edouard philippe",
-    "face"
+    "edouard philippe"
    ],
    "terms_right": [
     "lisnard",
@@ -297,9 +439,39 @@
    ]
   },
   {
-   "title": "Scènes de violences à Marseille : les images des affrontements entre supporters lors du match OM-Levski Sofia",
+   "title": "Un soutien à l'Ukraine en péril: Giorgia Meloni avertit Volodymyr Zelensky après l'attaque contre des navires russes en Libye",
+   "url": "https://www.franceinfo.fr/monde/russie/la-finlande-soupconne-un-helicoptere-russe-d-avoir-viole-son-espace-aerien_8293799.html",
+   "n_members": 107,
+   "n_sources": 23,
+   "counts": {
+    "left": 4,
+    "centre": 13,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 5,
+    "opinion": 2
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.401,
+   "category": "international",
+   "terms_left": [
+    "direct",
+    "direct guerre",
+    "guerre"
+   ],
+   "terms_right": [
+    "russie",
+    "europe",
+    "coup"
+   ]
+  },
+  {
+   "title": "Ligue Europa : après les violences de jeudi, le prochain match de l'OM se jouera à huis clos",
    "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/l-om-se-relance-en-ligue-europa-grace-a-sa-victoire-sur-le-levski-sofia_8302011.html",
-   "n_members": 76,
+   "n_members": 82,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -313,23 +485,23 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.485,
+   "divergence": 0.482,
    "category": "sport",
    "terms_left": [
-    "club bulgare",
-    "club",
-    "nazis"
+    "nazis",
+    "saluts nazis",
+    "saluts"
    ],
    "terms_right": [
-    "vélodrome",
-    "ligue",
-    "ligue europa"
+    "incidents",
+    "levski sofia",
+    "levski"
    ]
   },
   {
-   "title": "Procès de jihadistes en Irak : Adrien Guihal, Thomas Collange... Sept nouveaux Français condamnés à perpétuité",
+   "title": "Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Adrien Guihal",
    "url": "https://www.sudouest.fr/justice/feminicide-de-chahinez-daoud-c-est-mon-corps-qui-a-fait-ca-se-defend-mounir-boutaa-devant-la-cour-d-assises-d-appel-31653070.php",
-   "n_members": 67,
+   "n_members": 69,
    "n_sources": 23,
    "counts": {
     "left": 3,
@@ -343,137 +515,17 @@
    },
    "blindspot_score": 0.4,
    "blindspot_for": null,
-   "divergence": 0.334,
+   "divergence": 0.292,
    "category": "international",
    "terms_left": [
     "prison",
-    "prison perpétuité",
-    "appel perpétuité"
+    "condamné appel",
+    "prison perpétuité"
    ],
    "terms_right": [
-    "cour",
-    "ex-mari chahinez",
-    "daoud brûlée"
-   ]
-  },
-  {
-   "title": "Procès libyen : Nicolas Sarkozy peut-il retourner en prison s'il est condamné en appel ?",
-   "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/24/fausse-retractation-de-takieddine-nicolas-sarkozy-et-carla-bruni-renvoyes-en-proces",
-   "n_members": 52,
-   "n_sources": 23,
-   "counts": {
-    "left": 6,
-    "centre": 13,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": -0.2,
-   "blindspot_for": null,
-   "divergence": 0.288,
-   "category": "société",
-   "terms_left": [
-    "affaire",
-    "takieddine",
-    "fausse rétractation"
-   ],
-   "terms_right": [
-    "retourner",
-    "retourner prison",
-    "campagne"
-   ]
-  },
-  {
-   "title": "Un soutien à l'Ukraine en péril: Giorgia Meloni avertit Volodymyr Zelensky après l'attaque contre des navires russes en Libye",
-   "url": "https://www.franceinfo.fr/monde/russie/la-finlande-soupconne-un-helicoptere-russe-d-avoir-viole-son-espace-aerien_8293799.html",
-   "n_members": 106,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 13,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 5,
-    "opinion": 1
-   },
-   "blindspot_score": 0.111,
-   "blindspot_for": null,
-   "divergence": 0.411,
-   "category": "international",
-   "terms_left": [
-    "direct guerre",
-    "direct",
-    "guerre"
-   ],
-   "terms_right": [
-    "russie",
-    "europe",
-    "sait"
-   ]
-  },
-  {
-   "title": "Affrontements en marge d'un banquet du Canon français à Biarritz, plusieurs blessés, dont des policiers",
-   "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
-   "n_members": 88,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 9,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 6,
-    "opinion": 5
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.398,
-   "category": "société",
-   "terms_left": [
-    "milliardaire",
-    "stérin",
-    "pierre-édouard"
-   ],
-   "terms_right": [
-    "blessés",
-    "violences",
-    "policiers"
-   ]
-  },
-  {
-   "title": "Au procès d'Émilie König, les experts s'interrogent sur son rapport actuel à l'idéologie islamiste",
-   "url": "https://www.nouvelobs.com/justice/20261124.OBS120398/emilie-konig-comment-une-jeune-bretonne-a-bascule-dans-le-djihadisme-international.html",
-   "n_members": 70,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 12,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": 0.2,
-   "blindspot_for": null,
-   "divergence": 0.449,
-   "category": "faits-divers",
-   "terms_left": [
-    "devenue",
-    "djihad",
-    "france"
-   ],
-   "terms_right": [
-    "émilie könig",
-    "émilie",
-    "devant"
+    "nice",
+    "jihadistes",
+    "attentat"
    ]
   },
   {
@@ -493,7 +545,7 @@
    },
    "blindspot_score": -0.2,
    "blindspot_for": null,
-   "divergence": 0.69,
+   "divergence": 0.691,
    "category": "international",
    "terms_left": [
     "parti",
@@ -523,7 +575,7 @@
    },
    "blindspot_score": -0.111,
    "blindspot_for": null,
-   "divergence": 0.528,
+   "divergence": 0.527,
    "category": "société",
    "terms_left": [
     "guadeloupe",
@@ -537,9 +589,9 @@
    ]
   },
   {
-   "title": "Rugby: la France gagne son combat face à l’Afrique du Sud et remporte le premier Championnat des nations",
+   "title": "Rugby : le XV de France remporte le Championnat des nations au terme d'une finale folle contre l'Afrique du Sud (40-34)",
    "url": "https://www.20minutes.fr/sport/rugby/4265169-20261125-france-afrique-sud-nuit-sport-rassie-erasmus-genie-provocateur-service-springboks",
-   "n_members": 64,
+   "n_members": 72,
    "n_sources": 21,
    "counts": {
     "left": 2,
@@ -553,17 +605,47 @@
    },
    "blindspot_score": 0.556,
    "blindspot_for": null,
-   "divergence": 0.483,
+   "divergence": 0.498,
    "category": "sport",
    "terms_left": [
     "springboks",
-    "stade",
-    "twickenham"
+    "twickenham",
+    "stade"
    ],
    "terms_right": [
     "xv",
-    "championnat nations",
-    "championnat"
+    "xv france",
+    "afrique"
+   ]
+  },
+  {
+   "title": "Le Rassemblement national face aux affaires",
+   "url": "https://www.leparisien.fr/elections/presidentielle/il-y-a-30-ans-dans-un-climat-tout-a-fait-different-la-deputee-rn-laure-lavalette-accusee-davoir-cautionne-des-ecrits-antisemites-19-11-2026-UBPF7LYVAFCNZNTEJP5UK2JQBM.php",
+   "n_members": 65,
+   "n_sources": 21,
+   "counts": {
+    "left": 7,
+    "centre": 9,
+    "right": 5
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 9,
+    "opinion": 1
+   },
+   "blindspot_score": -0.167,
+   "blindspot_for": null,
+   "divergence": 0.414,
+   "category": "politique",
+   "terms_left": [
+    "marine pen",
+    "marine",
+    "journalistes"
+   ],
+   "terms_right": [
+    "bardella",
+    "jordan",
+    "jordan bardella"
    ]
   },
   {
@@ -583,23 +665,23 @@
    },
    "blindspot_score": -0.2,
    "blindspot_for": null,
-   "divergence": 0.682,
+   "divergence": 0.683,
    "category": "international",
    "terms_left": [
     "scandale",
-    "baltique",
-    "triche"
+    "ukrainienne",
+    "baltique"
    ],
    "terms_right": [
+    "drones ukrainiens",
     "moscou",
-    "monde",
     "ukrainiens"
    ]
   },
   {
    "title": "Convention jeunes du RN à Paris : plusieurs blessés et des interpellations lors de heurts",
    "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261124-france-la-mairie-de-paris-lance-une-campagne-contre-le-masculinisme",
-   "n_members": 32,
+   "n_members": 33,
    "n_sources": 21,
    "counts": {
     "left": 5,
@@ -613,7 +695,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.574,
+   "divergence": 0.589,
    "category": "société",
    "terms_left": [
     "campement",
@@ -621,15 +703,15 @@
     "police"
    ],
    "terms_right": [
-    "mairie",
+    "qu",
     "philippe",
-    "dénonce"
+    "dit"
    ]
   },
   {
    "title": "Deux syndicats d'Aéroports de Paris appellent à la grève le premier week-end des vacances de Noël",
    "url": "https://www.franceinfo.fr/economie/greve/l-encaissement-de-plus-d-un-million-de-cheques-bloque-a-cause-d-une-greve-d-agents-des-finances-publiques-a-rennes_8296731.html",
-   "n_members": 60,
+   "n_members": 68,
    "n_sources": 20,
    "counts": {
     "left": 5,
@@ -643,12 +725,12 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.678,
+   "divergence": 0.628,
    "category": "société",
    "terms_left": [
+    "salaires",
     "groupe",
-    "augmenter",
-    "agents"
+    "trafic"
    ],
    "terms_right": [
     "aéroports",
@@ -657,9 +739,39 @@
    ]
   },
   {
+   "title": "Viols et agressions sexuelles dans une école catholique à Bordeaux : un ex-instituteur jugé à partir de ce lundi",
+   "url": "https://www.ladepeche.fr/2026/11/21/vous-etes-filme-monsieur-a-toulouse-un-policier-a-t-il-vole-le-velo-dune-femme-dans-la-rue-lors-dune-manifestation-13664480.php",
+   "n_members": 53,
+   "n_sources": 20,
+   "counts": {
+    "left": 4,
+    "centre": 13,
+    "right": 3
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 5,
+    "opinion": 2
+   },
+   "blindspot_score": -0.143,
+   "blindspot_for": null,
+   "divergence": 0.76,
+   "category": "société",
+   "terms_left": [
+    "ancien",
+    "violences",
+    "rodrigo duterte"
+   ],
+   "terms_right": [
+    "bordeaux",
+    "ans",
+    "poursuivi"
+   ]
+  },
+  {
    "title": "Les Beach Boys en deuil : mort de Mike Love, le chanteur du groupe californien culte avait 85 ans",
    "url": "https://www.cnews.fr/culture/2026-11-29/deces-85-ans-de-mike-love-cofondateur-des-beach-boys-1963032",
-   "n_members": 24,
+   "n_members": 25,
    "n_sources": 20,
    "counts": {
     "left": 5,
@@ -673,12 +785,12 @@
    },
    "blindspot_score": -0.111,
    "blindspot_for": null,
-   "divergence": 0.449,
+   "divergence": 0.423,
    "category": "culture",
    "terms_left": [
     "mort mike",
     "mort",
-    "wilson"
+    "love"
    ],
    "terms_right": [
     "âge ans",
@@ -687,9 +799,39 @@
    ]
   },
   {
+   "title": "France: l'eurodéputée Rima Hassan condamnée à six de mois de prison avec sursis pour apologie du terrorisme",
+   "url": "https://www.liberation.fr/societe/police-justice/apologie-du-terrorisme-leurodeputee-lfi-rima-hassan-attend-son-jugement-ce-lundi-20261130_LFWYVSOWCRDEHNJKYNZSWJSBTU/",
+   "n_members": 21,
+   "n_sources": 20,
+   "counts": {
+    "left": 5,
+    "centre": 9,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 8,
+    "mixte": 7,
+    "opinion": 5
+   },
+   "blindspot_score": 0.091,
+   "blindspot_for": null,
+   "divergence": 0.253,
+   "category": "société",
+   "terms_left": [
+    "japonais",
+    "condamnée",
+    "appel"
+   ],
+   "terms_right": [
+    "rima hassan",
+    "rima",
+    "hassan"
+   ]
+  },
+  {
    "title": "\"C'est contre mes convictions\" : à cause des blocages, des parents font le choix d'inscrire leur enfant dans le privé",
    "url": "https://www.nicematin.com/societe/education/on-vit-ce-qu-on-a-connu-lors-du-covid-leur-campus-de-nice-bloque-depuis-plusieurs-semaines-etudiants-et-enseignants-de-carlone-s-organisent-10757424",
-   "n_members": 60,
+   "n_members": 61,
    "n_sources": 19,
    "counts": {
     "left": 6,
@@ -703,12 +845,12 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.82,
+   "divergence": 0.822,
    "category": "société",
    "terms_left": [
-    "mouvement",
     "face",
-    "approche"
+    "mouvement",
+    "choix"
    ],
    "terms_right": [
     "français",
@@ -733,7 +875,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.696,
+   "divergence": 0.698,
    "category": "faits-divers",
    "terms_left": [
     "entrée",
@@ -743,13 +885,43 @@
    "terms_right": [
     "ans",
     "homme",
-    "meurtre"
+    "victime"
+   ]
+  },
+  {
+   "title": "Budget de l’UE : le sommet chaotique de Bruxelles laisse un accord de décembre incertain",
+   "url": "https://www.tf1info.fr/replay-lci/videos/video-la-matinale-lci-du-dimanche-22-novembre-2026-2477405.html",
+   "n_members": 51,
+   "n_sources": 19,
+   "counts": {
+    "left": 4,
+    "centre": 7,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 9,
+    "mixte": 7,
+    "opinion": 3
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.619,
+   "category": "international",
+   "terms_left": [
+    "ue",
+    "budget ue",
+    "prochain budget"
+   ],
+   "terms_right": [
+    "présidentielle",
+    "français",
+    "budget européen"
    ]
   },
   {
    "title": "Budget : le Sénat adopte la partie recettes du projet de loi de finances",
    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-allege-la-fiscalite-des-donations-familiales",
-   "n_members": 48,
+   "n_members": 50,
    "n_sources": 19,
    "counts": {
     "left": 3,
@@ -763,17 +935,47 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.542,
+   "divergence": 0.531,
    "category": "politique",
    "terms_left": [
-    "sénateurs",
-    "budget sénat",
-    "députés sénateurs"
+    "députés sénateurs",
+    "députés",
+    "sénateurs"
    ],
    "terms_right": [
-    "sénat réduit",
-    "collectivités locales",
-    "partie recettes"
+    "partie recettes",
+    "partie",
+    "recettes"
+   ]
+  },
+  {
+   "title": "Affaire Robert Boulin : le corps de l'ancien ministre exhumé 47 ans après sa mort pour être autopsié",
+   "url": "https://www.sudouest.fr/faits-divers/affaire-robert-boulin-47-ans-apres-sa-mort-on-lui-doit-la-verite-clame-sa-fille-fabienne-boulin-burgeat-31720229.php",
+   "n_members": 30,
+   "n_sources": 19,
+   "counts": {
+    "left": 3,
+    "centre": 11,
+    "right": 5
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 5,
+    "opinion": 3
+   },
+   "blindspot_score": 0.25,
+   "blindspot_for": null,
+   "divergence": 0.265,
+   "category": "société",
+   "terms_left": [
+    "retrouvé",
+    "retrouvé mort",
+    "thèse"
+   ],
+   "terms_right": [
+    "boulin corps",
+    "mort robert",
+    "autopsie"
    ]
   },
   {
@@ -793,17 +995,17 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.862,
+   "divergence": 0.856,
    "category": "international",
    "terms_left": [
-    "guerre ukraine",
-    "front",
-    "kremlin"
+    "direct",
+    "guerre",
+    "guerre ukraine"
    ],
    "terms_right": [
     "russes",
     "soldats",
-    "nouveau"
+    "aujourd"
    ]
   },
   {
@@ -825,21 +1027,13 @@
    "blindspot_for": null,
    "divergence": 0.759,
    "category": "société",
-   "terms_left": [
-    "régions",
-    "installe",
-    "installe france"
-   ],
-   "terms_right": [
-    "grippe",
-    "année",
-    "temps"
-   ]
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Budget 2027 : le Sénat propose de taxer les détenus à hauteur de cinq euros par jour",
    "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 29,
+   "n_members": 31,
    "n_sources": 18,
    "counts": {
     "left": 2,
@@ -853,17 +1047,17 @@
    },
    "blindspot_score": 0.556,
    "blindspot_for": null,
-   "divergence": 0.665,
+   "divergence": 0.687,
    "category": "politique",
    "terms_left": [
-    "semaine",
-    "vote",
-    "ressources"
+    "gouvernement",
+    "ministre",
+    "semaine"
    ],
    "terms_right": [
-    "budget",
     "euros",
-    "projet"
+    "budget",
+    "vie"
    ]
   },
   {
@@ -883,53 +1077,75 @@
    },
    "blindspot_score": -0.143,
    "blindspot_for": null,
-   "divergence": 0.475,
+   "divergence": 0.469,
    "category": "culture",
    "terms_left": [
+    "arcom",
     "créateurs",
-    "contenu",
-    "présidentielle"
+    "campagne"
    ],
    "terms_right": [
     "rsf",
     "cnews",
-    "gauche"
+    "demande"
    ]
   },
   {
-   "title": "Affaire Robert Boulin : le corps de l'ancien ministre exhumé 47 ans après sa mort pour être autopsié",
-   "url": "https://www.sudouest.fr/faits-divers/affaire-robert-boulin-47-ans-apres-sa-mort-on-lui-doit-la-verite-clame-sa-fille-fabienne-boulin-burgeat-31720229.php",
-   "n_members": 24,
+   "title": "Chili : des sportifs français arrêtés pour avoir profané le site sacré du Géant de Tarapacá",
+   "url": "https://www.europe1.fr/international/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-dun-site-archeologique-1247185",
+   "n_members": 26,
    "n_sources": 17,
    "counts": {
     "left": 3,
-    "centre": 10,
-    "right": 4
+    "centre": 8,
+    "right": 6
    },
    "style_counts": {
     "factuel": 10,
-    "mixte": 5,
-    "opinion": 2
+    "mixte": 4,
+    "opinion": 3
    },
-   "blindspot_score": 0.143,
+   "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.261,
-   "category": "société",
+   "divergence": 0.323,
+   "category": "international",
    "terms_left": [
-    "famille",
-    "assassinat",
-    "thèse"
+    "équipementier",
+    "autorités",
+    "illégalement"
    ],
    "terms_right": [
-    "boulin corps",
-    "nanterre",
-    "corps"
+    "géant tarapacá",
+    "tarapacá",
+    "sportifs"
    ]
   },
   {
-   "title": "Présidentielle 2027 : qualifié de \"germanophobe\", pourquoi Jean-Luc Mélenchon est devenu un visiteur encombrant en Allemagne",
+   "title": "Soupçons de fuite vers le RN, accusations d'antisémitisme: la candidate à l'élection présidentielle Marine Le Pen fragilisée par ces polémiques?",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/24/eric-zemmour-definitivement-condamne-pour-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_6814807_3224.html",
+   "n_members": 29,
+   "n_sources": 16,
+   "counts": {
+    "left": 4,
+    "centre": 5,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 7,
+    "mixte": 4,
+    "opinion": 5
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.824,
+   "category": "politique",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon, en visite à Berlin, se défend de germanophobie : « Souvent nous sommes jaloux, mais nous ne le disons pas »",
    "url": "https://www.leparisien.fr/elections/presidentielle/ca-vous-interesserait-de-venir-la-voir-robert-menard-raconte-comment-il-a-invite-teddy-riner-a-beziers-25-11-2026-FALECOIWZFCB7GMV5Q5HA5AB6A.php",
-   "n_members": 40,
+   "n_members": 41,
    "n_sources": 15,
    "counts": {
     "left": 4,
@@ -943,226 +1159,18 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.641,
+   "divergence": 0.639,
    "category": "politique",
    "terms_left": [
-    "visite",
+    "france",
     "qu",
-    "pays"
+    "candidat"
    ],
    "terms_right": [
     "ans",
-    "conférence",
-    "élection présidentielle"
+    "teddy riner",
+    "teddy"
    ]
-  },
-  {
-   "title": "« C’est un signal d’alarme » : Los Angeles secouée par un séisme de magnitude 5",
-   "url": "https://www.20minutes.fr/monde/etats-unis/4265837-20261126-etats-unis-grande-parade-thanksgiving-new-york-decalee-raison-tempete",
-   "n_members": 37,
-   "n_sources": 15,
-   "counts": {
-    "left": 2,
-    "centre": 9,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 3,
-    "opinion": 1
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": null,
-   "category": "international",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Présidentielle 2027 : Sarah Knafo tire à boulets rouges sur Jean-Luc Mélenchon et prévient que «ce n'est qu'un début»",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/24/eric-zemmour-definitivement-condamne-pour-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_6814807_3224.html",
-   "n_members": 27,
-   "n_sources": 15,
-   "counts": {
-    "left": 4,
-    "centre": 4,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 6,
-    "mixte": 4,
-    "opinion": 5
-   },
-   "blindspot_score": 0.273,
-   "blindspot_for": null,
-   "divergence": 0.824,
-   "category": "politique",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Yémen: la coalition menée par l'Arabie saoudite frappe un port tenu par les Houthis après avoir détruit un missile visant Riyad",
-   "url": "https://www.challenges.fr/monde/arabie-saoudite-frappe-par-les-houthis-lache-par-ses-allies-americains-et-fragilise-economiquement-le-royaume-de-mbs-decouvre-letendue-de-ses-vulnerabilites_646946",
-   "n_members": 50,
-   "n_sources": 14,
-   "counts": {
-    "left": 6,
-    "centre": 6,
-    "right": 2
-   },
-   "style_counts": {
-    "factuel": 6,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": -0.5,
-   "blindspot_for": null,
-   "divergence": 0.783,
-   "category": "international",
-   "terms_left": [
-    "yémen",
-    "mouvement",
-    "ville"
-   ],
-   "terms_right": [
-    "arabie",
-    "saoudite",
-    "arabie saoudite"
-   ]
-  },
-  {
-   "title": "Viols et agressions sexuelles dans une école catholique à Bordeaux : un ex-instituteur jugé à partir de ce lundi",
-   "url": "https://www.ladepeche.fr/2026/11/21/vous-etes-filme-monsieur-a-toulouse-un-policier-a-t-il-vole-le-velo-dune-femme-dans-la-rue-lors-dune-manifestation-13664480.php",
-   "n_members": 36,
-   "n_sources": 14,
-   "counts": {
-    "left": 4,
-    "centre": 7,
-    "right": 3
-   },
-   "style_counts": {
-    "factuel": 7,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": -0.143,
-   "blindspot_for": null,
-   "divergence": 0.798,
-   "category": "société",
-   "terms_left": [
-    "agents",
-    "violences",
-    "jugés"
-   ],
-   "terms_right": [
-    "ans",
-    "bordeaux",
-    "paris"
-   ]
-  },
-  {
-   "title": "Chili : quatorze sportifs français arrêtés pour la profanation d’un site archéologique vieux de plus de 600 ans situé dans le désert d’Atacama",
-   "url": "https://www.europe1.fr/international/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-dun-site-archeologique-1247185",
-   "n_members": 15,
-   "n_sources": 14,
-   "counts": {
-    "left": 2,
-    "centre": 7,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.429,
-   "blindspot_for": null,
-   "divergence": null,
-   "category": "international",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Présidentielle 2027 : «Au mois de janvier ou février, il y aura une prise de décision», François Hollande laisse planer le doute sur sa candidature",
-   "url": "https://www.lejdd.fr/politique/francois-hollande-reunit-200-invites-dans-son-qg-parisien-189531",
-   "n_members": 35,
-   "n_sources": 13,
-   "counts": {
-    "left": 3,
-    "centre": 4,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 6,
-    "mixte": 4,
-    "opinion": 3
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.694,
-   "category": "politique",
-   "terms_left": [
-    "ans",
-    "chanteur",
-    "fabien"
-   ],
-   "terms_right": [
-    "qu",
-    "candidat",
-    "françois hollande"
-   ]
-  },
-  {
-   "title": "Israël: Gadi Eisenkot poursuit ses tractations pour former le prochain gouvernement",
-   "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
-   "n_members": 29,
-   "n_sources": 13,
-   "counts": {
-    "left": 2,
-    "centre": 7,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 4,
-    "opinion": 0
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.745,
-   "category": "international",
-   "terms_left": [
-    "parti",
-    "gauche",
-    "accord"
-   ],
-   "terms_right": [
-    "benyamin",
-    "nationale",
-    "former gouvernement"
-   ]
-  },
-  {
-   "title": "Morning Meeting : BCE, qu'attendre de Pablo Hernández de Cos ? - 30/11",
-   "url": "https://www.courrierinternational.com/article/ue-pourquoi-l-espagnol-pablo-hernandez-de-cos-devrait-succeder-a-christine-lagarde-a-la-bce_289485",
-   "n_members": 17,
-   "n_sources": 13,
-   "counts": {
-    "left": 2,
-    "centre": 6,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 8,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.429,
-   "blindspot_for": null,
-   "divergence": 0.512,
-   "category": "économie",
-   "terms_left": [],
-   "terms_right": []
   }
  ]
 }
