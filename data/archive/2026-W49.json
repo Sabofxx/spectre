@@ -1,13 +1,13 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-12-04T07:30:34+00:00",
+ "generated_at": "2026-12-04T16:16:11+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
    "title": "Affaire Nvidia : Jensen Huang a reconnu sous serment que des puces de son entreprise avaient été détournées vers la Chine",
    "url": "https://www.lemonde.fr/international/article/2026/11/08/jensen-huang-le-patron-de-nvidia-soupconne-aux-etats-unis-d-avoir-ete-espionne-par-une-entrepreneuse-chinoise-dans-le-cadre-d-une-relation-sentimentale_6808394_3210.html",
-   "n_members": 419,
+   "n_members": 424,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -24,9 +24,9 @@
    "divergence": 0.134,
    "category": "international",
    "terms_left": [
-    "chute",
     "pdg",
-    "espionnage"
+    "espionnage",
+    "chute"
    ],
    "terms_right": [
     "américain",
@@ -35,9 +35,9 @@
    ]
   },
   {
-   "title": "Élections en Espagne : à droite toute ?",
+   "title": "Espagne : droite et extrême droite ont entamé des discussions pour la formation d’un gouvernement",
    "url": "https://www.franceinfo.fr/monde/espagne/comment-le-premier-ministre-espagnol-pedro-sanchez-affaibli-sur-la-scene-interieure-a-su-faire-de-la-politique-etrangere-un-point-fort_8284973.html",
-   "n_members": 222,
+   "n_members": 223,
    "n_sources": 37,
    "counts": {
     "left": 10,
@@ -51,7 +51,7 @@
    },
    "blindspot_score": 0.048,
    "blindspot_for": null,
-   "divergence": 0.267,
+   "divergence": 0.268,
    "category": "international",
    "terms_left": [
     "extrême droite",
@@ -125,9 +125,9 @@
    ]
   },
   {
-   "title": "Procès en appel du financement libyen : Nicolas Sarkozy condamné à cinq ans de prison ferme",
+   "title": "Livre d’un enquêteur de l’affaire libyenne : l’embarras des policiers face à ses sorties médiatiques",
    "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/24/fausse-retractation-de-takieddine-nicolas-sarkozy-et-carla-bruni-renvoyes-en-proces",
-   "n_members": 139,
+   "n_members": 141,
    "n_sources": 32,
    "counts": {
     "left": 8,
@@ -141,17 +141,17 @@
    },
    "blindspot_score": 0.059,
    "blindspot_for": null,
-   "divergence": 0.181,
-   "category": "société",
+   "divergence": 0.179,
+   "category": "politique",
    "terms_left": [
     "takieddine",
     "cour appel",
-    "carla"
+    "cour"
    ],
    "terms_right": [
-    "affaire financement",
     "cassation",
-    "financement"
+    "ancien",
+    "affaire financement"
    ]
   },
   {
@@ -185,6 +185,36 @@
    ]
   },
   {
+   "title": "La France insoumise va déposer une proposition de loi pour abaisser le droit de vote à 16 ans",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html",
+   "n_members": 71,
+   "n_sources": 29,
+   "counts": {
+    "left": 8,
+    "centre": 12,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 10,
+    "opinion": 6
+   },
+   "blindspot_score": 0.059,
+   "blindspot_for": null,
+   "divergence": 0.425,
+   "category": "politique",
+   "terms_left": [
+    "présidentielle",
+    "accord coalition",
+    "coalition"
+   ],
+   "terms_right": [
+    "jean-luc mélenchon",
+    "jean-luc",
+    "droit"
+   ]
+  },
+  {
    "title": "Écrits antisémites attribués à Jordan Bardella : une enquête ouverte pour faux et usage de faux après sa plainte visant Mediapart",
    "url": "https://www.lemonde.fr/politique/article/2026/11/26/messages-antisemites-de-jordan-bardella-les-19-preuves-que-le-president-du-rn-est-bien-l-auteur-des-propos-incrimines-sur-messenger_6815482_823448.html",
    "n_members": 90,
@@ -201,7 +231,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.332,
+   "divergence": 0.333,
    "category": "politique",
    "terms_left": [
     "antisémites jordan",
@@ -212,36 +242,6 @@
     "antisémites attribués",
     "attribués",
     "enquête"
-   ]
-  },
-  {
-   "title": "Présidentielle 2027 : que contient l’accord « historique » conclu entre les Écologistes et LFI ?",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html",
-   "n_members": 70,
-   "n_sources": 28,
-   "counts": {
-    "left": 8,
-    "centre": 11,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 10,
-    "opinion": 6
-   },
-   "blindspot_score": 0.059,
-   "blindspot_for": null,
-   "divergence": 0.394,
-   "category": "politique",
-   "terms_left": [
-    "insoumise",
-    "france insoumise",
-    "coalition"
-   ],
-   "terms_right": [
-    "jean-luc mélenchon",
-    "jean-luc",
-    "nationale"
    ]
   },
   {
@@ -275,23 +275,23 @@
    ]
   },
   {
-   "title": "Violences en marge d'un banquet du Canon français : l'événement s'invite dans la campagne présidentielle",
+   "title": "Banquet du Canon Français à Vannes : un dispositif de sécurité «extrêmement important», annonce le préfet",
    "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
-   "n_members": 128,
-   "n_sources": 26,
+   "n_members": 141,
+   "n_sources": 27,
    "counts": {
     "left": 6,
-    "centre": 10,
+    "centre": 11,
     "right": 10
    },
    "style_counts": {
-    "factuel": 12,
+    "factuel": 13,
     "mixte": 8,
     "opinion": 6
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.25,
+   "divergence": 0.249,
    "category": "société",
    "terms_left": [
     "pays",
@@ -300,8 +300,38 @@
    ],
    "terms_right": [
     "violences",
-    "gauche",
-    "policiers"
+    "policiers",
+    "france"
+   ]
+  },
+  {
+   "title": "Terrorisme. Attentat raciste de Trappes : revivez l'hommage national rendu aux victimes, outrées par la présence du RN",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/03/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-rn-participera-a-la-ceremonie-aux-invalides-malgre-la-polemique_6817859_3224.html",
+   "n_members": 73,
+   "n_sources": 27,
+   "counts": {
+    "left": 6,
+    "centre": 15,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 9,
+    "opinion": 2
+   },
+   "blindspot_score": 0.0,
+   "blindspot_for": null,
+   "divergence": 0.185,
+   "category": "société",
+   "terms_left": [
+    "cérémonie",
+    "malgré",
+    "personnes"
+   ],
+   "terms_right": [
+    "rendu",
+    "attaque",
+    "national rendu"
    ]
   },
   {
@@ -321,17 +351,47 @@
    },
    "blindspot_score": 0.571,
    "blindspot_for": null,
-   "divergence": 0.375,
+   "divergence": 0.378,
    "category": "politique",
    "terms_left": [
     "aide",
-    "maire",
-    "écologiste"
+    "yvelines",
+    "aide ukraine"
    ],
    "terms_right": [
     "candidature",
-    "présidentielle",
-    "lisnard"
+    "lisnard",
+    "david"
+   ]
+  },
+  {
+   "title": "EN DIRECT - Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, le président du RN dénonce \"un guet-apens\"",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/23/presidentielle-2027-le-mouvement-generation-s-s-engage-dans-la-campagne-de-jean-luc-melenchon_6814385_6205049.html",
+   "n_members": 96,
+   "n_sources": 26,
+   "counts": {
+    "left": 4,
+    "centre": 12,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 6,
+    "opinion": 6
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.556,
+   "category": "politique",
+   "terms_left": [
+    "pen",
+    "présidentielle marine",
+    "macron"
+   ],
+   "terms_right": [
+    "jordan bardella",
+    "jordan",
+    "guadeloupe"
    ]
   },
   {
@@ -351,7 +411,7 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.471,
+   "divergence": 0.472,
    "category": "faits-divers",
    "terms_left": [
     "emilie",
@@ -433,7 +493,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.47,
+   "divergence": 0.489,
    "category": "politique",
    "terms_left": [
     "edouard",
@@ -441,45 +501,15 @@
     "face"
    ],
    "terms_right": [
-    "candidats",
     "lisnard",
-    "droite centre"
-   ]
-  },
-  {
-   "title": "EN DIRECT - Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, le président du RN dénonce \"un guet-apens\"",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/23/presidentielle-2027-le-mouvement-generation-s-s-engage-dans-la-campagne-de-jean-luc-melenchon_6814385_6205049.html",
-   "n_members": 87,
-   "n_sources": 25,
-   "counts": {
-    "left": 4,
-    "centre": 12,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 5,
-    "opinion": 6
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.549,
-   "category": "politique",
-   "terms_left": [
-    "présidentielle marine",
-    "macron",
-    "pen"
-   ],
-   "terms_right": [
-    "jordan bardella",
-    "jordan",
-    "rn"
+    "candidats",
+    "david lisnard"
    ]
   },
   {
    "title": "Présidentielle 2027 : un sondage place pour la première fois David Lisnard au second tour face à Marine Le Pen",
    "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 85,
+   "n_members": 88,
    "n_sources": 25,
    "counts": {
     "left": 4,
@@ -493,7 +523,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.725,
+   "divergence": 0.691,
    "category": "politique",
    "terms_left": [
     "démocrates",
@@ -501,9 +531,9 @@
     "large"
    ],
    "terms_right": [
-    "david lisnard",
-    "david",
-    "marine"
+    "présidentielle",
+    "marine",
+    "pen"
    ]
   },
   {
@@ -553,7 +583,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.522,
+   "divergence": 0.531,
    "category": "société",
    "terms_left": [
     "chu",
@@ -562,14 +592,44 @@
    ],
    "terms_right": [
     "ia",
-    "aide",
-    "données"
+    "données",
+    "aide"
    ]
   },
   {
-   "title": "Présidentielle de 2027 : \"Je ne suis pas candidat\", annonce Bruno Le Maire",
+   "title": "Il s’est éteint « paisiblement » : l’investisseur américain Warren Buffett est mort à l’âge de 96 ans",
+   "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-warren-buffett-est-decede-a-l-age-de-96-ans-02-12_EN-202612020368.html",
+   "n_members": 45,
+   "n_sources": 25,
+   "counts": {
+    "left": 5,
+    "centre": 11,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.286,
+   "blindspot_for": null,
+   "divergence": 0.55,
+   "category": "international",
+   "terms_left": [
+    "qu",
+    "partie",
+    "ans milliardaire"
+   ],
+   "terms_right": [
+    "buffett",
+    "warren buffett",
+    "investisseur"
+   ]
+  },
+  {
+   "title": "EN DIRECT - Présidentielle 2027 : sur TF1, Gérard Larcher dit vouloir \"refuser la fatalité d'un deuxième tour Jean-Luc Mélenchon-Marine Le Pen\"",
    "url": "https://www.lemonde.fr/societe/article/2026/11/24/eric-zemmour-definitivement-condamne-pour-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_6814807_3224.html",
-   "n_members": 59,
+   "n_members": 60,
    "n_sources": 24,
    "counts": {
     "left": 4,
@@ -583,7 +643,7 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.722,
+   "divergence": 0.689,
    "category": "politique",
    "terms_left": [
     "français",
@@ -591,39 +651,9 @@
     "condamné"
    ],
    "terms_right": [
-    "qu",
-    "pen",
-    "france"
-   ]
-  },
-  {
-   "title": "Il s’est éteint « paisiblement » : l’investisseur américain Warren Buffett est mort à l’âge de 96 ans",
-   "url": "https://www.leprogres.fr/societe/2026/12/02/warren-buffet-homme-d-affaires-americain-et-7e-fortune-mondiale-est-decede-a-96-ans",
-   "n_members": 42,
-   "n_sources": 24,
-   "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 7,
-    "opinion": 3
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.544,
-   "category": "international",
-   "terms_left": [
-    "ans milliardaire",
-    "homme",
-    "ville"
-   ],
-   "terms_right": [
-    "buffett",
-    "investisseur",
-    "warren buffett"
+    "éric zemmour",
+    "éric",
+    "qu"
    ]
   },
   {
@@ -717,39 +747,39 @@
    ]
   },
   {
-   "title": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
-   "url": "https://www.mediapart.fr/journal/ecologie/251126/victimes-des-tirs-nucleaires-le-revirement-du-gouvernement",
-   "n_members": 56,
+   "title": "Budget 2027 : Sébastien Lecornu prêt à utiliser le 49.3 pour faire adopter les textes",
+   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
+   "n_members": 62,
    "n_sources": 23,
    "counts": {
-    "left": 8,
-    "centre": 9,
-    "right": 6
+    "left": 2,
+    "centre": 10,
+    "right": 11
    },
    "style_counts": {
-    "factuel": 10,
-    "mixte": 9,
+    "factuel": 13,
+    "mixte": 6,
     "opinion": 4
    },
-   "blindspot_score": -0.143,
-   "blindspot_for": null,
-   "divergence": 0.661,
-   "category": "société",
+   "blindspot_score": 0.692,
+   "blindspot_for": "gauche",
+   "divergence": 0.587,
+   "category": "politique",
    "terms_left": [
-    "cancer",
-    "sein",
-    "assemblée"
+    "qu",
+    "matignon",
+    "députés"
    ],
    "terms_right": [
-    "embryons",
-    "tests",
-    "fausses"
+    "gouvernement",
+    "loi",
+    "grand"
    ]
   },
   {
    "title": "Émission du 2 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 55,
+   "n_members": 56,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -769,6 +799,36 @@
    "terms_right": []
   },
   {
+   "title": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+   "url": "https://www.mediapart.fr/journal/ecologie/251126/victimes-des-tirs-nucleaires-le-revirement-du-gouvernement",
+   "n_members": 56,
+   "n_sources": 23,
+   "counts": {
+    "left": 8,
+    "centre": 9,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 10,
+    "mixte": 9,
+    "opinion": 4
+   },
+   "blindspot_score": -0.143,
+   "blindspot_for": null,
+   "divergence": 0.667,
+   "category": "société",
+   "terms_left": [
+    "cancer",
+    "sein",
+    "cancer sein"
+   ],
+   "terms_right": [
+    "tests",
+    "embryons",
+    "fausses"
+   ]
+  },
+  {
    "title": "Ukraine : 6 morts dans une frappe russe contre une gare routière à Kharkiv",
    "url": "https://www.tf1info.fr/examens/video-coree-du-sud-face-aux-tricheries-massives-grace-a-l-ia-le-baccalaureat-place-sous-haute-surveillance-2477283.html",
    "n_members": 77,
@@ -785,12 +845,12 @@
    },
    "blindspot_score": -0.273,
    "blindspot_for": null,
-   "divergence": 0.639,
+   "divergence": 0.641,
    "category": "international",
    "terms_left": [
     "direct",
     "scandale",
-    "villes"
+    "triche"
    ],
    "terms_right": [
     "drones",
@@ -821,9 +881,9 @@
    "terms_right": []
   },
   {
-   "title": "Procès d’un instituteur accusé de viols à l’école Saint-Genès à Bordeaux : «J’ai longtemps lutté contre mes penchants envers les enfants»",
+   "title": "Enseignant accusé de viols dans une école catholique de Bordeaux : comment les fillettes en classe de mer ont protégé leurs chambres par peur",
    "url": "https://www.ladepeche.fr/2026/11/21/vous-etes-filme-monsieur-a-toulouse-un-policier-a-t-il-vole-le-velo-dune-femme-dans-la-rue-lors-dune-manifestation-13664480.php",
-   "n_members": 69,
+   "n_members": 71,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -837,47 +897,17 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.769,
+   "divergence": 0.775,
    "category": "société",
    "terms_left": [
     "procès",
-    "violences",
-    "viols agressions"
+    "duterte",
+    "violences"
    ],
    "terms_right": [
     "victimes",
-    "face",
-    "jugé"
-   ]
-  },
-  {
-   "title": "Budget 2027 : Sébastien Lecornu prêt à utiliser le 49.3 pour faire adopter les textes",
-   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 57,
-   "n_sources": 22,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 4
-   },
-   "blindspot_score": 0.667,
-   "blindspot_for": "gauche",
-   "divergence": 0.642,
-   "category": "politique",
-   "terms_left": [
-    "qu",
-    "discussions",
-    "prison sénat"
-   ],
-   "terms_right": [
-    "lecornu",
-    "sébastien lecornu",
-    "sébastien"
+    "catholique",
+    "face"
    ]
   },
   {
@@ -897,7 +927,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.588,
+   "divergence": 0.589,
    "category": "société",
    "terms_left": [
     "campement",
@@ -907,7 +937,7 @@
    "terms_right": [
     "rn",
     "femmes",
-    "plein"
+    "jeune"
    ]
   },
   {
@@ -927,12 +957,12 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.587,
+   "divergence": 0.583,
    "category": "société",
    "terms_left": [
-    "fonction publique",
-    "fonction",
-    "publique"
+    "manifestations",
+    "salariés",
+    "faut-il attendre"
    ],
    "terms_right": [
     "public",
@@ -995,7 +1025,7 @@
   {
    "title": "Climat : l'année 2026 sera \"la plus chaude jamais enregistrée en France\"",
    "url": "https://www.futura-sciences.com/planete/actualites/meteo-hiver-2026-2027-deux-phenomenes-climatiques-convergent-vers-meme-scenario-bouleverser-temperatures-g6r7-139715/",
-   "n_members": 30,
+   "n_members": 33,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -1009,7 +1039,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.615,
+   "divergence": 0.605,
    "category": "environnement",
    "terms_left": [
     "températures",
@@ -1039,7 +1069,7 @@
    },
    "blindspot_score": 0.571,
    "blindspot_for": null,
-   "divergence": 0.471,
+   "divergence": 0.47,
    "category": "politique",
    "terms_left": [
     "budget sénat",
@@ -1053,33 +1083,33 @@
    ]
   },
   {
-   "title": "Attentat de Trappes : les victimes demandent le retrait du RN à l’hommage national",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/03/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-rn-participera-a-la-ceremonie-aux-invalides-malgre-la-polemique_6817859_3224.html",
-   "n_members": 35,
+   "title": "Nucléaire : Emmanuel Macron doit annoncer huit nouveaux grands réacteurs \"dans quelques jours\"",
+   "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
+   "n_members": 37,
    "n_sources": 20,
    "counts": {
-    "left": 6,
-    "centre": 10,
-    "right": 4
+    "left": 4,
+    "centre": 11,
+    "right": 5
    },
    "style_counts": {
-    "factuel": 11,
-    "mixte": 7,
+    "factuel": 12,
+    "mixte": 6,
     "opinion": 2
    },
-   "blindspot_score": -0.2,
+   "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.31,
-   "category": "société",
+   "divergence": 0.521,
+   "category": "économie",
    "terms_left": [
-    "raciste yvelines",
-    "hommage victimes",
-    "malgré"
+    "annoncés",
+    "epr annoncés",
+    "programme"
    ],
    "terms_right": [
-    "rassemblement national",
-    "rassemblement",
-    "national"
+    "projets",
+    "nouveaux projets",
+    "emmanuel macron"
    ]
   },
   {
@@ -1132,36 +1162,6 @@
     "loi",
     "black",
     "friday"
-   ]
-  },
-  {
-   "title": "\"C'est contre mes convictions\" : à cause des blocages, des parents font le choix d'inscrire leur enfant dans le privé",
-   "url": "https://www.nicematin.com/societe/education/on-vit-ce-qu-on-a-connu-lors-du-covid-leur-campus-de-nice-bloque-depuis-plusieurs-semaines-etudiants-et-enseignants-de-carlone-s-organisent-10757424",
-   "n_members": 61,
-   "n_sources": 19,
-   "counts": {
-    "left": 6,
-    "centre": 6,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 7,
-    "mixte": 8,
-    "opinion": 4
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.823,
-   "category": "société",
-   "terms_left": [
-    "mouvement",
-    "étudiants",
-    "cours"
-   ],
-   "terms_right": [
-    "français",
-    "noël",
-    "lycées"
    ]
   }
  ]
