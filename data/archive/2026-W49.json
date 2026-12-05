@@ -1,13 +1,13 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-12-05T04:35:04+00:00",
+ "generated_at": "2026-12-05T13:57:26+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
-   "title": "Affaire Nvidia : Jensen Huang a reconnu sous serment que des puces de son entreprise avaient été détournées vers la Chine",
+   "title": "Les puces Nvidia font l'objet d'une contrebande vers l'étranger, reconnaît Jensen Huang lors de son audition au Sénat",
    "url": "https://www.lemonde.fr/international/article/2026/11/08/jensen-huang-le-patron-de-nvidia-soupconne-aux-etats-unis-d-avoir-ete-espionne-par-une-entrepreneuse-chinoise-dans-le-cadre-d-une-relation-sentimentale_6808394_3210.html",
-   "n_members": 429,
+   "n_members": 430,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -21,23 +21,23 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.132,
+   "divergence": 0.131,
    "category": "international",
    "terms_left": [
     "pdg",
     "chute",
-    "espionnage"
+    "groupe"
    ],
    "terms_right": [
     "américain",
-    "devant",
-    "contrebande"
+    "qu",
+    "alice huang"
    ]
   },
   {
    "title": "Espagne : droite et extrême droite ont entamé des discussions pour la formation d’un gouvernement",
    "url": "https://www.franceinfo.fr/monde/espagne/comment-le-premier-ministre-espagnol-pedro-sanchez-affaibli-sur-la-scene-interieure-a-su-faire-de-la-politique-etrangere-un-point-fort_8284973.html",
-   "n_members": 223,
+   "n_members": 225,
    "n_sources": 37,
    "counts": {
     "left": 10,
@@ -51,7 +51,7 @@
    },
    "blindspot_score": 0.048,
    "blindspot_for": null,
-   "divergence": 0.268,
+   "divergence": 0.261,
    "category": "international",
    "terms_left": [
     "extrême droite",
@@ -60,8 +60,8 @@
    ],
    "terms_right": [
     "législatives espagne",
-    "majorité",
-    "absolue"
+    "législatives",
+    "droites"
    ]
   },
   {
@@ -141,7 +141,7 @@
    },
    "blindspot_score": 0.059,
    "blindspot_for": null,
-   "divergence": 0.177,
+   "divergence": 0.176,
    "category": "société",
    "terms_left": [
     "takieddine",
@@ -150,8 +150,38 @@
    ],
    "terms_right": [
     "cassation",
-    "affaire financement",
-    "judiciaire"
+    "ans prison",
+    "affaire financement"
+   ]
+  },
+  {
+   "title": "Le prochain banquet du Canon français, à Vannes, inquiète",
+   "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
+   "n_members": 183,
+   "n_sources": 31,
+   "counts": {
+    "left": 7,
+    "centre": 14,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 10,
+    "opinion": 6
+   },
+   "blindspot_score": 0.176,
+   "blindspot_for": null,
+   "divergence": 0.252,
+   "category": "société",
+   "terms_left": [
+    "droite",
+    "extrême droite",
+    "extrême"
+   ],
+   "terms_right": [
+    "violences",
+    "français",
+    "canon"
    ]
   },
   {
@@ -215,9 +245,9 @@
    ]
   },
   {
-   "title": "« Ça ne changera pas ce que Mélenchon a dans la tête » : entre les Verts et LFI, un accord « historique » et des interrogations",
+   "title": "La France insoumise va déposer une proposition de loi pour abaisser le droit de vote à 16 ans",
    "url": "https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html",
-   "n_members": 72,
+   "n_members": 74,
    "n_sources": 29,
    "counts": {
     "left": 8,
@@ -231,47 +261,17 @@
    },
    "blindspot_score": 0.059,
    "blindspot_for": null,
-   "divergence": 0.425,
+   "divergence": 0.426,
    "category": "politique",
    "terms_left": [
     "présidentielle",
     "lfi",
-    "insoumis"
+    "ukraine"
    ],
    "terms_right": [
     "jean-luc mélenchon",
     "jean-luc",
     "qu"
-   ]
-  },
-  {
-   "title": "Le prochain banquet du Canon français, à Vannes, inquiète",
-   "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
-   "n_members": 149,
-   "n_sources": 28,
-   "counts": {
-    "left": 6,
-    "centre": 12,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 8,
-    "opinion": 6
-   },
-   "blindspot_score": 0.25,
-   "blindspot_for": null,
-   "divergence": 0.254,
-   "category": "société",
-   "terms_left": [
-    "extrême droite",
-    "droite",
-    "pays"
-   ],
-   "terms_right": [
-    "violences",
-    "france",
-    "prévu"
    ]
   },
   {
@@ -291,17 +291,17 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.333,
+   "divergence": 0.33,
    "category": "politique",
    "terms_left": [
     "antisémites jordan",
-    "monde",
-    "révélations"
+    "révélations",
+    "monde"
    ],
    "terms_right": [
-    "antisémites attribués",
     "attribués",
-    "enquête"
+    "antisémites attribués",
+    "attribués jordan"
    ]
   },
   {
@@ -351,7 +351,7 @@
    },
    "blindspot_score": 0.571,
    "blindspot_for": null,
-   "divergence": 0.378,
+   "divergence": 0.379,
    "category": "politique",
    "terms_left": [
     "aide",
@@ -367,7 +367,7 @@
   {
    "title": "En visite en Guadeloupe, Jordan Bardella dénonce \"un guet-apens\" après avoir été chahuté",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/23/presidentielle-2027-le-mouvement-generation-s-s-engage-dans-la-campagne-de-jean-luc-melenchon_6814385_6205049.html",
-   "n_members": 101,
+   "n_members": 103,
    "n_sources": 26,
    "counts": {
     "left": 4,
@@ -381,16 +381,16 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.548,
+   "divergence": 0.526,
    "category": "politique",
    "terms_left": [
     "pen",
     "présidentielle marine",
-    "macron"
+    "marine pen"
    ],
    "terms_right": [
-    "jordan bardella",
-    "jordan",
+    "dénonce",
+    "rn",
     "guadeloupe"
    ]
   },
@@ -422,6 +422,36 @@
     "émilie könig",
     "émilie",
     "paris"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : percutée par la dynamique Lisnard, la campagne d'Édouard Philippe vacille",
+   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
+   "n_members": 91,
+   "n_sources": 26,
+   "counts": {
+    "left": 4,
+    "centre": 12,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 7,
+    "opinion": 5
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.695,
+   "category": "politique",
+   "terms_left": [
+    "démocrates",
+    "presse",
+    "large"
+   ],
+   "terms_right": [
+    "présidentielle",
+    "philippe",
+    "lisnard"
    ]
   },
   {
@@ -493,12 +523,12 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.489,
+   "divergence": 0.501,
    "category": "politique",
    "terms_left": [
     "edouard",
     "edouard philippe",
-    "sondages"
+    "gabriel"
    ],
    "terms_right": [
     "lisnard",
@@ -507,33 +537,33 @@
    ]
   },
   {
-   "title": "Présidentielle 2027 : un sondage place pour la première fois David Lisnard au second tour face à Marine Le Pen",
-   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 89,
+   "title": "Lycées, universités : Sébastien Lecornu tiendra une conférence de presse lundi et promet des «annonces importantes»",
+   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
+   "n_members": 66,
    "n_sources": 25,
    "counts": {
-    "left": 4,
+    "left": 2,
     "centre": 11,
-    "right": 10
+    "right": 12
    },
    "style_counts": {
-    "factuel": 13,
-    "mixte": 7,
-    "opinion": 5
+    "factuel": 15,
+    "mixte": 6,
+    "opinion": 4
    },
-   "blindspot_score": 0.429,
-   "blindspot_for": null,
-   "divergence": 0.69,
+   "blindspot_score": 0.714,
+   "blindspot_for": "gauche",
+   "divergence": 0.553,
    "category": "politique",
    "terms_left": [
-    "démocrates",
-    "presse",
-    "large"
+    "qu",
+    "texte",
+    "recourir"
    ],
    "terms_right": [
-    "présidentielle",
-    "lisnard",
-    "david lisnard"
+    "gouvernement",
+    "étudiants",
+    "annonces"
    ]
   },
   {
@@ -583,7 +613,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.537,
+   "divergence": 0.536,
    "category": "société",
    "terms_left": [
     "chu",
@@ -613,12 +643,12 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.546,
+   "divergence": 0.471,
    "category": "international",
    "terms_left": [
-    "buffet",
-    "warren buffet",
-    "partie"
+    "qu",
+    "riches",
+    "mort ans"
    ],
    "terms_right": [
     "buffett",
@@ -643,7 +673,7 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.682,
+   "divergence": 0.68,
    "category": "politique",
    "terms_left": [
     "français",
@@ -651,9 +681,9 @@
     "définitivement"
    ],
    "terms_right": [
-    "pen",
-    "qu",
-    "face"
+    "éric zemmour",
+    "éric",
+    "pen"
    ]
   },
   {
@@ -747,39 +777,9 @@
    ]
   },
   {
-   "title": "Budget 2027 : Sébastien Lecornu prêt à utiliser le 49.3 pour faire adopter les textes",
-   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 63,
-   "n_sources": 23,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 11
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 6,
-    "opinion": 4
-   },
-   "blindspot_score": 0.692,
-   "blindspot_for": "gauche",
-   "divergence": 0.571,
-   "category": "politique",
-   "terms_left": [
-    "qu",
-    "lecornu promet",
-    "prison sénat"
-   ],
-   "terms_right": [
-    "gouvernement",
-    "loi",
-    "projet"
-   ]
-  },
-  {
-   "title": "Émission du 2 décembre 2026",
+   "title": "Le JT de 13 heures de TF1 du vendredi 4 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 58,
+   "n_members": 59,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -801,7 +801,7 @@
   {
    "title": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
    "url": "https://www.mediapart.fr/journal/ecologie/251126/victimes-des-tirs-nucleaires-le-revirement-du-gouvernement",
-   "n_members": 56,
+   "n_members": 57,
    "n_sources": 23,
    "counts": {
     "left": 8,
@@ -815,7 +815,7 @@
    },
    "blindspot_score": -0.143,
    "blindspot_for": null,
-   "divergence": 0.683,
+   "divergence": 0.709,
    "category": "société",
    "terms_left": [
     "cancer",
@@ -823,7 +823,7 @@
     "cancer sein"
    ],
    "terms_right": [
-    "tests",
+    "embryons",
     "fausses",
     "couches"
    ]
@@ -845,17 +845,47 @@
    },
    "blindspot_score": -0.273,
    "blindspot_for": null,
-   "divergence": 0.641,
+   "divergence": 0.639,
    "category": "international",
    "terms_left": [
     "direct",
-    "scandale",
-    "triche"
+    "ministre",
+    "scandale triche"
    ],
    "terms_right": [
     "drones",
     "drones ukrainiens",
-    "ukrainiens"
+    "russes"
+   ]
+  },
+  {
+   "title": "Enseignant accusé de viols dans une école catholique de Bordeaux : comment les fillettes en classe de mer ont protégé leurs chambres par peur",
+   "url": "https://www.ladepeche.fr/2026/11/21/vous-etes-filme-monsieur-a-toulouse-un-policier-a-t-il-vole-le-velo-dune-femme-dans-la-rue-lors-dune-manifestation-13664480.php",
+   "n_members": 73,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 14,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": 0.0,
+   "blindspot_for": null,
+   "divergence": 0.789,
+   "category": "société",
+   "terms_left": [
+    "procès",
+    "duterte",
+    "violences"
+   ],
+   "terms_right": [
+    "victimes",
+    "face",
+    "catholique"
    ]
   },
   {
@@ -879,36 +909,6 @@
    "category": "international",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "Enseignant accusé de viols dans une école catholique de Bordeaux : comment les fillettes en classe de mer ont protégé leurs chambres par peur",
-   "url": "https://www.ladepeche.fr/2026/11/21/vous-etes-filme-monsieur-a-toulouse-un-policier-a-t-il-vole-le-velo-dune-femme-dans-la-rue-lors-dune-manifestation-13664480.php",
-   "n_members": 72,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 14,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": 0.0,
-   "blindspot_for": null,
-   "divergence": 0.775,
-   "category": "société",
-   "terms_left": [
-    "procès",
-    "duterte",
-    "violences"
-   ],
-   "terms_right": [
-    "victimes",
-    "catholique",
-    "face"
-   ]
   },
   {
    "title": "« Une intervention spectaculaire » : dans les coulisses du sauvetage de la péniche qui a heurté le pont de Bir-Hakeim, à Paris",
@@ -957,7 +957,7 @@
    },
    "blindspot_score": -0.111,
    "blindspot_for": null,
-   "divergence": 0.595,
+   "divergence": 0.596,
    "category": "environnement",
    "terms_left": [
     "températures",
@@ -1053,9 +1053,9 @@
    ]
   },
   {
-   "title": "EPR : Macron va annoncer «dans quelques jours» huit nouveaux réacteurs",
+   "title": "Nucléaire : trois nouveaux petits réacteurs soutenus par France 2030, huit EPR annoncés par Emmanuel Macron",
    "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
-   "n_members": 40,
+   "n_members": 41,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -1069,23 +1069,23 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.478,
+   "divergence": 0.523,
    "category": "économie",
    "terms_left": [
-    "annoncés",
-    "epr annoncés",
-    "programme"
+    "nucléaire",
+    "futur",
+    "feu"
    ],
    "terms_right": [
     "projets",
     "nouveaux projets",
-    "ia"
+    "emmanuel macron"
    ]
   },
   {
    "title": "Présidentielle 2027 : Marine Le Pen dénoncera la reconnaissance de l’État de Palestine si elle est élue",
    "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-rencontrera-giorgia-meloni-ce-dimanche-en-italie-190173",
-   "n_members": 33,
+   "n_members": 35,
    "n_sources": 21,
    "counts": {
     "left": 3,
@@ -1099,12 +1099,12 @@
    },
    "blindspot_score": 0.4,
    "blindspot_for": null,
-   "divergence": 0.511,
+   "divergence": 0.489,
    "category": "politique",
    "terms_left": [
+    "présidente",
     "hamas",
-    "association presse",
-    "terroriste"
+    "association presse"
    ],
    "terms_right": [
     "reconnaissance état",
@@ -1143,26 +1143,34 @@
    ]
   },
   {
-   "title": "Les Beach Boys en deuil : mort de Mike Love, le chanteur du groupe californien culte avait 85 ans",
-   "url": "https://www.cnews.fr/culture/2026-11-29/deces-85-ans-de-mike-love-cofondateur-des-beach-boys-1963032",
-   "n_members": 25,
+   "title": "Convocation des ambassadeurs français et britannique à Moscou : Paris et Londres dénoncent un faux grossier et une manœuvre du Kremlin",
+   "url": "https://www.liberation.fr/international/europe/sanctions-pressions-diplomatiques-arraisonnements-la-laborieuse-lutte-contre-la-flotte-fantome-russe-20261203_34BT3Y2O5JEEHNEMKDVKYOJG44/",
+   "n_members": 47,
    "n_sources": 20,
    "counts": {
-    "left": 5,
-    "centre": 11,
-    "right": 4
+    "left": 4,
+    "centre": 10,
+    "right": 6
    },
    "style_counts": {
     "factuel": 12,
-    "mixte": 7,
-    "opinion": 1
+    "mixte": 6,
+    "opinion": 2
    },
-   "blindspot_score": -0.111,
+   "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.267,
-   "category": "culture",
-   "terms_left": [],
-   "terms_right": []
+   "divergence": 0.655,
+   "category": "international",
+   "terms_left": [
+    "paris londres",
+    "dénoncent",
+    "paris"
+   ],
+   "terms_right": [
+    "britannique",
+    "faux",
+    "document"
+   ]
   }
  ]
 }
