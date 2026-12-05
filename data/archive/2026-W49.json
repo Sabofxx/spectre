@@ -1,13 +1,13 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-12-04T23:25:40+00:00",
+ "generated_at": "2026-12-05T04:35:04+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
    "title": "Affaire Nvidia : Jensen Huang a reconnu sous serment que des puces de son entreprise avaient été détournées vers la Chine",
    "url": "https://www.lemonde.fr/international/article/2026/11/08/jensen-huang-le-patron-de-nvidia-soupconne-aux-etats-unis-d-avoir-ete-espionne-par-une-entrepreneuse-chinoise-dans-le-cadre-d-une-relation-sentimentale_6808394_3210.html",
-   "n_members": 426,
+   "n_members": 429,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -21,17 +21,17 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.135,
+   "divergence": 0.132,
    "category": "international",
    "terms_left": [
     "pdg",
-    "espionnage",
-    "chute"
+    "chute",
+    "espionnage"
    ],
    "terms_right": [
     "américain",
     "devant",
-    "audition"
+    "contrebande"
    ]
   },
   {
@@ -613,7 +613,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.58,
+   "divergence": 0.546,
    "category": "international",
    "terms_left": [
     "buffet",
@@ -763,7 +763,7 @@
    },
    "blindspot_score": 0.692,
    "blindspot_for": "gauche",
-   "divergence": 0.581,
+   "divergence": 0.571,
    "category": "politique",
    "terms_left": [
     "qu",
@@ -772,8 +772,8 @@
    ],
    "terms_right": [
     "gouvernement",
-    "projet",
-    "loi"
+    "loi",
+    "projet"
    ]
   },
   {
@@ -1055,7 +1055,7 @@
   {
    "title": "EPR : Macron va annoncer «dans quelques jours» huit nouveaux réacteurs",
    "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
-   "n_members": 39,
+   "n_members": 40,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -1080,6 +1080,36 @@
     "projets",
     "nouveaux projets",
     "ia"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : Marine Le Pen dénoncera la reconnaissance de l’État de Palestine si elle est élue",
+   "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-rencontrera-giorgia-meloni-ce-dimanche-en-italie-190173",
+   "n_members": 33,
+   "n_sources": 21,
+   "counts": {
+    "left": 3,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 3,
+    "opinion": 5
+   },
+   "blindspot_score": 0.4,
+   "blindspot_for": null,
+   "divergence": 0.511,
+   "category": "politique",
+   "terms_left": [
+    "hamas",
+    "association presse",
+    "terroriste"
+   ],
+   "terms_right": [
+    "reconnaissance état",
+    "état",
+    "état palestine"
    ]
   },
   {
@@ -1133,36 +1163,6 @@
    "category": "culture",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "France: l'eurodéputée Rima Hassan condamnée à six de mois de prison avec sursis pour apologie du terrorisme",
-   "url": "https://www.liberation.fr/societe/police-justice/apologie-du-terrorisme-leurodeputee-lfi-rima-hassan-attend-son-jugement-ce-lundi-20261130_LFWYVSOWCRDEHNJKYNZSWJSBTU/",
-   "n_members": 23,
-   "n_sources": 20,
-   "counts": {
-    "left": 5,
-    "centre": 9,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 8,
-    "mixte": 7,
-    "opinion": 5
-   },
-   "blindspot_score": 0.091,
-   "blindspot_for": null,
-   "divergence": 0.121,
-   "category": "société",
-   "terms_left": [
-    "inéligibilité",
-    "hassan condamnée",
-    "condamnée"
-   ],
-   "terms_right": [
-    "loi",
-    "black",
-    "friday"
-   ]
   }
  ]
 }
