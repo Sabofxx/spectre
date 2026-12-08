@@ -1,6 +1,6 @@
 {
  "week": "2026-W50",
- "generated_at": "2026-12-08T09:00:41+00:00",
+ "generated_at": "2026-12-08T21:11:10+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -21,7 +21,7 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.129,
+   "divergence": 0.128,
    "category": "international",
    "terms_left": [
     "espionnage",
@@ -51,7 +51,7 @@
    },
    "blindspot_score": 0.048,
    "blindspot_for": null,
-   "divergence": 0.262,
+   "divergence": 0.267,
    "category": "international",
    "terms_left": [
     "extrême droite",
@@ -60,14 +60,74 @@
    ],
    "terms_right": [
     "législatives espagne",
-    "droites",
-    "majorité absolue"
+    "majorité",
+    "absolue"
    ]
   },
   {
-   "title": "DIRECT. Banquet du Canon français à Vannes: 1.000 manifestants sur place, trois personnes en garde à vue",
+   "title": "8 nouveaux EPR2 annoncés par Macron en France : où seront construits ces réacteurs ? (CARTE)",
+   "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
+   "n_members": 96,
+   "n_sources": 36,
+   "counts": {
+    "left": 6,
+    "centre": 20,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 21,
+    "mixte": 11,
+    "opinion": 4
+   },
+   "blindspot_score": 0.25,
+   "blindspot_for": null,
+   "divergence": 0.409,
+   "category": "économie",
+   "terms_left": [
+    "sites",
+    "epr",
+    "relance"
+   ],
+   "terms_right": [
+    "france",
+    "programme",
+    "projets"
+   ]
+  },
+  {
+   "title": "Budget de la Sécurité sociale 2027 : Sébastien Lecornu engage la responsabilité du gouvernement, premier 49.3 d'une longue série",
+   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
+   "n_members": 165,
+   "n_sources": 35,
+   "counts": {
+    "left": 6,
+    "centre": 14,
+    "right": 15
+   },
+   "style_counts": {
+    "factuel": 18,
+    "mixte": 10,
+    "opinion": 7
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.277,
+   "category": "politique",
+   "terms_left": [
+    "passer",
+    "copie",
+    "vote"
+   ],
+   "terms_right": [
+    "étudiants",
+    "nationale",
+    "assemblée"
+   ]
+  },
+  {
+   "title": "Canon français : à Vannes, la fête loin de la politique",
    "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
-   "n_members": 206,
+   "n_members": 207,
    "n_sources": 32,
    "counts": {
     "left": 8,
@@ -81,23 +141,53 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.213,
+   "divergence": 0.194,
    "category": "société",
    "terms_left": [
     "droite",
     "extrême droite",
-    "extrême"
+    "préfecture"
    ],
    "terms_right": [
     "violences",
-    "convives",
-    "canon"
+    "canon",
+    "canon français"
+   ]
+  },
+  {
+   "title": "Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html",
+   "n_members": 60,
+   "n_sources": 31,
+   "counts": {
+    "left": 7,
+    "centre": 15,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 12,
+    "opinion": 3
+   },
+   "blindspot_score": 0.125,
+   "blindspot_for": null,
+   "divergence": 0.423,
+   "category": "société",
+   "terms_left": [
+    "éducation",
+    "ministre",
+    "mouvement"
+   ],
+   "terms_right": [
+    "étudiants",
+    "lycéens étudiants",
+    "places supplémentaires"
    ]
   },
   {
    "title": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
    "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-rencontrera-giorgia-meloni-ce-dimanche-en-italie-190173",
-   "n_members": 87,
+   "n_members": 88,
    "n_sources": 30,
    "counts": {
     "left": 5,
@@ -111,53 +201,53 @@
    },
    "blindspot_score": 0.375,
    "blindspot_for": null,
-   "divergence": 0.346,
+   "divergence": 0.333,
    "category": "politique",
    "terms_left": [
+    "fête",
     "italien",
-    "conseil italien",
-    "fête"
+    "conseil italien"
    ],
    "terms_right": [
     "italie",
     "lci",
-    "espagne"
+    "européenne"
    ]
   },
   {
-   "title": "Nucléaire : Emmanuel Macron donne le coup d’envoi du nouveau programme ce mardi, les sites des huit réacteurs supplémentaires dévoilés",
-   "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
-   "n_members": 70,
-   "n_sources": 30,
+   "title": "Présidentielle 2027 : un sondage donne pour la première fois David Lisnard vainqueur au second tour face à Marine Le Pen",
+   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
+   "n_members": 154,
+   "n_sources": 28,
    "counts": {
-    "left": 5,
-    "centre": 16,
-    "right": 9
+    "left": 4,
+    "centre": 13,
+    "right": 11
    },
    "style_counts": {
-    "factuel": 17,
-    "mixte": 9,
-    "opinion": 4
+    "factuel": 15,
+    "mixte": 7,
+    "opinion": 6
    },
-   "blindspot_score": 0.286,
+   "blindspot_score": 0.467,
    "blindspot_for": null,
-   "divergence": 0.529,
-   "category": "environnement",
+   "divergence": 0.598,
+   "category": "politique",
    "terms_left": [
-    "réacteurs nucléaires",
-    "nucléaires",
-    "nucléaire"
+    "pouvoir",
+    "ipsos",
+    "edouard"
    ],
    "terms_right": [
-    "projets",
-    "ia",
-    "emmanuel macron"
+    "tour",
+    "lisnard",
+    "david lisnard"
    ]
   },
   {
    "title": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement pour succéder à Benjamin Netanyahou",
    "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
-   "n_members": 117,
+   "n_members": 125,
    "n_sources": 28,
    "counts": {
     "left": 7,
@@ -171,7 +261,7 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.38,
+   "divergence": 0.358,
    "category": "international",
    "terms_left": [
     "parti",
@@ -182,66 +272,6 @@
     "netanyahou",
     "benjamin",
     "ministre"
-   ]
-  },
-  {
-   "title": "Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html",
-   "n_members": 49,
-   "n_sources": 28,
-   "counts": {
-    "left": 6,
-    "centre": 15,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 10,
-    "opinion": 2
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.471,
-   "category": "société",
-   "terms_left": [
-    "ministre",
-    "éducation",
-    "retenir annonces"
-   ],
-   "terms_right": [
-    "gouvernement",
-    "lycéens étudiants",
-    "nouvelles"
-   ]
-  },
-  {
-   "title": "Présidentielle 2027 : David Lisnard donné à égalité au second tour face à Marine Le Pen dans un sondage",
-   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 148,
-   "n_sources": 27,
-   "counts": {
-    "left": 4,
-    "centre": 13,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 7,
-    "opinion": 5
-   },
-   "blindspot_score": 0.429,
-   "blindspot_for": null,
-   "divergence": 0.599,
-   "category": "politique",
-   "terms_left": [
-    "pouvoir",
-    "ipsos",
-    "monde"
-   ],
-   "terms_right": [
-    "tour",
-    "lisnard",
-    "david lisnard"
    ]
   },
   {
@@ -261,12 +291,12 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.436,
+   "divergence": 0.439,
    "category": "économie",
    "terms_left": [
-    "gourou",
     "capitalisme",
-    "buffet"
+    "gourou",
+    "cœur"
    ],
    "terms_right": [
     "buffett",
@@ -275,9 +305,9 @@
    ]
   },
   {
-   "title": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
+   "title": "Pourquoi la fusion entre Tesla et SpaceX a capoté “à la dernière minute”",
    "url": "https://www.alternatives-economiques.fr/pourquoi-les-constructeurs-chinois-ne-vont-pas-supplanter-renault-ou-volkswagen-en-europe_01-12",
-   "n_members": 40,
+   "n_members": 42,
    "n_sources": 27,
    "counts": {
     "left": 5,
@@ -291,53 +321,53 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.754,
+   "divergence": 0.713,
    "category": "économie",
    "terms_left": [
+    "fusion",
     "accord",
-    "entreprises",
-    "spacex"
+    "entreprises"
    ],
    "terms_right": [
     "france",
-    "états-unis",
+    "tesla",
     "français"
    ]
   },
   {
-   "title": "Politique. Budget 2027 : Sébastien Lecornu devrait dégainer le 49.3 ce mardi, le gouvernement fait des concessions sur les retraites",
-   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 109,
+   "title": "Écoles, hôpitaux, logements : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France à la chaleur",
+   "url": "https://www.sudouest.fr/faits-divers/affaire-epstein/etats-unis-les-deputes-adoptent-une-loi-pour-forcer-la-diffusion-de-tous-les-documents-de-l-affaire-epstein-31750194.php",
+   "n_members": 63,
    "n_sources": 26,
    "counts": {
-    "left": 3,
-    "centre": 11,
-    "right": 12
+    "left": 5,
+    "centre": 13,
+    "right": 8
    },
    "style_counts": {
     "factuel": 15,
     "mixte": 7,
     "opinion": 4
    },
-   "blindspot_score": 0.6,
-   "blindspot_for": "gauche",
-   "divergence": 0.372,
-   "category": "politique",
+   "blindspot_score": 0.231,
+   "blindspot_for": null,
+   "divergence": 0.514,
+   "category": "société",
    "terms_left": [
-    "ps",
-    "mesures",
-    "vote"
+    "france",
+    "plan",
+    "adapter"
    ],
    "terms_right": [
-    "étudiants",
-    "lycéens étudiants",
-    "censure"
+    "gouvernement",
+    "budget",
+    "soumises loi"
    ]
   },
   {
-   "title": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
+   "title": "El Niño : l'essentiel de la semaine",
    "url": "https://www.bfmtv.com/economie/entreprises/defense/nous-sommes-en-retard-l-armee-de-l-air-n-exclut-pas-d-acheter-des-drones-de-combat-collaboratifs-a-l-etranger-pour-voler-avec-le-rafale-f5_AN-202611270478.html",
-   "n_members": 59,
+   "n_members": 60,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -351,7 +381,7 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.648,
+   "divergence": 0.647,
    "category": "environnement",
    "terms_left": [
     "climatique",
@@ -361,7 +391,7 @@
    "terms_right": [
     "qu",
     "présidentielle",
-    "faut"
+    "ancien"
    ]
   },
   {
@@ -397,7 +427,7 @@
   {
    "title": "Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier grand meeting à Paris",
    "url": "https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique",
-   "n_members": 70,
+   "n_members": 71,
    "n_sources": 25,
    "counts": {
     "left": 4,
@@ -411,7 +441,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.334,
+   "divergence": 0.324,
    "category": "politique",
    "terms_left": [
     "proportionnelle",
@@ -419,39 +449,9 @@
     "victoire primaire"
    ],
    "terms_right": [
-    "socialiste",
-    "mélenchon",
-    "paris raphaël"
-   ]
-  },
-  {
-   "title": "Écoles, hôpitaux, logements : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France à la chaleur",
-   "url": "https://www.sudouest.fr/faits-divers/affaire-epstein/etats-unis-les-deputes-adoptent-une-loi-pour-forcer-la-diffusion-de-tous-les-documents-de-l-affaire-epstein-31750194.php",
-   "n_members": 62,
-   "n_sources": 25,
-   "counts": {
-    "left": 4,
-    "centre": 13,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 6,
-    "opinion": 4
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.521,
-   "category": "société",
-   "terms_left": [
-    "parisien",
     "france",
-    "ministre"
-   ],
-   "terms_right": [
-    "gouvernement",
-    "logement",
-    "veto maires"
+    "paris raphaël",
+    "mélenchon"
    ]
   },
   {
@@ -471,17 +471,17 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.363,
+   "divergence": 0.359,
    "category": "société",
    "terms_left": [
-    "tué policiers",
-    "tué",
-    "emmanuel"
+    "rue",
+    "maintien",
+    "maintien ordre"
    ],
    "terms_right": [
     "paris",
-    "avenue lamoricière",
-    "lamoricière"
+    "hommage",
+    "projet"
    ]
   },
   {
@@ -501,17 +501,77 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.806,
+   "divergence": 0.808,
    "category": "sciences-tech",
    "terms_left": [
     "alerte",
-    "chiffrement",
-    "cryptomonnaies"
+    "sécurité",
+    "cryptographie"
    ],
    "terms_right": [
     "fois",
-    "cours",
-    "euros"
+    "euros",
+    "cours"
+   ]
+  },
+  {
+   "title": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+   "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+   "n_members": 51,
+   "n_sources": 24,
+   "counts": {
+    "left": 7,
+    "centre": 11,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": -0.077,
+   "blindspot_for": null,
+   "divergence": 0.529,
+   "category": "international",
+   "terms_left": [
+    "force",
+    "qu",
+    "internationale"
+   ],
+   "terms_right": [
+    "chef",
+    "hamas",
+    "militaire hamas"
+   ]
+  },
+  {
+   "title": "Ulrich Siegmund, le visage de l’extrême droite au pouvoir en Allemagne",
+   "url": "https://www.liberation.fr/international/europe/allemagne-en-saxe-anhalt-les-services-de-renseignements-a-lepreuve-dune-victoire-de-lextreme-droite-20261207_VRMIDKCTPVB2FMCCC7K44GZRZE/",
+   "n_members": 45,
+   "n_sources": 24,
+   "counts": {
+    "left": 5,
+    "centre": 12,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 6,
+    "opinion": 3
+   },
+   "blindspot_score": 0.167,
+   "blindspot_for": null,
+   "divergence": 0.437,
+   "category": "international",
+   "terms_left": [
+    "land",
+    "pouvoir",
+    "alternative"
+   ],
+   "terms_right": [
+    "allemande",
+    "allemagne",
+    "région"
    ]
   },
   {
@@ -531,12 +591,12 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.573,
+   "divergence": 0.569,
    "category": "politique",
    "terms_left": [
-    "havre jean-luc",
     "campagne",
-    "avion"
+    "roussel",
+    "fabien"
    ],
    "terms_right": [
     "françois hollande",
@@ -545,9 +605,39 @@
    ]
   },
   {
-   "title": "Le JT de 13 heures de TF1 du samedi 5 décembre 2026",
+   "title": "Vincent Bolloré giflé dans l'enceinte du tribunal de Paris juste avant son procès",
+   "url": "https://information.tv5monde.com/international/philippines-son-proces-en-destitution-sara-duterte-denonce-une-persecution-2847846",
+   "n_members": 66,
+   "n_sources": 23,
+   "counts": {
+    "left": 7,
+    "centre": 13,
+    "right": 3
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 7,
+    "opinion": 2
+   },
+   "blindspot_score": -0.4,
+   "blindspot_for": null,
+   "divergence": 0.427,
+   "category": "société",
+   "terms_left": [
+    "milliardaire",
+    "droite",
+    "extrême"
+   ],
+   "terms_right": [
+    "tribunal paris",
+    "paris",
+    "homme"
+   ]
+  },
+  {
+   "title": "Le JT de 13 heures de TF1 du dimanche 6 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 63,
+   "n_members": 64,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -583,83 +673,23 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.729,
+   "divergence": 0.753,
    "category": "international",
    "terms_left": [
     "russe",
-    "dénoncent",
-    "londres dénoncent"
+    "paris londres",
+    "paris"
    ],
    "terms_right": [
     "appel",
     "europe",
-    "monde"
-   ]
-  },
-  {
-   "title": "Vincent Bolloré giflé dans l'enceinte du tribunal de Paris juste avant son procès",
-   "url": "https://information.tv5monde.com/international/philippines-son-proces-en-destitution-sara-duterte-denonce-une-persecution-2847846",
-   "n_members": 57,
-   "n_sources": 23,
-   "counts": {
-    "left": 7,
-    "centre": 13,
-    "right": 3
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": -0.4,
-   "blindspot_for": null,
-   "divergence": 0.534,
-   "category": "société",
-   "terms_left": [
-    "procès",
-    "droite",
-    "extrême"
-   ],
-   "terms_right": [
-    "paris",
-    "tribunal paris",
-    "ans"
-   ]
-  },
-  {
-   "title": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
-   "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
-   "n_members": 50,
-   "n_sources": 23,
-   "counts": {
-    "left": 7,
-    "centre": 11,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 7,
-    "opinion": 3
-   },
-   "blindspot_score": -0.167,
-   "blindspot_for": null,
-   "divergence": 0.538,
-   "category": "international",
-   "terms_left": [
-    "force",
-    "qu",
-    "internationale"
-   ],
-   "terms_right": [
-    "chef",
-    "militaire hamas",
-    "hamas"
+    "france"
    ]
   },
   {
    "title": "Notre-Dame de Paris : inauguration des nouveaux vitraux en présence d'Emmanuel Macron, malgré les critiques",
    "url": "https://www.tf1info.fr/traditions-et-patrimoine/notre-dame-de-paris-les-vitraux-contemporains-devoiles-lundi-7-decembre-en-presence-d-emmanuel-macron-2479600.html",
-   "n_members": 45,
+   "n_members": 46,
    "n_sources": 23,
    "counts": {
     "left": 3,
@@ -673,23 +703,23 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.485,
+   "divergence": 0.412,
    "category": "société",
    "terms_left": [
+    "artiste claire",
     "inaugure",
-    "macron inaugure",
-    "viollet-le-duc"
+    "macron inaugure"
    ],
    "terms_right": [
     "notre-dame paris",
-    "notre-dame",
-    "jour"
+    "ans",
+    "paris"
    ]
   },
   {
    "title": "Le tueur en série Francis Heaulme est mort en détention à l'âge de 67 ans",
    "url": "https://www.nicematin.com/faits-divers/on-vous-raconte-le-jour-ou-francis-heaulme-a-ete-interne-a-antibes-259163",
-   "n_members": 36,
+   "n_members": 38,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -703,7 +733,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.254,
+   "divergence": 0.255,
    "category": "faits-divers",
    "terms_left": [
     "prison",
@@ -719,7 +749,7 @@
   {
    "title": "Budget : le RN pourrait ne pas censurer le gouvernement en cas de « budget réversible »",
    "url": "https://www.liberation.fr/politique/contre-le-canon-francais-glucksmann-propose-les-couscous-de-la-republique-les-pots-de-la-liberte-lapero-de-la-solidarite-20261201_SWCGA2J43FDBBGYFVJYPVGSUGE/",
-   "n_members": 72,
+   "n_members": 74,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -733,7 +763,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.574,
+   "divergence": 0.576,
    "category": "politique",
    "terms_left": [
     "enquêtes",
@@ -742,8 +772,8 @@
    ],
    "terms_right": [
     "chenu président",
-    "gouvernement",
-    "français"
+    "français",
+    "canon français"
    ]
   },
   {
@@ -763,17 +793,47 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.739,
+   "divergence": 0.738,
    "category": "politique",
    "terms_left": [
+    "candidats",
     "marine pen",
-    "pen",
-    "marine"
+    "pen"
    ],
    "terms_right": [
-    "conseil",
-    "conseil constitutionnel",
-    "constitutionnel"
+    "retailleau saisit",
+    "saisit conseil",
+    "conseil constitutionnel"
+   ]
+  },
+  {
+   "title": "Donald Trump menace de retirer des troupes du continent européen en cas de paralysie budgétaire au Congrès",
+   "url": "https://www.courrierinternational.com/article/reportage-en-estonie-les-larmes-coulent-a-la-frontiere-avec-la-russie-bientot-fermee_290733",
+   "n_members": 60,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.484,
+   "category": "international",
+   "terms_left": [
+    "estonie ferme",
+    "ferme frontière",
+    "guerre ukraine"
+   ],
+   "terms_right": [
+    "français",
+    "ministre",
+    "europe"
    ]
   },
   {
@@ -793,7 +853,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.568,
+   "divergence": 0.57,
    "category": "politique",
    "terms_left": [
     "pen",
@@ -807,39 +867,39 @@
    ]
   },
   {
-   "title": "Menace russe: Jean-Noël Barrot évoque une \"pression qui évolue\" pour \"diviser les Européens\"",
-   "url": "https://www.courrierinternational.com/article/reportage-en-estonie-les-larmes-coulent-a-la-frontiere-avec-la-russie-bientot-fermee_290733",
-   "n_members": 58,
-   "n_sources": 22,
+   "title": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+   "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/02/que-toute-la-lumiere-soit-faite-sur-ce-drame-le-depute-insoumis-raphael-arnault-prend-la-parole-sur-l-affaire-deranque",
+   "n_members": 80,
+   "n_sources": 21,
    "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 7
+    "left": 3,
+    "centre": 9,
+    "right": 9
    },
    "style_counts": {
-    "factuel": 14,
+    "factuel": 10,
     "mixte": 6,
-    "opinion": 2
+    "opinion": 5
    },
-   "blindspot_score": 0.273,
+   "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.486,
-   "category": "international",
+   "divergence": 0.35,
+   "category": "politique",
    "terms_left": [
-    "estonie ferme",
-    "ferme frontière",
-    "guerre ukraine"
+    "droite",
+    "extrême",
+    "extrême droite"
    ],
    "terms_right": [
-    "français",
-    "ministre",
-    "europe"
+    "quentin",
+    "jeune",
+    "quentin deranque"
    ]
   },
   {
-   "title": "« Une violence alarmante » : en Papouasie, des affrontements entre des indépendantistes et les forces indonésiennes font 64 morts",
+   "title": "Indonésie : des centaines de personnes évacuées en Papouasie en raison de violences",
    "url": "https://www.sudouest.fr/international/grece-deux-migrants-retrouves-morts-et-plus-de-400-personnes-secourues-au-large-de-la-crete-31707366.php",
-   "n_members": 58,
+   "n_members": 59,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -867,9 +927,9 @@
    ]
   },
   {
-   "title": "Grève des remorqueurs reconduite dans les ports français, des navires commerciaux toujours bloqués",
+   "title": "Les marins remorqueurs suspendent la grève, mais menacent de la reprendre le 15 décembre",
    "url": "https://www.leprogres.fr/transport/2026/12/01/fete-des-lumieres-2026-tram-metro-comment-circuler-en-transports-en-commun-pendant-les-festivites",
-   "n_members": 55,
+   "n_members": 56,
    "n_sources": 21,
    "counts": {
     "left": 3,
@@ -885,16 +945,8 @@
    "blindspot_for": null,
    "divergence": 0.739,
    "category": "société",
-   "terms_left": [
-    "colère",
-    "rien",
-    "français"
-   ],
-   "terms_right": [
-    "france",
-    "jusqu",
-    "fête"
-   ]
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
@@ -913,53 +965,23 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.193,
+   "divergence": 0.234,
    "category": "sport",
    "terms_left": [
     "natation léon",
-    "mètres",
-    "monde petit"
+    "décroche",
+    "termine"
    ],
    "terms_right": [
-    "natation petit",
-    "mondiaux petit",
-    "record france"
+    "bassin",
+    "petit bassin",
+    "petit"
    ]
   },
   {
-   "title": "Mort de Quentin Deranque: ce que contiennent les messages entre Raphaël Arnault et les mis en cause après les faits",
-   "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/02/que-toute-la-lumiere-soit-faite-sur-ce-drame-le-depute-insoumis-raphael-arnault-prend-la-parole-sur-l-affaire-deranque",
-   "n_members": 67,
-   "n_sources": 20,
-   "counts": {
-    "left": 3,
-    "centre": 8,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 6,
-    "opinion": 5
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.513,
-   "category": "politique",
-   "terms_left": [
-    "contrairement",
-    "informé",
-    "affirmations"
-   ],
-   "terms_right": [
-    "deranque",
-    "quentin",
-    "quentin deranque"
-   ]
-  },
-  {
-   "title": "Un pilote américain de F-16 secouru après un crash près du détroit d'Ormuz",
-   "url": "https://www.lefigaro.fr/international/cuba-un-petit-avion-lance-au-dessus-de-la-havane-des-tracts-appelant-a-l-independance-le-president-denonce-une-escalade-agressive-20261204",
-   "n_members": 41,
+   "title": "Cuba : le pilote de l'avion qui lançait des tracts au-dessus de La Havane porté disparu après un crash",
+   "url": "https://www.ladepeche.fr/2026/12/03/ladolescent-de-13-ans-venait-de-descendre-du-bus-scolaire-en-traversant-la-route-il-est-mortellement-fauche-par-un-motard-pres-de-toulouse-13685113.php",
+   "n_members": 48,
    "n_sources": 20,
    "counts": {
     "left": 3,
@@ -973,23 +995,45 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.566,
+   "divergence": 0.579,
    "category": "international",
    "terms_left": [
-    "chasse",
-    "avion chasse",
-    "iran"
+    "iran",
+    "peuple cubain",
+    "cubain"
    ],
    "terms_right": [
     "tracts",
-    "pilote",
-    "cuba"
+    "cuba",
+    "crash"
    ]
   },
   {
-   "title": "Attentat de la basilique Notre-Dame à Nice: Brahim Aouissaoui rejugé en appel, 6 ans après la mort de Nadine, Vincent et Simone",
+   "title": "Nasa: les premières images du télescope Roman",
+   "url": "https://www.numerama.com/sciences/2389027-400-teraoctets-2-milliards-detoiles-le-satellite-gaia-revele-les-chiffres-vertigineux-de-son-dernier-catalogue.html",
+   "n_members": 30,
+   "n_sources": 20,
+   "counts": {
+    "left": 2,
+    "centre": 14,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 4,
+    "opinion": 1
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": null,
+   "category": "sciences-tech",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
+   "title": "« Cet appel est évidemment une nouvelle souffrance infligée aux victimes » : le procès en appel du terroriste de Notre-Dame à Nice débute ce lundi 7 décembre",
    "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
-   "n_members": 28,
+   "n_members": 29,
    "n_sources": 20,
    "counts": {
     "left": 6,
@@ -1017,9 +1061,39 @@
    ]
   },
   {
+   "title": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
+   "n_members": 38,
+   "n_sources": 19,
+   "counts": {
+    "left": 3,
+    "centre": 12,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 4,
+    "opinion": 1
+   },
+   "blindspot_score": 0.143,
+   "blindspot_for": null,
+   "divergence": 0.732,
+   "category": "international",
+   "terms_left": [
+    "russes",
+    "direct",
+    "projet"
+   ],
+   "terms_right": [
+    "russie",
+    "front",
+    "poutine"
+   ]
+  },
+  {
    "title": "Budget 2027 : le Sénat s'oppose frontalement au gouvernement sur le photovoltaïque",
    "url": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html",
-   "n_members": 35,
+   "n_members": 36,
    "n_sources": 19,
    "counts": {
     "left": 5,
@@ -1033,12 +1107,12 @@
    },
    "blindspot_score": 0.091,
    "blindspot_for": null,
-   "divergence": 0.815,
+   "divergence": 0.82,
    "category": "politique",
    "terms_left": [
     "nouveau",
-    "fonctionnement",
-    "réduit"
+    "réduit",
+    "payer"
    ],
    "terms_right": [
     "gouvernement",
@@ -1063,7 +1137,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.604,
+   "divergence": 0.611,
    "category": "international",
    "terms_left": [
     "direct",
@@ -1071,9 +1145,9 @@
     "nouveau"
    ],
    "terms_right": [
-    "drone",
+    "russe",
     "noël",
-    "sapin"
+    "place"
    ]
   },
   {
@@ -1102,75 +1176,9 @@
    ],
    "terms_right": [
     "guerre",
-    "ordre cgt",
-    "plainte service"
+    "plainte service",
+    "ordre cgt"
    ]
-  },
-  {
-   "title": "Angers : une manifestation interdite perturbe le marché de Noël, quinze personnes interpellées",
-   "url": "https://fr.euronews.com/video/2026/11/26/allemagne-les-marches-de-noel-ouvrent-dans-tout-le-pays-sous-haute-securite",
-   "n_members": 39,
-   "n_sources": 17,
-   "counts": {
-    "left": 0,
-    "centre": 9,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 3,
-    "opinion": 3
-   },
-   "blindspot_score": 1.0,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "société",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Au moins 3 m0rts dans des inondations liées à El Niño",
-   "url": "https://information.tv5monde.com/international/des-milliers-de-personnes-affectees-par-des-inondations-dans-le-nord-du-perou-2847328",
-   "n_members": 32,
-   "n_sources": 17,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 3,
-    "opinion": 2
-   },
-   "blindspot_score": 0.143,
-   "blindspot_for": null,
-   "divergence": 0.5,
-   "category": "international",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "VIDEO. Le loup « mal-aimé » d’Intermarché est de retour : découvrez la nouvelle publicité émouvante de Noël",
-   "url": "https://www.numerama.com/politique/2391845-retour-du-loup-dintermarche-a-quelle-heure-et-sur-quelle-chaine-sera-devoilee-la-nouvelle-publicite-de-noel.html",
-   "n_members": 30,
-   "n_sources": 17,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.429,
-   "blindspot_for": null,
-   "divergence": null,
-   "category": "économie",
-   "terms_left": [],
-   "terms_right": []
   }
  ]
 }
