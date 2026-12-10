@@ -1,13 +1,13 @@
 {
  "week": "2026-W50",
- "generated_at": "2026-12-09T19:58:55+00:00",
+ "generated_at": "2026-12-10T08:42:06+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
    "title": "8 nouveaux EPR2 annoncés par Macron en France : où seront construits ces réacteurs ? (CARTE)",
    "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
-   "n_members": 103,
+   "n_members": 104,
    "n_sources": 39,
    "counts": {
     "left": 7,
@@ -21,7 +21,7 @@
    },
    "blindspot_score": 0.263,
    "blindspot_for": null,
-   "divergence": 0.362,
+   "divergence": 0.36,
    "category": "économie",
    "terms_left": [
     "sites",
@@ -36,8 +36,8 @@
   },
   {
    "title": "Prévenu « tout de suite »… Un dirigeant de Nvidia met à mal la défense de Jensen Huang",
-   "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-le-tech-flash-nvidia-j-huang-au-coeur-d-une-affaire-d-espionnage-par-julien-thibaud-09-11_VN-202611090940.html",
-   "n_members": 433,
+   "url": "https://www.europe1.fr/international/nvidia-jensen-huang-affronte-le-congres-pour-sa-premiere-audition-publique-ce-jeudi-1249961",
+   "n_members": 382,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -51,17 +51,17 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.13,
+   "divergence": 0.133,
    "category": "international",
    "terms_left": [
-    "espionnage",
     "chute jensen",
-    "chute"
+    "chute",
+    "espionnage"
    ],
    "terms_right": [
     "américain",
-    "scandale nvidia",
-    "scandale"
+    "scandale",
+    "scandale nvidia"
    ]
   },
   {
@@ -81,7 +81,7 @@
    },
    "blindspot_score": 0.048,
    "blindspot_for": null,
-   "divergence": 0.266,
+   "divergence": 0.265,
    "category": "international",
    "terms_left": [
     "extrême droite",
@@ -97,7 +97,7 @@
   {
    "title": "Budget de la Sécurité sociale 2027 : Sébastien Lecornu engage la responsabilité du gouvernement, premier 49.3 d'une longue série",
    "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 200,
+   "n_members": 207,
    "n_sources": 35,
    "counts": {
     "left": 6,
@@ -111,23 +111,53 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.233,
+   "divergence": 0.221,
    "category": "politique",
    "terms_left": [
+    "budget sébastien",
     "milliards",
-    "sécu",
-    "budget sébastien"
+    "sécu"
    ],
    "terms_right": [
-    "étudiants",
     "nationale",
-    "assemblée nationale"
+    "assemblée nationale",
+    "assemblée"
+   ]
+  },
+  {
+   "title": "Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html",
+   "n_members": 63,
+   "n_sources": 33,
+   "counts": {
+    "left": 8,
+    "centre": 15,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 13,
+    "opinion": 4
+   },
+   "blindspot_score": 0.111,
+   "blindspot_for": null,
+   "divergence": 0.414,
+   "category": "société",
+   "terms_left": [
+    "éducation",
+    "mouvement",
+    "ministre"
+   ],
+   "terms_right": [
+    "places supplémentaires",
+    "étudiants",
+    "lycéens étudiants"
    ]
   },
   {
    "title": "Canon français : à Vannes, la fête loin de la politique",
    "url": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html",
-   "n_members": 207,
+   "n_members": 208,
    "n_sources": 32,
    "counts": {
     "left": 8,
@@ -141,47 +171,47 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.186,
+   "divergence": 0.181,
    "category": "société",
    "terms_left": [
-    "pays",
     "basque",
-    "pays basque"
+    "pays basque",
+    "pays"
    ],
    "terms_right": [
     "violences",
     "canon",
-    "canon français"
+    "manifestation"
    ]
   },
   {
-   "title": "Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html",
-   "n_members": 62,
-   "n_sources": 32,
+   "title": "Présidentielle 2027 : un sondage Odoxa donne David Lisnard vainqueur au second tour face à Marine Le Pen, le premier depuis mars à donner le RN potentiellement perdant",
+   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
+   "n_members": 170,
+   "n_sources": 30,
    "counts": {
-    "left": 8,
-    "centre": 15,
-    "right": 9
+    "left": 4,
+    "centre": 13,
+    "right": 13
    },
    "style_counts": {
-    "factuel": 16,
-    "mixte": 13,
-    "opinion": 3
+    "factuel": 15,
+    "mixte": 8,
+    "opinion": 7
    },
-   "blindspot_score": 0.059,
+   "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.419,
-   "category": "société",
+   "divergence": 0.552,
+   "category": "politique",
    "terms_left": [
-    "éducation",
-    "mouvement",
-    "ministre"
+    "pouvoir",
+    "démocrates",
+    "large"
    ],
    "terms_right": [
-    "étudiants",
-    "places supplémentaires",
-    "lycéens étudiants"
+    "tour",
+    "marine",
+    "marine pen"
    ]
   },
   {
@@ -201,53 +231,23 @@
    },
    "blindspot_score": 0.375,
    "blindspot_for": null,
-   "divergence": 0.309,
+   "divergence": 0.317,
    "category": "politique",
    "terms_left": [
-    "extrême",
     "rapprochement",
-    "italien"
+    "présidente",
+    "pen giorgia"
    ],
    "terms_right": [
     "italie",
-    "européenne",
-    "espagne"
+    "état",
+    "marine pen"
    ]
   },
   {
-   "title": "Présidentielle 2027 : un sondage donne pour la première fois David Lisnard vainqueur au second tour face à Marine Le Pen",
-   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 164,
-   "n_sources": 29,
-   "counts": {
-    "left": 4,
-    "centre": 13,
-    "right": 12
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 7,
-    "opinion": 7
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.567,
-   "category": "politique",
-   "terms_left": [
-    "ipsos",
-    "pouvoir",
-    "edouard"
-   ],
-   "terms_right": [
-    "tour",
-    "lisnard",
-    "présidentielle"
-   ]
-  },
-  {
-   "title": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement pour succéder à Benjamin Netanyahou",
+   "title": "Israël: Eisenkot soumet son gouvernement au vote de la Knesset et espère tourner la page Netanyahu",
    "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
-   "n_members": 140,
+   "n_members": 149,
    "n_sources": 28,
    "counts": {
     "left": 7,
@@ -261,17 +261,17 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.309,
+   "divergence": 0.285,
    "category": "international",
    "terms_left": [
+    "israël gadi",
     "parti",
-    "formé",
-    "affirme"
+    "tourner page"
    ],
    "terms_right": [
     "benjamin",
     "netanyahou",
-    "succéder"
+    "netanyahu"
    ]
   },
   {
@@ -313,17 +313,47 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.712,
+   "divergence": 0.707,
    "category": "économie",
    "terms_left": [
     "fusion",
-    "accord",
-    "entreprises"
+    "entreprises",
+    "accord"
    ],
    "terms_right": [
     "france",
-    "tesla",
-    "qu"
+    "ans",
+    "tesla"
+   ]
+  },
+  {
+   "title": "2027 sera «très probablement» l'année la plus chaude sur la planète, selon la météo britannique",
+   "url": "https://www.bfmtv.com/economie/entreprises/defense/nous-sommes-en-retard-l-armee-de-l-air-n-exclut-pas-d-acheter-des-drones-de-combat-collaboratifs-a-l-etranger-pour-voler-avec-le-rafale-f5_AN-202611270478.html",
+   "n_members": 65,
+   "n_sources": 26,
+   "counts": {
+    "left": 5,
+    "centre": 14,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 17,
+    "mixte": 7,
+    "opinion": 2
+   },
+   "blindspot_score": 0.167,
+   "blindspot_for": null,
+   "divergence": 0.64,
+   "category": "environnement",
+   "terms_left": [
+    "climatique",
+    "enregistrée france",
+    "publication"
+   ],
+   "terms_right": [
+    "qu",
+    "présidentielle",
+    "année"
    ]
   },
   {
@@ -343,47 +373,77 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.525,
+   "divergence": 0.528,
    "category": "société",
    "terms_left": [
     "plan",
     "france",
-    "adapter"
+    "climatique"
    ],
    "terms_right": [
     "logement",
-    "soumises loi",
-    "soumises"
+    "communes",
+    "budget"
    ]
   },
   {
-   "title": "El Niño : l'essentiel de la semaine",
-   "url": "https://www.bfmtv.com/economie/entreprises/defense/nous-sommes-en-retard-l-armee-de-l-air-n-exclut-pas-d-acheter-des-drones-de-combat-collaboratifs-a-l-etranger-pour-voler-avec-le-rafale-f5_AN-202611270478.html",
-   "n_members": 60,
+   "title": "Jean-Luc Mélenchon se défend et LFI plaide des “erreurs” après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur Facebook",
+   "url": "https://www.europe1.fr/police-justice/municipales-a-saint-denis-enquete-ouverte-sur-les-liens-entre-lentourage-de-bally-bagayoko-et-des-narcotrafiquants-1250552",
+   "n_members": 52,
    "n_sources": 26,
    "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 7
+    "left": 6,
+    "centre": 10,
+    "right": 10
    },
    "style_counts": {
-    "factuel": 17,
+    "factuel": 12,
     "mixte": 7,
-    "opinion": 2
+    "opinion": 7
    },
-   "blindspot_score": 0.167,
+   "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.647,
-   "category": "environnement",
+   "divergence": 0.632,
+   "category": "politique",
    "terms_left": [
-    "climatique",
-    "publication",
-    "chaude"
+    "critiques",
+    "meeting",
+    "candidat"
    ],
    "terms_right": [
-    "qu",
-    "présidentielle",
-    "ancien"
+    "marine",
+    "pen",
+    "maire"
+   ]
+  },
+  {
+   "title": "Avenue Oussekine ou place Dreyfus : qui peut décider de rebaptiser une rue ?",
+   "url": "https://www.sudouest.fr/faits-divers/paris-un-hommage-a-malik-oussekine-quarante-ans-apres-sa-mort-en-marge-de-manifestations-etudiantes-31782771.php",
+   "n_members": 39,
+   "n_sources": 26,
+   "counts": {
+    "left": 6,
+    "centre": 11,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 8,
+    "opinion": 6
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.416,
+   "category": "société",
+   "terms_left": [
+    "ordre",
+    "maintien",
+    "maintien ordre"
+   ],
+   "terms_right": [
+    "avenue",
+    "avenue lamoricière",
+    "lamoricière"
    ]
   },
   {
@@ -433,17 +493,17 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.318,
+   "divergence": 0.313,
    "category": "politique",
    "terms_left": [
     "proportionnelle",
-    "veut",
-    "candidat"
+    "présidentielle raphaël",
+    "assemblée"
    ],
    "terms_right": [
     "candidature",
-    "présidentielle",
-    "paris"
+    "paris",
+    "france"
    ]
   },
   {
@@ -463,53 +523,23 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.393,
+   "divergence": 0.391,
    "category": "international",
    "terms_left": [
     "pouvoir",
-    "land",
-    "gouvernement"
+    "gouvernement",
+    "ministre-président"
    ],
    "terms_right": [
     "allemande",
-    "allemagne",
-    "région"
+    "région",
+    "allemagne"
    ]
   },
   {
-   "title": "Avenue Oussekine ou place Dreyfus : qui peut décider de rebaptiser une rue ?",
-   "url": "https://www.sudouest.fr/faits-divers/paris-un-hommage-a-malik-oussekine-quarante-ans-apres-sa-mort-en-marge-de-manifestations-etudiantes-31782771.php",
-   "n_members": 38,
-   "n_sources": 25,
-   "counts": {
-    "left": 6,
-    "centre": 11,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 8,
-    "opinion": 5
-   },
-   "blindspot_score": 0.143,
-   "blindspot_for": null,
-   "divergence": 0.431,
-   "category": "société",
-   "terms_left": [
-    "ordre",
-    "maintien",
-    "maintien ordre"
-   ],
-   "terms_right": [
-    "avenue",
-    "avenue lamoricière",
-    "lamoricière"
-   ]
-  },
-  {
-   "title": "Vincent Bolloré giflé dans l'enceinte du tribunal de Paris juste avant son procès",
+   "title": "VIDÉO. \"Vous avez volé Michel Rocard\" : Vincent Bolloré giflé dans l'enceinte du tribunal, un homme interpellé par les forces de l'ordre",
    "url": "https://information.tv5monde.com/international/philippines-son-proces-en-destitution-sara-duterte-denonce-une-persecution-2847846",
-   "n_members": 68,
+   "n_members": 71,
    "n_sources": 24,
    "counts": {
     "left": 7,
@@ -523,17 +553,17 @@
    },
    "blindspot_score": -0.4,
    "blindspot_for": null,
-   "divergence": 0.416,
+   "divergence": 0.376,
    "category": "société",
    "terms_left": [
     "milliardaire",
-    "droite",
-    "michel"
+    "michel",
+    "droite"
    ],
    "terms_right": [
+    "homme",
     "paris",
-    "tribunal paris",
-    "bolloré jugé"
+    "autour projet"
    ]
   },
   {
@@ -555,21 +585,13 @@
    "blindspot_for": null,
    "divergence": 0.809,
    "category": "sciences-tech",
-   "terms_left": [
-    "alerte",
-    "sécurité",
-    "chiffrement"
-   ],
-   "terms_right": [
-    "fois",
-    "euros",
-    "cours"
-   ]
+   "terms_left": [],
+   "terms_right": []
   },
   {
-   "title": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+   "title": "Regardez “Naza”, ce documentaire terriblement éclairant sur la destruction systématisée de Gaza",
    "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
-   "n_members": 51,
+   "n_members": 54,
    "n_sources": 24,
    "counts": {
     "left": 7,
@@ -583,17 +605,17 @@
    },
    "blindspot_score": -0.077,
    "blindspot_for": null,
-   "divergence": 0.511,
+   "divergence": 0.502,
    "category": "international",
    "terms_left": [
-    "qu",
+    "gouvernement",
     "ligne",
-    "partir"
+    "état"
    ],
    "terms_right": [
-    "militaire",
-    "annonce",
-    "hamas"
+    "gaza israël",
+    "annonce tué",
+    "israël annonce"
    ]
   },
   {
@@ -613,17 +635,17 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.281,
+   "divergence": 0.279,
    "category": "politique",
    "terms_left": [
     "droite",
-    "extrême",
-    "extrême droite"
+    "réclament",
+    "réclament démission"
    ],
    "terms_right": [
-    "violences",
     "quentin",
-    "politique"
+    "politique",
+    "présidentielle"
    ]
   },
   {
@@ -727,15 +749,37 @@
    "blindspot_for": null,
    "divergence": 0.408,
    "category": "société",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
+   "title": "Ginette Kolinka, rescapée et passeuse de mémoire de la Shoah, est morte à l’âge de 101 ans",
+   "url": "https://www.20minutes.fr/monde/4268162-20261206-frania-eisenbach-haverland-dernieres-rescapees-shoah-morte",
+   "n_members": 40,
+   "n_sources": 23,
+   "counts": {
+    "left": 5,
+    "centre": 13,
+    "right": 5
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 8,
+    "opinion": 1
+   },
+   "blindspot_score": 0.0,
+   "blindspot_for": null,
+   "divergence": 0.314,
+   "category": "société",
    "terms_left": [
-    "artiste claire",
-    "inaugure",
-    "macron inaugure"
+    "shoah morte",
+    "mort",
+    "camps"
    ],
    "terms_right": [
-    "notre-dame paris",
-    "jour",
-    "europe"
+    "auschwitz-birkenau",
+    "dernières",
+    "survivante"
    ]
   },
   {
@@ -755,15 +799,15 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.255,
+   "divergence": 0.188,
    "category": "faits-divers",
    "terms_left": [
-    "prison",
-    "prison ans",
-    "mort prison"
+    "clément",
+    "matin",
+    "judiciaire"
    ],
    "terms_right": [
-    "onze",
+    "condamné",
     "homicides",
     "routard"
    ]
@@ -771,7 +815,7 @@
   {
    "title": "Budget : le RN pourrait ne pas censurer le gouvernement en cas de « budget réversible »",
    "url": "https://www.liberation.fr/politique/contre-le-canon-francais-glucksmann-propose-les-couscous-de-la-republique-les-pots-de-la-liberte-lapero-de-la-solidarite-20261201_SWCGA2J43FDBBGYFVJYPVGSUGE/",
-   "n_members": 77,
+   "n_members": 80,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -785,23 +829,23 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.579,
+   "divergence": 0.567,
    "category": "politique",
    "terms_left": [
     "enquêtes",
     "droite",
-    "concernant"
+    "ouvertes"
    ],
    "terms_right": [
     "chenu président",
-    "français",
-    "canon français"
+    "budget",
+    "sécurité"
    ]
   },
   {
    "title": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
    "url": "https://www.courrierinternational.com/article/reportage-en-estonie-les-larmes-coulent-a-la-frontiere-avec-la-russie-bientot-fermee_290733",
-   "n_members": 61,
+   "n_members": 62,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -889,9 +933,9 @@
    ]
   },
   {
-   "title": "Cuba : le pilote de l'avion qui lançait des tracts au-dessus de La Havane porté disparu après un crash",
+   "title": "Savoie : deux personnes rescapées après le crash de leur hélicoptère",
    "url": "https://www.ladepeche.fr/2026/12/03/ladolescent-de-13-ans-venait-de-descendre-du-bus-scolaire-en-traversant-la-route-il-est-mortellement-fauche-par-un-motard-pres-de-toulouse-13685113.php",
-   "n_members": 52,
+   "n_members": 57,
    "n_sources": 22,
    "counts": {
     "left": 3,
@@ -905,23 +949,23 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.577,
+   "divergence": 0.634,
    "category": "international",
    "terms_left": [
     "iran",
-    "peuple cubain",
+    "avion",
     "cubain"
    ],
    "terms_right": [
-    "tracts",
-    "cuba",
-    "crash"
+    "crash",
+    "personnes",
+    "état"
    ]
   },
   {
-   "title": "Indonésie : des centaines de personnes évacuées en Papouasie en raison de violences",
+   "title": "Papouasie indonésienne: 64 morts et 11 000 déplacés après une semaine d'émeutes",
    "url": "https://www.sudouest.fr/international/grece-deux-migrants-retrouves-morts-et-plus-de-400-personnes-secourues-au-large-de-la-crete-31707366.php",
-   "n_members": 60,
+   "n_members": 61,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -937,16 +981,8 @@
    "blindspot_for": null,
    "divergence": 0.844,
    "category": "international",
-   "terms_left": [
-    "papouasie",
-    "émeutes",
-    "région"
-   ],
-   "terms_right": [
-    "face",
-    "chine",
-    "jours"
-   ]
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Les marins remorqueurs suspendent la grève, mais menacent de la reprendre le 15 décembre",
@@ -971,6 +1007,66 @@
    "terms_right": []
   },
   {
+   "title": "Décès de Margaux à Soissons : le parquet ne peut pas \"départager\" pour l'heure les pistes du suicide et du féminicide",
+   "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
+   "n_members": 41,
+   "n_sources": 21,
+   "counts": {
+    "left": 6,
+    "centre": 8,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 10,
+    "mixte": 7,
+    "opinion": 4
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.613,
+   "category": "faits-divers",
+   "terms_left": [
+    "sarkozy",
+    "face",
+    "politique"
+   ],
+   "terms_right": [
+    "margaux",
+    "margaux tinel",
+    "tinel"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : Emmanuel Macron a demandé de «nouvelles consultations» sur les dates du scrutin",
+   "url": "https://www.lejdd.fr/Societe/nouvelles-centrales-nucleaires-fete-de-limmaculee-conception-les-4-infos-dont-vous-allez-entendre-parler-demain-190716",
+   "n_members": 33,
+   "n_sources": 21,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 6,
+    "opinion": 3
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.514,
+   "category": "politique",
+   "terms_left": [
+    "prévu",
+    "lendemain",
+    "calendrier"
+   ],
+   "terms_right": [
+    "politiques",
+    "macron demandé",
+    "ministre intérieur"
+   ]
+  },
+  {
    "title": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
    "url": "https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php",
    "n_members": 97,
@@ -987,7 +1083,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.231,
+   "divergence": 0.232,
    "category": "sport",
    "terms_left": [
     "natation léon",
@@ -1001,9 +1097,39 @@
    ]
   },
   {
+   "title": "Une tour emblématique de Riyad touchée par une frappe des Houthis, au moins 13 blessés",
+   "url": "https://www.challenges.fr/monde/arabie-saoudite-frappe-par-les-houthis-lache-par-ses-allies-americains-et-fragilise-economiquement-le-royaume-de-mbs-decouvre-letendue-de-ses-vulnerabilites_646946",
+   "n_members": 77,
+   "n_sources": 20,
+   "counts": {
+    "left": 6,
+    "centre": 10,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": -0.2,
+   "blindspot_for": null,
+   "divergence": 0.654,
+   "category": "international",
+   "terms_left": [
+    "houthistes",
+    "yémen",
+    "autour"
+   ],
+   "terms_right": [
+    "capitale",
+    "personnes",
+    "houthis"
+   ]
+  },
+  {
    "title": "Zelensky juge la Russie affaiblie, Trump menace de réduire l'aide à l'Ukraine",
    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
-   "n_members": 44,
+   "n_members": 50,
    "n_sources": 20,
    "counts": {
     "left": 3,
@@ -1017,7 +1143,7 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.733,
+   "divergence": 0.709,
    "category": "international",
    "terms_left": [
     "militaires",
@@ -1026,142 +1152,8 @@
    ],
    "terms_right": [
     "russie",
-    "front",
-    "poutine"
-   ]
-  },
-  {
-   "title": "Nasa: les premières images du télescope Roman",
-   "url": "https://www.numerama.com/sciences/2389027-400-teraoctets-2-milliards-detoiles-le-satellite-gaia-revele-les-chiffres-vertigineux-de-son-dernier-catalogue.html",
-   "n_members": 31,
-   "n_sources": 20,
-   "counts": {
-    "left": 2,
-    "centre": 14,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": null,
-   "category": "sciences-tech",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Attentat à la basilique Notre-Dame de Nice : Brahim Aouissaoui rejugé en appel à partir de ce lundi",
-   "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
-   "n_members": 31,
-   "n_sources": 20,
-   "counts": {
-    "left": 6,
-    "centre": 7,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 7,
-    "opinion": 4
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.591,
-   "category": "politique",
-   "terms_left": [
-    "face",
-    "sarkozy",
-    "politique"
-   ],
-   "terms_right": [
-    "ans",
-    "jusqu",
-    "nice"
-   ]
-  },
-  {
-   "title": "Une nouvelle tour emblématique de Riyad frappée par les Houthis",
-   "url": "https://www.challenges.fr/monde/arabie-saoudite-frappe-par-les-houthis-lache-par-ses-allies-americains-et-fragilise-economiquement-le-royaume-de-mbs-decouvre-letendue-de-ses-vulnerabilites_646946",
-   "n_members": 76,
-   "n_sources": 19,
-   "counts": {
-    "left": 6,
-    "centre": 10,
-    "right": 3
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": -0.333,
-   "blindspot_for": null,
-   "divergence": 0.709,
-   "category": "international",
-   "terms_left": [
-    "yémen",
-    "riyad",
-    "houthistes"
-   ],
-   "terms_right": [
-    "personnes",
-    "tour emblématique",
-    "royaume"
-   ]
-  },
-  {
-   "title": "Nîmes : un couple mis en examen après la mort de Valentin, 22 ans, tué à l'arme blanche",
-   "url": "https://www.bfmtv.com/police-justice/un-homme-tue-par-une-fleche-dans-le-thorax-pres-de-brest-une-enquete-ouverte_AN-202612050274.html",
-   "n_members": 54,
-   "n_sources": 19,
-   "counts": {
-    "left": 1,
-    "centre": 9,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 3,
-    "opinion": 5
-   },
-   "blindspot_score": 0.8,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "faits-divers",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
-   "url": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261126-en-ha%C3%AFti-les-gangs-ont-peur-face-aux-troupes-salvadoriennes",
-   "n_members": 47,
-   "n_sources": 19,
-   "counts": {
-    "left": 4,
-    "centre": 9,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.2,
-   "blindspot_for": null,
-   "divergence": 0.645,
-   "category": "international",
-   "terms_left": [
-    "pays",
-    "haïti",
-    "onu"
-   ],
-   "terms_right": [
-    "ordre cgt",
-    "plainte service",
-    "service ordre"
+    "poutine",
+    "front"
    ]
   }
  ]
