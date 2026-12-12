@@ -1,13 +1,13 @@
 {
  "week": "2026-W50",
- "generated_at": "2026-12-11T18:29:10+00:00",
+ "generated_at": "2026-12-12T09:51:42+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
-   "title": "8 nouveaux EPR2 annoncés par Macron en France : où seront construits ces réacteurs ? (CARTE)",
+   "title": "Nucléaire : le “chantier énergétique du siècle” de Macron suscite la méfiance",
    "url": "https://www.courrierinternational.com/article/ia-nvidia-suspend-ses-livraisons-de-puces-vers-les-pays-d-asie-du-sud-est_290911",
-   "n_members": 107,
+   "n_members": 108,
    "n_sources": 39,
    "counts": {
     "left": 7,
@@ -21,12 +21,12 @@
    },
    "blindspot_score": 0.263,
    "blindspot_for": null,
-   "divergence": 0.404,
+   "divergence": 0.405,
    "category": "économie",
    "terms_left": [
     "nucléaire",
-    "industrie",
-    "epr"
+    "epr",
+    "sites"
    ],
    "terms_right": [
     "france",
@@ -37,7 +37,7 @@
   {
    "title": "Nvidia : Jensen Huang promet de nouveaux garde-fous contre l’exportation de puces IA vers la Chine",
    "url": "https://www.europe1.fr/international/nvidia-jensen-huang-affronte-le-congres-pour-sa-premiere-audition-publique-ce-jeudi-1249961",
-   "n_members": 363,
+   "n_members": 346,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -51,17 +51,17 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.134,
+   "divergence": 0.138,
    "category": "international",
    "terms_left": [
     "chute jensen",
     "chute",
-    "espionnage"
+    "tourmente"
    ],
    "terms_right": [
     "scandale",
-    "américain",
-    "scandale nvidia"
+    "scandale nvidia",
+    "américain"
    ]
   },
   {
@@ -95,9 +95,9 @@
    ]
   },
   {
-   "title": "Budget 2027 : pourquoi le Rassemblement national ne censurera-t-il pas le gouvernement ?",
+   "title": "Budget 2027 : face à Marine Le Pen, Sébastien Lecornu mise sur la fermeté",
    "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 256,
+   "n_members": 261,
    "n_sources": 35,
    "counts": {
     "left": 6,
@@ -111,17 +111,17 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.197,
+   "divergence": 0.192,
    "category": "politique",
    "terms_left": [
     "déficit",
-    "dépôt",
-    "dépôt motions"
+    "budget sébastien",
+    "etat"
    ],
    "terms_right": [
     "état",
-    "assemblée",
-    "budget état"
+    "budget état",
+    "nationale"
    ]
   },
   {
@@ -141,12 +141,12 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.493,
+   "divergence": 0.485,
    "category": "société",
    "terms_left": [
-    "mouvement",
     "retenir annonces",
-    "parcoursup"
+    "parcoursup",
+    "faut retenir"
    ],
    "terms_right": [
     "places",
@@ -187,7 +187,7 @@
   {
    "title": "Présidentielle 2027 : Marine Le Pen, électeurs de gauche… Comment David Lisnard se pose en antidote",
    "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 190,
+   "n_members": 192,
    "n_sources": 31,
    "counts": {
     "left": 4,
@@ -201,17 +201,47 @@
    },
    "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.486,
+   "divergence": 0.477,
    "category": "politique",
    "terms_left": [
+    "libéralisme",
     "démocrates",
-    "pouvoir",
-    "large"
+    "pouvoir"
    ],
    "terms_right": [
+    "lisnard",
     "tour",
-    "candidat",
-    "lisnard"
+    "david"
+   ]
+  },
+  {
+   "title": "Israël : Gadi Eisenkot officiellement investi Premier ministre",
+   "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
+   "n_members": 222,
+   "n_sources": 30,
+   "counts": {
+    "left": 7,
+    "centre": 12,
+    "right": 11
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 10,
+    "opinion": 5
+   },
+   "blindspot_score": 0.222,
+   "blindspot_for": null,
+   "divergence": 0.246,
+   "category": "international",
+   "terms_left": [
+    "israéliens",
+    "soir",
+    "changement"
+   ],
+   "terms_right": [
+    "netanyahou",
+    "benyamin netanyahou",
+    "benjamin"
    ]
   },
   {
@@ -231,7 +261,7 @@
    },
    "blindspot_score": 0.375,
    "blindspot_for": null,
-   "divergence": 0.323,
+   "divergence": 0.318,
    "category": "politique",
    "terms_left": [
     "rapprochement",
@@ -241,7 +271,7 @@
    "terms_right": [
     "italie",
     "état",
-    "marine pen"
+    "veut"
    ]
   },
   {
@@ -261,7 +291,7 @@
    },
    "blindspot_score": 0.176,
    "blindspot_for": null,
-   "divergence": 0.56,
+   "divergence": 0.559,
    "category": "politique",
    "terms_left": [
     "critiques",
@@ -270,44 +300,14 @@
    ],
    "terms_right": [
     "enquête",
-    "pen",
-    "complotistes"
-   ]
-  },
-  {
-   "title": "Israël : Gadi Eisenkot officiellement investi Premier ministre",
-   "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
-   "n_members": 211,
-   "n_sources": 29,
-   "counts": {
-    "left": 7,
-    "centre": 12,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 10,
-    "opinion": 4
-   },
-   "blindspot_score": 0.176,
-   "blindspot_for": null,
-   "divergence": 0.243,
-   "category": "international",
-   "terms_left": [
-    "cisjordanie",
-    "israël gadi",
-    "ans"
-   ],
-   "terms_right": [
-    "netanyahou",
-    "benjamin",
-    "benyamin netanyahou"
+    "complotistes",
+    "pen"
    ]
   },
   {
    "title": "Ginette Kolinka, rescapée et passeuse de mémoire de la Shoah, est morte à l’âge de 101 ans",
    "url": "https://www.20minutes.fr/monde/4268162-20261206-frania-eisenbach-haverland-dernieres-rescapees-shoah-morte",
-   "n_members": 60,
+   "n_members": 69,
    "n_sources": 28,
    "counts": {
     "left": 6,
@@ -321,17 +321,17 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.292,
+   "divergence": 0.262,
    "category": "société",
    "terms_left": [
-    "shoah morte",
     "déportée",
+    "shoah morte",
     "morte"
    ],
    "terms_right": [
-    "auschwitz-birkenau",
     "emmanuel",
-    "camp"
+    "auschwitz-birkenau",
+    "emmanuel macron"
    ]
   },
   {
@@ -381,7 +381,7 @@
   {
    "title": "Climat : 2027 sera \"très probablement\" l'année la plus chaude jamais enregistrée dans le monde",
    "url": "https://www.bfmtv.com/economie/entreprises/defense/nous-sommes-en-retard-l-armee-de-l-air-n-exclut-pas-d-acheter-des-drones-de-combat-collaboratifs-a-l-etranger-pour-voler-avec-le-rafale-f5_AN-202611270478.html",
-   "n_members": 68,
+   "n_members": 70,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -425,7 +425,7 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.531,
+   "divergence": 0.53,
    "category": "société",
    "terms_left": [
     "adaptation changement",
@@ -455,17 +455,17 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.405,
+   "divergence": 0.459,
    "category": "international",
    "terms_left": [
-    "pouvoir",
-    "gouvernement",
-    "extrême droite"
+    "extrême droite",
+    "extrême",
+    "pouvoir"
    ],
    "terms_right": [
     "allemagne afd",
-    "allemagne",
-    "candidat"
+    "afd",
+    "ulrich"
    ]
   },
   {
@@ -526,6 +526,36 @@
     "lisnard",
     "david lisnard",
     "david"
+   ]
+  },
+  {
+   "title": "Guerre en Ukraine : Donald Trump annonce deux trêves de courte durée",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
+   "n_members": 94,
+   "n_sources": 25,
+   "counts": {
+    "left": 5,
+    "centre": 14,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 7,
+    "opinion": 2
+   },
+   "blindspot_score": 0.091,
+   "blindspot_for": null,
+   "divergence": 0.508,
+   "category": "international",
+   "terms_left": [
+    "direct",
+    "cessez-le-feu",
+    "russes"
+   ],
+   "terms_right": [
+    "vladimir poutine",
+    "vladimir",
+    "noël"
    ]
   },
   {
@@ -657,47 +687,17 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.292,
+   "divergence": 0.217,
    "category": "politique",
    "terms_left": [
-    "droite",
-    "réclament",
-    "militant"
+    "lfi raphaël",
+    "pression",
+    "responsable"
    ],
    "terms_right": [
-    "quentin",
-    "deranque",
-    "quentin deranque"
-   ]
-  },
-  {
-   "title": "EN DIRECT, guerre en Ukraine : Vladimir Poutine tient, jeudi, sa traditionnelle grande conférence de fin d’année, suivez les dernières informations",
-   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
-   "n_members": 79,
-   "n_sources": 23,
-   "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 6,
-    "opinion": 1
-   },
-   "blindspot_score": -0.111,
-   "blindspot_for": null,
-   "divergence": 0.587,
-   "category": "international",
-   "terms_left": [
-    "volodymyr zelensky",
-    "volodymyr",
-    "zelensky"
-   ],
-   "terms_right": [
-    "vladimir poutine",
-    "vladimir",
-    "conférence"
+    "qu",
+    "mis",
+    "révélations"
    ]
   },
   {
@@ -731,9 +731,9 @@
    ]
   },
   {
-   "title": "Le JT de 13 heures de TF1 du mercredi 9 décembre 2026",
+   "title": "Le JT de 13 heures de TF1 du vendredi 11 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 67,
+   "n_members": 68,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -785,7 +785,7 @@
   {
    "title": "Présidentielle 2027 : Emmanuel Macron a demandé de «nouvelles consultations» sur les dates du scrutin",
    "url": "https://lcp.fr/actualites/depuis-l-election-d-emmanuel-macron-deux-francais-sur-trois-estiment-que-la-liberte-des",
-   "n_members": 55,
+   "n_members": 56,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -799,7 +799,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.541,
+   "divergence": 0.537,
    "category": "politique",
    "terms_left": [
     "prévu",
@@ -873,7 +873,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.56,
+   "divergence": 0.559,
    "category": "politique",
    "terms_left": [
     "droite",
@@ -889,7 +889,7 @@
   {
    "title": "La perspective d'une paralysie budgétaire avant Noël s'éloigne aux États-Unis",
    "url": "https://www.courrierinternational.com/article/reportage-en-estonie-les-larmes-coulent-a-la-frontiere-avec-la-russie-bientot-fermee_290733",
-   "n_members": 64,
+   "n_members": 65,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -903,7 +903,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.48,
+   "divergence": 0.489,
    "category": "international",
    "terms_left": [
     "estonie ferme",
@@ -911,9 +911,9 @@
     "guerre ukraine"
    ],
    "terms_right": [
+    "nouveau",
     "europe",
-    "russe",
-    "nouveau"
+    "états-unis"
    ]
   },
   {
@@ -979,7 +979,7 @@
   {
    "title": "Savoie : deux personnes rescapées après le crash de leur hélicoptère",
    "url": "https://www.ladepeche.fr/2026/12/03/ladolescent-de-13-ans-venait-de-descendre-du-bus-scolaire-en-traversant-la-route-il-est-mortellement-fauche-par-un-motard-pres-de-toulouse-13685113.php",
-   "n_members": 57,
+   "n_members": 60,
    "n_sources": 22,
    "counts": {
     "left": 3,
@@ -1005,6 +1005,58 @@
     "personnes",
     "état"
    ]
+  },
+  {
+   "title": "Essonne : une policière retrouvée grièvement blessée par balle, une enquête ouverte pour tentative de meurtre",
+   "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
+   "n_members": 55,
+   "n_sources": 22,
+   "counts": {
+    "left": 6,
+    "centre": 9,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 7,
+    "opinion": 4
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.654,
+   "category": "faits-divers",
+   "terms_left": [
+    "sarkozy",
+    "face",
+    "appel"
+   ],
+   "terms_right": [
+    "balle",
+    "homme",
+    "nice"
+   ]
+  },
+  {
+   "title": "«Notre pays est malade», déplore le père de Valentin, tué à coups de couteau à Nîmes",
+   "url": "https://www.bfmtv.com/police-justice/un-homme-tue-par-une-fleche-dans-le-thorax-pres-de-brest-une-enquete-ouverte_AN-202612050274.html",
+   "n_members": 71,
+   "n_sources": 21,
+   "counts": {
+    "left": 2,
+    "centre": 9,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": null,
+   "category": "faits-divers",
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Papouasie indonésienne: 64 morts et 11 000 déplacés après une semaine d'émeutes",
@@ -1051,94 +1103,26 @@
    "terms_right": []
   },
   {
-   "title": "Essonne : une policière retrouvée grièvement blessée par balle, une enquête ouverte pour tentative de meurtre",
-   "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
-   "n_members": 51,
+   "title": "Le nouveau télescope de la Nasa a photographié 300 millions d’étoiles en seulement 10 heures : découvrez ses premières images en vidéo",
+   "url": "https://www.numerama.com/sciences/2389027-400-teraoctets-2-milliards-detoiles-le-satellite-gaia-revele-les-chiffres-vertigineux-de-son-dernier-catalogue.html",
+   "n_members": 34,
    "n_sources": 21,
    "counts": {
-    "left": 6,
-    "centre": 8,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 10,
-    "mixte": 7,
-    "opinion": 4
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.648,
-   "category": "faits-divers",
-   "terms_left": [
-    "sarkozy",
-    "face",
-    "politique"
-   ],
-   "terms_right": [
-    "balle",
-    "policière",
-    "vue"
-   ]
-  },
-  {
-   "title": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
-   "url": "https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php",
-   "n_members": 97,
-   "n_sources": 20,
-   "counts": {
     "left": 3,
-    "centre": 12,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": 0.25,
-   "blindspot_for": null,
-   "divergence": 0.232,
-   "category": "sport",
-   "terms_left": [
-    "natation léon",
-    "français",
-    "décroche"
-   ],
-   "terms_right": [
-    "petit bassin",
-    "bassin",
-    "petit"
-   ]
-  },
-  {
-   "title": "Une tour emblématique de Riyad touchée par une frappe des Houthis, au moins 13 blessés",
-   "url": "https://www.challenges.fr/monde/arabie-saoudite-frappe-par-les-houthis-lache-par-ses-allies-americains-et-fragilise-economiquement-le-royaume-de-mbs-decouvre-letendue-de-ses-vulnerabilites_646946",
-   "n_members": 81,
-   "n_sources": 20,
-   "counts": {
-    "left": 6,
-    "centre": 10,
+    "centre": 14,
     "right": 4
    },
    "style_counts": {
-    "factuel": 12,
-    "mixte": 6,
-    "opinion": 2
+    "factuel": 15,
+    "mixte": 5,
+    "opinion": 1
    },
-   "blindspot_score": -0.2,
+   "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.639,
-   "category": "international",
-   "terms_left": [
-    "yémen",
-    "houthistes",
-    "autour"
-   ],
-   "terms_right": [
-    "personnes",
-    "capitale",
-    "blessés"
-   ]
+   "divergence": null,
+   "category": "sciences-tech",
+   "terms_left": [],
+   "terms_right": []
   }
  ]
 }
