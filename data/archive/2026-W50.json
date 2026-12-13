@@ -1,6 +1,6 @@
 {
  "week": "2026-W50",
- "generated_at": "2026-12-13T01:41:43+00:00",
+ "generated_at": "2026-12-13T15:13:52+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -21,47 +21,17 @@
    },
    "blindspot_score": 0.263,
    "blindspot_for": null,
-   "divergence": 0.417,
+   "divergence": 0.425,
    "category": "économie",
    "terms_left": [
-    "sites",
     "epr",
-    "nucléaire"
+    "sites",
+    "français"
    ],
    "terms_right": [
     "france",
     "projets",
     "qu"
-   ]
-  },
-  {
-   "title": "Nvidia : Jensen Huang promet de nouveaux garde-fous contre l’exportation de puces IA vers la Chine",
-   "url": "https://www.europe1.fr/international/nvidia-jensen-huang-affronte-le-congres-pour-sa-premiere-audition-publique-ce-jeudi-1249961",
-   "n_members": 346,
-   "n_sources": 37,
-   "counts": {
-    "left": 7,
-    "centre": 17,
-    "right": 13
-   },
-   "style_counts": {
-    "factuel": 19,
-    "mixte": 13,
-    "opinion": 5
-   },
-   "blindspot_score": 0.3,
-   "blindspot_for": null,
-   "divergence": 0.166,
-   "category": "international",
-   "terms_left": [
-    "affaire",
-    "affaire nvidia",
-    "trump"
-   ],
-   "terms_right": [
-    "scandale",
-    "scandale nvidia",
-    "américain"
    ]
   },
   {
@@ -95,6 +65,36 @@
    ]
   },
   {
+   "title": "Nvidia : Jensen Huang promet de nouveaux garde-fous contre l’exportation de puces IA vers la Chine",
+   "url": "https://www.europe1.fr/international/nvidia-jensen-huang-affronte-le-congres-pour-sa-premiere-audition-publique-ce-jeudi-1249961",
+   "n_members": 346,
+   "n_sources": 36,
+   "counts": {
+    "left": 7,
+    "centre": 16,
+    "right": 13
+   },
+   "style_counts": {
+    "factuel": 19,
+    "mixte": 12,
+    "opinion": 5
+   },
+   "blindspot_score": 0.3,
+   "blindspot_for": null,
+   "divergence": 0.175,
+   "category": "international",
+   "terms_left": [
+    "affaire",
+    "affaire nvidia",
+    "trump"
+   ],
+   "terms_right": [
+    "scandale",
+    "scandale nvidia",
+    "ia"
+   ]
+  },
+  {
    "title": "Politique. Budget 2027 : Sébastien Lecornu dégaine un nouveau 49.3, le RN ne censurera pas le gouvernement",
    "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
    "n_members": 264,
@@ -111,12 +111,12 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.196,
+   "divergence": 0.197,
    "category": "politique",
    "terms_left": [
     "etat",
     "budget sébastien",
-    "déficit"
+    "socialistes"
    ],
    "terms_right": [
     "état",
@@ -185,9 +185,39 @@
    ]
   },
   {
+   "title": "Gadi Eisenkot devient Premier ministre d’Israël",
+   "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
+   "n_members": 240,
+   "n_sources": 31,
+   "counts": {
+    "left": 7,
+    "centre": 12,
+    "right": 12
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 10,
+    "opinion": 6
+   },
+   "blindspot_score": 0.263,
+   "blindspot_for": null,
+   "divergence": 0.253,
+   "category": "international",
+   "terms_left": [
+    "israël gadi",
+    "changement",
+    "israéliens"
+   ],
+   "terms_right": [
+    "netanyahou",
+    "benyamin netanyahou",
+    "benjamin"
+   ]
+  },
+  {
    "title": "Présidentielle 2027 - Sondage : David Lisnard toujours en progression menace la deuxième place de Jean-Luc Mélenchon et talonne Marine Le Pen au second tour",
    "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 207,
+   "n_members": 215,
    "n_sources": 31,
    "counts": {
     "left": 4,
@@ -201,47 +231,17 @@
    },
    "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.488,
+   "divergence": 0.472,
    "category": "politique",
    "terms_left": [
+    "libéral",
     "libéralisme",
-    "démocrates",
-    "pouvoir"
+    "démocrates"
    ],
    "terms_right": [
     "sondage",
     "tour",
     "lisnard"
-   ]
-  },
-  {
-   "title": "Gadi Eisenkot devient Premier ministre d’Israël",
-   "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
-   "n_members": 231,
-   "n_sources": 30,
-   "counts": {
-    "left": 7,
-    "centre": 12,
-    "right": 11
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 10,
-    "opinion": 5
-   },
-   "blindspot_score": 0.222,
-   "blindspot_for": null,
-   "divergence": 0.252,
-   "category": "international",
-   "terms_left": [
-    "changement",
-    "israël gadi",
-    "israéliens"
-   ],
-   "terms_right": [
-    "netanyahou",
-    "benyamin netanyahou",
-    "nouveau ministre"
    ]
   },
   {
@@ -275,9 +275,9 @@
    ]
   },
   {
-   "title": "Jean-Luc Mélenchon se défend et LFI plaide des “erreurs” après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur Facebook",
+   "title": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
    "url": "https://www.europe1.fr/police-justice/municipales-a-saint-denis-enquete-ouverte-sur-les-liens-entre-lentourage-de-bally-bagayoko-et-des-narcotrafiquants-1250552",
-   "n_members": 69,
+   "n_members": 70,
    "n_sources": 30,
    "counts": {
     "left": 7,
@@ -291,17 +291,17 @@
    },
    "blindspot_score": 0.176,
    "blindspot_for": null,
-   "divergence": 0.502,
+   "divergence": 0.51,
    "category": "politique",
    "terms_left": [
     "critiques",
-    "médiapart",
+    "posts",
     "partagés"
    ],
    "terms_right": [
-    "candidat",
-    "enquête",
-    "personnel"
+    "pen",
+    "face",
+    "marine"
    ]
   },
   {
@@ -321,7 +321,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.216,
+   "divergence": 0.213,
    "category": "société",
    "terms_left": [
     "camps",
@@ -330,8 +330,38 @@
    ],
    "terms_right": [
     "auschwitz-birkenau",
-    "camp extermination",
-    "extermination"
+    "emmanuel",
+    "emmanuel macron"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : les militants écologistes approuvent l’accord de coalition avec LFI, une participation record",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quon-arrete-de-me-prendre-pour-un-con-raphael-glucksmann-assure-proposer-un-projet-de-gauche-aux-francais-04-12-2026-BMY2M76K2ZCR7ODA6KH7CCK3JU.php",
+   "n_members": 88,
+   "n_sources": 27,
+   "counts": {
+    "left": 6,
+    "centre": 12,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 10,
+    "opinion": 3
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.564,
+   "category": "politique",
+   "terms_left": [
+    "pen",
+    "marine pen",
+    "rn"
+   ],
+   "terms_right": [
+    "tondelier",
+    "lfi",
+    "écologistes"
    ]
   },
   {
@@ -379,6 +409,66 @@
    "terms_right": []
   },
   {
+   "title": "Guerre en Ukraine : Donald Trump annonce deux trêves de courte durée",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
+   "n_members": 105,
+   "n_sources": 26,
+   "counts": {
+    "left": 5,
+    "centre": 14,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 7,
+    "opinion": 3
+   },
+   "blindspot_score": 0.167,
+   "blindspot_for": null,
+   "divergence": 0.486,
+   "category": "international",
+   "terms_left": [
+    "guerre ukraine",
+    "front",
+    "courtes"
+   ],
+   "terms_right": [
+    "russe",
+    "donald trump",
+    "donald"
+   ]
+  },
+  {
+   "title": "EN DIRECT - Violente déflagration dans une usine d'explosifs en Serbie : au moins 700 blessés, des morts",
+   "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
+   "n_members": 92,
+   "n_sources": 26,
+   "counts": {
+    "left": 6,
+    "centre": 13,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.318,
+   "category": "international",
+   "terms_left": [
+    "explosion usine",
+    "décrété",
+    "serbie violente"
+   ],
+   "terms_right": [
+    "explosions",
+    "violente déflagration",
+    "explosifs belgrade"
+   ]
+  },
+  {
    "title": "Climat : 2027 sera \"très probablement\" l'année la plus chaude jamais enregistrée dans le monde",
    "url": "https://www.bfmtv.com/economie/entreprises/defense/nous-sommes-en-retard-l-armee-de-l-air-n-exclut-pas-d-acheter-des-drones-de-combat-collaboratifs-a-l-etranger-pour-voler-avec-le-rafale-f5_AN-202611270478.html",
    "n_members": 70,
@@ -395,17 +485,17 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.614,
+   "divergence": 0.6,
    "category": "environnement",
    "terms_left": [
     "climatique",
-    "enregistrée france",
-    "france"
+    "publication",
+    "enregistrée france"
    ],
    "terms_right": [
-    "année",
     "qu",
-    "el"
+    "climat",
+    "année"
    ]
   },
   {
@@ -529,36 +619,6 @@
    ]
   },
   {
-   "title": "Guerre en Ukraine : Donald Trump annonce deux trêves de courte durée",
-   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
-   "n_members": 102,
-   "n_sources": 25,
-   "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": 0.091,
-   "blindspot_for": null,
-   "divergence": 0.486,
-   "category": "international",
-   "terms_left": [
-    "guerre ukraine",
-    "russes",
-    "cessez-le-feu"
-   ],
-   "terms_right": [
-    "donald trump",
-    "donald",
-    "russe"
-   ]
-  },
-  {
    "title": "Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier grand meeting à Paris",
    "url": "https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique",
    "n_members": 71,
@@ -586,36 +646,6 @@
     "présidentielle",
     "candidature",
     "paris"
-   ]
-  },
-  {
-   "title": "EN DIRECT - Violente déflagration dans une usine d'explosifs en Serbie : au moins 700 blessés, des morts",
-   "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 71,
-   "n_sources": 25,
-   "counts": {
-    "left": 6,
-    "centre": 12,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 8,
-    "opinion": 3
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.316,
-   "category": "international",
-   "terms_left": [
-    "explosion usine",
-    "jours",
-    "deuil"
-   ],
-   "terms_right": [
-    "explosions",
-    "explosifs belgrade",
-    "violente déflagration"
    ]
   },
   {
@@ -665,12 +695,12 @@
    },
    "blindspot_score": -0.4,
    "blindspot_for": null,
-   "divergence": 0.28,
+   "divergence": 0.276,
    "category": "société",
    "terms_left": [
     "corruption",
-    "jour",
-    "devant"
+    "bolloré",
+    "jour"
    ],
    "terms_right": [
     "paris",
@@ -699,6 +729,36 @@
    "category": "sciences-tech",
    "terms_left": [],
    "terms_right": []
+  },
+  {
+   "title": "Budget 2027 : le gouvernement veut mettre les grandes entreprises davantage à contribution",
+   "url": "https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles",
+   "n_members": 43,
+   "n_sources": 24,
+   "counts": {
+    "left": 4,
+    "centre": 12,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 7,
+    "opinion": 2
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.596,
+   "category": "économie",
+   "terms_left": [
+    "ministre",
+    "travaux",
+    "phénoménal"
+   ],
+   "terms_right": [
+    "gouvernement",
+    "maprimerénov",
+    "face"
+   ]
   },
   {
    "title": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
@@ -731,9 +791,9 @@
    ]
   },
   {
-   "title": "Le JT de 20 heures de TF1 du vendredi 11 décembre 2026",
+   "title": "Le JT de 13 heures de TF1 du samedi 12 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 70,
+   "n_members": 71,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -813,9 +873,9 @@
    ]
   },
   {
-   "title": "Présidentielle 2027 : alors qu'Emmanuel Macron en appelle à de nouvelles consultations, pourquoi les premières dates proposées pour le scrutin font grincer des dents",
+   "title": "Présidentielle 2027 : «On ne peut pas faire une politique sur le bon sens», estime un philosophe après les propos de David Lisnard",
    "url": "https://lcp.fr/actualites/depuis-l-election-d-emmanuel-macron-deux-francais-sur-trois-estiment-que-la-liberte-des",
-   "n_members": 59,
+   "n_members": 60,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -829,12 +889,12 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.636,
+   "divergence": 0.654,
    "category": "politique",
    "terms_left": [
+    "dates",
     "médias",
-    "journalistes",
-    "présidentielle emmanuel"
+    "journalistes"
    ],
    "terms_right": [
     "lisnard",
@@ -903,7 +963,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.545,
+   "divergence": 0.548,
    "category": "politique",
    "terms_left": [
     "enquêtes",
@@ -977,6 +1037,36 @@
    ]
   },
   {
+   "title": "Essonne : une policière retrouvée grièvement blessée par balle, une enquête ouverte pour tentative de meurtre",
+   "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
+   "n_members": 61,
+   "n_sources": 22,
+   "counts": {
+    "left": 6,
+    "centre": 9,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 7,
+    "opinion": 4
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.641,
+   "category": "faits-divers",
+   "terms_left": [
+    "sarkozy",
+    "justice",
+    "face"
+   ],
+   "terms_right": [
+    "policière",
+    "essonne",
+    "meurtre"
+   ]
+  },
+  {
    "title": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
    "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
    "n_members": 60,
@@ -1023,7 +1113,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.643,
+   "divergence": 0.644,
    "category": "international",
    "terms_left": [
     "iran",
@@ -1037,100 +1127,34 @@
    ]
   },
   {
-   "title": "Essonne : une policière retrouvée grièvement blessée par balle, une enquête ouverte pour tentative de meurtre",
-   "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
-   "n_members": 59,
+   "title": "Montpellier : un homme de 20 ans blessé par balle devant le tribunal judiciaire, le tireur en fuite",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-syndicat-etudiant-la-fage-espere-une-reponse-concrete-avant-les-annonces-du-gouvernement_8317848.html",
+   "n_members": 52,
    "n_sources": 22,
    "counts": {
-    "left": 6,
-    "centre": 9,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 7,
-    "opinion": 4
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.642,
-   "category": "faits-divers",
-   "terms_left": [
-    "sarkozy",
-    "justice",
-    "face"
-   ],
-   "terms_right": [
-    "policière",
-    "meurtre",
-    "homme"
-   ]
-  },
-  {
-   "title": "«Notre pays est malade», déplore le père de Valentin, tué à coups de couteau à Nîmes",
-   "url": "https://www.bfmtv.com/police-justice/un-homme-tue-par-une-fleche-dans-le-thorax-pres-de-brest-une-enquete-ouverte_AN-202612050274.html",
-   "n_members": 74,
-   "n_sources": 21,
-   "counts": {
-    "left": 2,
-    "centre": 9,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.667,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "faits-divers",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Papouasie indonésienne: 64 morts et 11 000 déplacés après une semaine d'émeutes",
-   "url": "https://www.sudouest.fr/international/grece-deux-migrants-retrouves-morts-et-plus-de-400-personnes-secourues-au-large-de-la-crete-31707366.php",
-   "n_members": 62,
-   "n_sources": 21,
-   "counts": {
-    "left": 4,
+    "left": 5,
     "centre": 11,
     "right": 6
    },
    "style_counts": {
     "factuel": 12,
-    "mixte": 7,
-    "opinion": 2
+    "mixte": 6,
+    "opinion": 4
    },
-   "blindspot_score": 0.2,
+   "blindspot_score": 0.091,
    "blindspot_for": null,
-   "divergence": 0.844,
-   "category": "international",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Les marins remorqueurs suspendent la grève, mais menacent de la reprendre le 15 décembre",
-   "url": "https://www.leprogres.fr/transport/2026/12/01/fete-des-lumieres-2026-tram-metro-comment-circuler-en-transports-en-commun-pendant-les-festivites",
-   "n_members": 57,
-   "n_sources": 21,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.455,
-   "blindspot_for": null,
-   "divergence": 0.739,
+   "divergence": 0.7,
    "category": "société",
-   "terms_left": [],
-   "terms_right": []
+   "terms_left": [
+    "mouvement",
+    "mouvement lycéen",
+    "parents"
+   ],
+   "terms_right": [
+    "ans",
+    "homme",
+    "jeune"
+   ]
   }
  ]
 }
