@@ -1,6 +1,6 @@
 {
  "week": "2026-W51",
- "generated_at": "2026-12-17T13:56:50+00:00",
+ "generated_at": "2026-12-17T18:47:10+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -21,7 +21,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.17,
+   "divergence": 0.169,
    "category": "politique",
    "terms_left": [
     "rn",
@@ -29,15 +29,15 @@
     "direct"
    ],
    "terms_right": [
+    "ministre",
     "budget état",
-    "nouvelle",
-    "ministre"
+    "nouvelle"
    ]
   },
   {
    "title": "Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN",
    "url": "https://www.20minutes.fr/monde/4268162-20261206-frania-eisenbach-haverland-dernieres-rescapees-shoah-morte",
-   "n_members": 258,
+   "n_members": 267,
    "n_sources": 34,
    "counts": {
     "left": 7,
@@ -51,7 +51,7 @@
    },
    "blindspot_score": 0.176,
    "blindspot_for": null,
-   "divergence": 0.111,
+   "divergence": 0.108,
    "category": "société",
    "terms_left": [
     "extrême",
@@ -60,14 +60,14 @@
    ],
    "terms_right": [
     "décédée",
-    "polémique",
-    "nation"
+    "nation",
+    "décence"
    ]
   },
   {
-   "title": "Israël. Commission d'enquête sur le 7-Octobre et changement de ton sur Gaza : comment Gadi Eisenkot veut incarner la rupture",
+   "title": "Israël : Eisenkot promet de réprimer les violences \"racistes\" contre les citoyens arabes",
    "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
-   "n_members": 265,
+   "n_members": 268,
    "n_sources": 32,
    "counts": {
     "left": 7,
@@ -81,12 +81,12 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.25,
+   "divergence": 0.249,
    "category": "international",
    "terms_left": [
     "qu",
-    "tourner page",
-    "formé"
+    "parti",
+    "tourner page"
    ],
    "terms_right": [
     "netanyahou",
@@ -97,7 +97,7 @@
   {
    "title": "Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage",
    "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
-   "n_members": 252,
+   "n_members": 254,
    "n_sources": 31,
    "counts": {
     "left": 4,
@@ -111,7 +111,7 @@
    },
    "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.435,
+   "divergence": 0.434,
    "category": "politique",
    "terms_left": [
     "démocrates",
@@ -120,14 +120,14 @@
    ],
    "terms_right": [
     "sondage",
-    "tour",
-    "pen"
+    "pen",
+    "marine pen"
    ]
   },
   {
    "title": "EN DIRECT - Ukraine : Poutine et Zelensky \"peuvent tous les deux achever cette guerre et ils devraient le faire\", dit Trump",
    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
-   "n_members": 164,
+   "n_members": 167,
    "n_sources": 31,
    "counts": {
     "left": 5,
@@ -141,17 +141,47 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.381,
+   "divergence": 0.388,
    "category": "international",
    "terms_left": [
     "direct",
-    "guerre ukraine",
-    "europe"
+    "europe",
+    "cessez-le-feu"
    ],
    "terms_right": [
     "vladimir poutine",
     "vladimir",
-    "accord"
+    "poutine"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : après le rejet de la QPC de Marine Le Pen, quel scénario pour la candidate RN ?",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-quentin-deranque-canon-francais-l-interview-de-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612050377.html",
+   "n_members": 128,
+   "n_sources": 31,
+   "counts": {
+    "left": 5,
+    "centre": 15,
+    "right": 11
+   },
+   "style_counts": {
+    "factuel": 17,
+    "mixte": 7,
+    "opinion": 7
+   },
+   "blindspot_score": 0.375,
+   "blindspot_for": null,
+   "divergence": 0.284,
+   "category": "politique",
+   "terms_left": [
+    "condamnation",
+    "européens",
+    "droite"
+   ],
+   "terms_right": [
+    "élection",
+    "constitutionnalité qpc",
+    "constitutionnalité"
    ]
   },
   {
@@ -171,7 +201,7 @@
    },
    "blindspot_score": 0.222,
    "blindspot_for": null,
-   "divergence": 0.483,
+   "divergence": 0.486,
    "category": "politique",
    "terms_left": [
     "rn",
@@ -180,8 +210,8 @@
    ],
    "terms_right": [
     "lfi",
-    "écologistes",
-    "ralliement"
+    "ralliement",
+    "accord"
    ]
   },
   {
@@ -215,39 +245,9 @@
    ]
   },
   {
-   "title": "La Cour de cassation examine la recevabilité des questions prioritaires de constitutionnalité déposées par Marine Le Pen et ses coprévenus",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-quentin-deranque-canon-francais-l-interview-de-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612050377.html",
-   "n_members": 118,
-   "n_sources": 30,
-   "counts": {
-    "left": 5,
-    "centre": 15,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 17,
-    "mixte": 6,
-    "opinion": 7
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.29,
-   "category": "politique",
-   "terms_left": [
-    "condamnation",
-    "européens",
-    "droite"
-   ],
-   "terms_right": [
-    "élection",
-    "constitutionnalité",
-    "élection présidentielle"
-   ]
-  },
-  {
-   "title": "EN IMAGES. Des oiseaux, des cours d’eau, « force et diversité » : voici à quoi vont ressembler les nouveaux billets d’euros qui pourraient être mis en circulation en 2030",
+   "title": "Des oiseaux et des cours d’eau… Dites-nous ce que vous pensez des nouveaux billets en euros",
    "url": "https://www.europe1.fr/societe/la-bce-devoile-lundi-le-visage-des-futurs-billets-en-euros-1257695",
-   "n_members": 51,
+   "n_members": 56,
    "n_sources": 29,
    "counts": {
     "left": 5,
@@ -261,15 +261,15 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.538,
+   "divergence": 0.514,
    "category": "économie",
    "terms_left": [
+    "institutions",
     "faveur",
-    "oiseaux institutions",
-    "institutions"
+    "oiseaux institutions"
    ],
    "terms_right": [
-    "euros",
+    "voitures",
     "billets euros",
     "centrale européenne"
    ]
@@ -277,7 +277,7 @@
   {
    "title": "Serbie: à Baric, les habitants retrouvent leurs maisons dévastées par l'explosion de l'usine",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 119,
+   "n_members": 121,
    "n_sources": 27,
    "counts": {
     "left": 7,
@@ -291,7 +291,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.301,
+   "divergence": 0.302,
    "category": "international",
    "terms_left": [
     "explosion usine",
@@ -351,12 +351,12 @@
    },
    "blindspot_score": -0.059,
    "blindspot_for": null,
-   "divergence": 0.868,
+   "divergence": 0.869,
    "category": "société",
    "terms_left": [
     "cnews",
-    "france",
-    "droite"
+    "droite",
+    "france"
    ],
    "terms_right": [
     "hommes",
@@ -381,7 +381,7 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.429,
+   "divergence": 0.43,
    "category": "politique",
    "terms_left": [
     "direct",
@@ -411,7 +411,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.584,
+   "divergence": 0.571,
    "category": "faits-divers",
    "terms_left": [
     "droite",
@@ -419,8 +419,8 @@
     "extrême droite"
    ],
    "terms_right": [
-    "mort",
     "valentin",
+    "mort",
     "mort valentin"
    ]
   },
@@ -455,6 +455,126 @@
    ]
   },
   {
+   "title": "Un candidat à la présidentielle 2027 rafle le Grand Prix de l'humour politique avec une pique adressée à Marine Le Pen",
+   "url": "https://www.causeur.fr/david-lisnard-percee-sondages-france-inter-338870",
+   "n_members": 59,
+   "n_sources": 24,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 8,
+    "opinion": 4
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.643,
+   "category": "politique",
+   "terms_left": [
+    "droite",
+    "néonazi",
+    "meeting"
+   ],
+   "terms_right": [
+    "david lisnard",
+    "david",
+    "prix"
+   ]
+  },
+  {
+   "title": "Une amende de 1,9 milliard d'euros: l'Union européenne sanctionne très lourdement TikTok pour atteinte au \"bien-être\" de ses utilisateurs",
+   "url": "https://www.sudouest.fr/international/chine/intelligence-artificielle-apres-l-affaire-nvidia-le-congres-americain-veut-durcir-le-ton-face-a-la-chine-31829264.php",
+   "n_members": 58,
+   "n_sources": 24,
+   "counts": {
+    "left": 5,
+    "centre": 11,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.231,
+   "blindspot_for": null,
+   "divergence": 0.518,
+   "category": "économie",
+   "terms_left": [
+    "milliards euros",
+    "euros",
+    "réseau"
+   ],
+   "terms_right": [
+    "ia",
+    "qu",
+    "veut"
+   ]
+  },
+  {
+   "title": "Nvidia : Jensen Huang reconnaît d'autres liaisons avec des femmes étrangères, selon le New York Times",
+   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
+   "n_members": 49,
+   "n_sources": 24,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.385,
+   "blindspot_for": null,
+   "divergence": 0.499,
+   "category": "international",
+   "terms_left": [
+    "congrès",
+    "scandale nvidia",
+    "howard"
+   ],
+   "terms_right": [
+    "liaisons",
+    "nvidia jensen",
+    "étrangères"
+   ]
+  },
+  {
+   "title": "Affaire Epstein : Donald Trump bloque une loi sur la transparence à la dernière minute",
+   "url": "https://www.publicsenat.fr/emission/sens-public/dossier-epstein-pourquoi-les-democrates-relancent-laffaire-e0",
+   "n_members": 36,
+   "n_sources": 24,
+   "counts": {
+    "left": 5,
+    "centre": 13,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 8,
+    "opinion": 2
+   },
+   "blindspot_score": 0.091,
+   "blindspot_for": null,
+   "divergence": 0.319,
+   "category": "international",
+   "terms_left": [
+    "contourner",
+    "contourner veto",
+    "jeffrey epstein"
+   ],
+   "terms_right": [
+    "vigueur",
+    "quasi-unanimité",
+    "contraindre"
+   ]
+  },
+  {
    "title": "EN DIRECT, G20 de Miami : Vladimir Poutine et les tensions autour de la guerre en Ukraine dominent l’ouverture du sommet",
    "url": "https://www.leparisien.fr/international/etats-unis/demasque-par-le-new-york-times-donald-trump-assume-ses-pressions-sur-la-fed-et-publie-le-message-demandant-une-baisse-des-taux-09-12-2026-SNCLONA3YJFSDAVK7F2RVZDAPM.php",
    "n_members": 92,
@@ -471,7 +591,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.508,
+   "divergence": 0.511,
    "category": "international",
    "terms_left": [
     "etats-unis",
@@ -479,9 +599,9 @@
     "trump reçoit"
    ],
    "terms_right": [
-    "macron",
     "qu",
-    "américain"
+    "macron",
+    "emmanuel"
    ]
   },
   {
@@ -505,66 +625,6 @@
    "category": "économie",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "Un candidat à la présidentielle 2027 rafle le Grand Prix de l'humour politique avec une pique adressée à Marine Le Pen",
-   "url": "https://www.causeur.fr/david-lisnard-percee-sondages-france-inter-338870",
-   "n_members": 55,
-   "n_sources": 23,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 7,
-    "opinion": 4
-   },
-   "blindspot_score": 0.538,
-   "blindspot_for": null,
-   "divergence": 0.681,
-   "category": "politique",
-   "terms_left": [
-    "droite",
-    "quentin",
-    "deranque"
-   ],
-   "terms_right": [
-    "david lisnard",
-    "david",
-    "prix"
-   ]
-  },
-  {
-   "title": "Nvidia : Jensen Huang reconnaît d'autres liaisons avec des femmes étrangères, selon le New York Times",
-   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 46,
-   "n_sources": 23,
-   "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 8,
-    "opinion": 3
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.496,
-   "category": "international",
-   "terms_left": [
-    "affaire",
-    "scandale",
-    "huang nvidia"
-   ],
-   "terms_right": [
-    "liaisons",
-    "nvidia jensen",
-    "étrangères"
-   ]
   },
   {
    "title": "« Pourquoi le tuer comme ça ? » : Coiffeur abattu à Toulouse, près de 15 000 € découverts chez lui et de nombreuses zones d’ombre",
@@ -599,7 +659,7 @@
   {
    "title": "La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261209-iran-face-%C3%A0-la-p%C3%A9nurie-d-%C3%A9nergie-les-autorit%C3%A9s-d%C3%A9cr%C3%A8tent-un-jour-f%C3%A9ri%C3%A9",
-   "n_members": 47,
+   "n_members": 48,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -635,17 +695,47 @@
    },
    "blindspot_score": -0.333,
    "blindspot_for": null,
-   "divergence": 0.501,
+   "divergence": 0.584,
    "category": "international",
    "terms_left": [
-    "lutte",
-    "cacique",
-    "mort"
+    "mort",
+    "préservation",
+    "voix"
    ],
    "terms_right": [
     "indigène",
-    "emblématique",
-    "âge ans"
+    "ans",
+    "chef"
+   ]
+  },
+  {
+   "title": "Mobilisation du 19 décembre : 70.000 policiers et gendarmes vont être déployés, annonce Laurent Nuñez",
+   "url": "https://www.leparisien.fr/societe/vers-un-17-octobre-bis-lyceens-syndicats-gilets-jaunes-a-quoi-sattendre-le-19-decembre-nouvelle-journee-de-manifestations-14-12-2026-T6QXSQCXEZDENLCLV52WIHB4F4.php",
+   "n_members": 76,
+   "n_sources": 21,
+   "counts": {
+    "left": 3,
+    "centre": 10,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 6,
+    "opinion": 3
+   },
+   "blindspot_score": 0.455,
+   "blindspot_for": null,
+   "divergence": 0.572,
+   "category": "société",
+   "terms_left": [
+    "préfets",
+    "déposé",
+    "mobilisation laurent"
+   ],
+   "terms_right": [
+    "journée",
+    "pillages",
+    "france"
    ]
   },
   {
@@ -687,7 +777,7 @@
    },
    "blindspot_score": 0.636,
    "blindspot_for": "gauche",
-   "divergence": 0.749,
+   "divergence": 0.748,
    "category": "international",
    "terms_left": [
     "guerre",
@@ -698,6 +788,36 @@
     "cyberattaque",
     "russes",
     "nouvelle"
+   ]
+  },
+  {
+   "title": "Interdiction des réseaux sociaux aux moins de 15 ans: Emmanuel Macron aura une deuxième chance de mener à bien son projet, le gouvernement vise une application au 1er avril",
+   "url": "https://www.liberation.fr/idees-et-debats/tribunes/loi-logement-le-droit-de-chacun-a-vivre-dignement-quelle-que-soit-son-adresse-20261212_FTVYQUH6JNBRVDKEVMZ7NPJ6AM/",
+   "n_members": 59,
+   "n_sources": 21,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 8,
+    "opinion": 2
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.523,
+   "category": "société",
+   "terms_left": [
+    "logement",
+    "millions",
+    "euros"
+   ],
+   "terms_right": [
+    "sociaux",
+    "réseaux sociaux",
+    "réseaux"
    ]
   },
   {
@@ -723,36 +843,6 @@
    "terms_right": []
   },
   {
-   "title": "Affaire Epstein : Donald Trump bloque une loi sur la transparence à la dernière minute",
-   "url": "https://www.publicsenat.fr/emission/sens-public/dossier-epstein-pourquoi-les-democrates-relancent-laffaire-e0",
-   "n_members": 23,
-   "n_sources": 21,
-   "counts": {
-    "left": 3,
-    "centre": 12,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.432,
-   "category": "international",
-   "terms_left": [
-    "jeffrey epstein",
-    "jeffrey",
-    "mis"
-   ],
-   "terms_right": [
-    "vigueur",
-    "transparence",
-    "jours"
-   ]
-  },
-  {
    "title": "EN DIRECT, présidentielle 2027 : Marine Le Pen étrille la « radicalité » du projet de David Lisnard pour se présenter en candidate « raisonnable »",
    "url": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-larchipel-musulman-ou-le-pen-bat-des-records-20261211_C4W3AITMCBAA7ASOMO2V5IBTAE/",
    "n_members": 61,
@@ -769,17 +859,17 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.52,
+   "divergence": 0.552,
    "category": "politique",
    "terms_left": [
     "rn",
-    "réunion",
+    "veut",
     "tour"
    ],
    "terms_right": [
     "marine pen",
-    "mayotte",
-    "pen"
+    "pen",
+    "marine"
    ]
   },
   {
@@ -805,9 +895,9 @@
    "terms_right": []
   },
   {
-   "title": "Emmanuel Macron se rend à Marie-Galante, premier président sur l'île depuis Giscard d'Estaing",
+   "title": "Dix ans après son élection, Emmanuel Macron va laisser une France divisée",
    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-ukraine-rubio-accuse-zelensky-d-%C3%AAtre-ingrat-apr%C3%A8s-ses-propos-visant-l-engagement-des-%C3%A9tats-unis",
-   "n_members": 56,
+   "n_members": 57,
    "n_sources": 20,
    "counts": {
     "left": 4,
@@ -821,7 +911,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.505,
+   "divergence": 0.504,
    "category": "politique",
    "terms_left": [
     "annonce",
@@ -830,8 +920,8 @@
    ],
    "terms_right": [
     "macron",
-    "paris",
-    "ukraine"
+    "ans",
+    "emmanuel macron"
    ]
   },
   {
@@ -873,23 +963,23 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.534,
+   "divergence": 0.533,
    "category": "économie",
    "terms_left": [
-    "proposées",
-    "triplement",
-    "transports dénonce"
+    "affaires",
+    "chiffre",
+    "chiffre affaires"
    ],
    "terms_right": [
     "état",
-    "prix",
-    "autoroutes"
+    "tarifs",
+    "prix"
    ]
   },
   {
    "title": "Pierre Palmade sort du silence et veut « demander pardon publiquement » aux victimes de son accident de 2023",
    "url": "https://www.ladepeche.fr/2026/12/10/retraite-pierre-cazeneuve-depute-macroniste-propose-de-travailler-36-heures-par-semaine-pour-financer-les-pensions-13696221.php",
-   "n_members": 43,
+   "n_members": 48,
    "n_sources": 20,
    "counts": {
     "left": 3,
@@ -903,53 +993,83 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.683,
-   "category": "faits-divers",
+   "divergence": 0.67,
+   "category": "société",
    "terms_left": [
     "élue",
     "julie",
     "martinez"
    ],
    "terms_right": [
-    "présidentielle",
+    "ans",
     "mois",
-    "gauche"
+    "victimes"
    ]
   },
   {
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans: Emmanuel Macron aura une deuxième chance de mener à bien son projet, le gouvernement vise une application au 1er avril",
-   "url": "https://www.liberation.fr/idees-et-debats/tribunes/loi-logement-le-droit-de-chacun-a-vivre-dignement-quelle-que-soit-son-adresse-20261212_FTVYQUH6JNBRVDKEVMZ7NPJ6AM/",
-   "n_members": 52,
-   "n_sources": 19,
+   "title": "Procès des assistants d’eurodéputés du MoDem : François Bayrou à nouveau relaxé en appel",
+   "url": "https://www.sudradio.fr/societe/proces-modem-francois-bayrou-fixe-sur-son-sort-en-appel",
+   "n_members": 26,
+   "n_sources": 20,
    "counts": {
     "left": 4,
-    "centre": 8,
-    "right": 7
+    "centre": 10,
+    "right": 6
    },
    "style_counts": {
-    "factuel": 11,
+    "factuel": 12,
     "mixte": 6,
     "opinion": 2
    },
-   "blindspot_score": 0.273,
+   "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.554,
-   "category": "société",
+   "divergence": 0.283,
+   "category": "politique",
    "terms_left": [
-    "logement",
-    "millions",
-    "euros"
+    "procès",
+    "modem parquet",
+    "condamnés"
    ],
    "terms_right": [
-    "sociaux",
-    "réseaux sociaux",
-    "réseaux"
+    "ancien ministre",
+    "ancien",
+    "affaire"
+   ]
+  },
+  {
+   "title": "Défense antiaérienne : Paris et Kiev accélèrent sur le projet européen Freya pour remplacer le système américain Patriot",
+   "url": "https://fr.euronews.com/2026/12/08/frappe-russe-au-moins-trois-morts-et-13-blesses-dans-le-centre-de-lukraine",
+   "n_members": 60,
+   "n_sources": 19,
+   "counts": {
+    "left": 4,
+    "centre": 9,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 5,
+    "opinion": 2
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.757,
+   "category": "international",
+   "terms_left": [
+    "coalition",
+    "morts",
+    "coalition antibalistique"
+   ],
+   "terms_right": [
+    "système",
+    "projet",
+    "fin"
    ]
   },
   {
    "title": "«Spoliation», «coup brutal» : dans le budget 2027, la fiscalisation des indemnités de rupture du contrat de travail irrite",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/sebastien-martin-ministere-de-l-industrie-bercy-a-revu-a-la-baisse-ses-previsions-de-croissance-10-12_EN-202612100214.html",
-   "n_members": 43,
+   "n_members": 46,
    "n_sources": 19,
    "counts": {
     "left": 4,
@@ -972,8 +1092,8 @@
    ],
    "terms_right": [
     "état",
-    "sébastien",
-    "milliards"
+    "milliards",
+    "indemnités"
    ]
   },
   {
@@ -1017,110 +1137,6 @@
    "blindspot_for": null,
    "divergence": 0.516,
    "category": "international",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Guerre en Ukraine: tout savoir sur le projet d'intercepteur de missiles balistiques \"Freyja\" mené par Zelensky et l'Europe",
-   "url": "https://fr.euronews.com/2026/12/08/frappe-russe-au-moins-trois-morts-et-13-blesses-dans-le-centre-de-lukraine",
-   "n_members": 59,
-   "n_sources": 18,
-   "counts": {
-    "left": 4,
-    "centre": 9,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": 0.111,
-   "blindspot_for": null,
-   "divergence": 0.781,
-   "category": "international",
-   "terms_left": [
-    "coalition",
-    "morts",
-    "coalition antibalistique"
-   ],
-   "terms_right": [
-    "système",
-    "projet",
-    "fin"
-   ]
-  },
-  {
-   "title": "Shana Mendes, Miss Nord-Pas-de-Calais devient Miss France 2027 à 19 ans",
-   "url": "https://www.ladepeche.fr/2026/12/11/miss-france-2027-il-saccroche-papy-malgre-la-concurrence-pourquoi-jean-pierre-foucault-reste-t-il-indeboulonnable-a-la-presentation-13693773.php",
-   "n_members": 58,
-   "n_sources": 18,
-   "counts": {
-    "left": 3,
-    "centre": 8,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 10,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": 0.4,
-   "blindspot_for": null,
-   "divergence": 0.388,
-   "category": "culture",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Manifestations du 19 décembre : la crainte d'un «nouveau 17 octobre», près de 100.000 personnes attendues",
-   "url": "https://www.leparisien.fr/societe/vers-un-17-octobre-bis-lyceens-syndicats-gilets-jaunes-a-quoi-sattendre-le-19-decembre-nouvelle-journee-de-manifestations-14-12-2026-T6QXSQCXEZDENLCLV52WIHB4F4.php",
-   "n_members": 55,
-   "n_sources": 18,
-   "counts": {
-    "left": 3,
-    "centre": 8,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 10,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.4,
-   "blindspot_for": null,
-   "divergence": 0.672,
-   "category": "société",
-   "terms_left": [
-    "ministre",
-    "rassemblement",
-    "ministre intérieur"
-   ],
-   "terms_right": [
-    "pillages",
-    "journée",
-    "france"
-   ]
-  },
-  {
-   "title": "Euro numérique : accord de l’UE sur un plafond des avoirs et le rôle de l’argent liquide",
-   "url": "https://www.challenges.fr/monde/desequilibre-commercial-intenable-lue-veut-assouplir-les-regles-sur-les-fusions-pour-concurrencer-les-champions-americains-et-chinois_647444",
-   "n_members": 33,
-   "n_sources": 18,
-   "counts": {
-    "left": 1,
-    "centre": 11,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.714,
-   "blindspot_for": "gauche",
-   "divergence": 0.682,
-   "category": "économie",
    "terms_left": [],
    "terms_right": []
   }
