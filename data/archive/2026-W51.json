@@ -1,6 +1,6 @@
 {
  "week": "2026-W51",
- "generated_at": "2026-12-20T19:01:43+00:00",
+ "generated_at": "2026-12-20T22:10:39+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -51,17 +51,17 @@
    },
    "blindspot_score": 0.176,
    "blindspot_for": null,
-   "divergence": 0.088,
+   "divergence": 0.086,
    "category": "société",
    "terms_left": [
-    "rendu",
     "mémoire",
+    "mort",
     "rassemblement"
    ],
    "terms_right": [
     "macron",
-    "emmanuel macron",
-    "emmanuel"
+    "décence",
+    "emmanuel macron"
    ]
   },
   {
@@ -307,7 +307,7 @@
   {
    "title": "Explosion en Serbie : le renseignement américain pointe la Russie, selon le New York Times",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 143,
+   "n_members": 145,
    "n_sources": 28,
    "counts": {
     "left": 7,
@@ -325,8 +325,8 @@
    "category": "international",
    "terms_left": [
     "explosion usine",
-    "usine",
-    "belgrade"
+    "belgrade",
+    "usine"
    ],
    "terms_right": [
     "explosions",
@@ -381,12 +381,12 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.204,
+   "divergence": 0.217,
    "category": "international",
    "terms_left": [
-    "dossiers",
-    "met",
-    "députés"
+    "majorité",
+    "loi texte",
+    "force loi"
    ],
    "terms_right": [
     "congrès",
@@ -411,17 +411,17 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.544,
+   "divergence": 0.535,
    "category": "économie",
    "terms_left": [
+    "euros",
     "milliards",
-    "euros amende",
-    "inflige amende"
+    "euros amende"
    ],
    "terms_right": [
-    "ia",
     "veut",
-    "europe"
+    "europe",
+    "qu"
    ]
   },
   {
@@ -441,12 +441,12 @@
    },
    "blindspot_score": 0.222,
    "blindspot_for": null,
-   "divergence": 0.741,
+   "divergence": 0.744,
    "category": "politique",
    "terms_left": [
-    "arcom",
     "euros",
-    "inflige"
+    "inflige",
+    "arcom inflige"
    ],
    "terms_right": [
     "roussel",
@@ -567,6 +567,36 @@
    ]
   },
   {
+   "title": "«Il faut partir maintenant» : David Lisnard répond à François Bayrou, qui lui reproche d’«ouvrir la porte à une entente avec l’extrême droite»",
+   "url": "https://www.valeursactuelles.com/societe/sarah-knafo-annonce-attaquer-radio-nova-en-justice",
+   "n_members": 60,
+   "n_sources": 25,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 6
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.382,
+   "category": "politique",
+   "terms_left": [
+    "relaxé",
+    "appel",
+    "relaxé appel"
+   ],
+   "terms_right": [
+    "présidentielle",
+    "radio",
+    "qu"
+   ]
+  },
+  {
    "title": "Dune 3 : l’avant-première officielle annulée en Chine à cause d’un costume inspiré du Dalaï-Lama",
    "url": "https://www.tf1info.fr/culture/videos/video-zendaya-a-l-affiche-de-dune-troisieme-partie-sa-plus-grande-fierte-90339-2480507.html",
    "n_members": 59,
@@ -594,36 +624,6 @@
     "chine",
     "costume",
     "costume inspiré"
-   ]
-  },
-  {
-   "title": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
-   "url": "https://www.valeursactuelles.com/societe/sarah-knafo-annonce-attaquer-radio-nova-en-justice",
-   "n_members": 59,
-   "n_sources": 25,
-   "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 6,
-    "opinion": 6
-   },
-   "blindspot_score": 0.429,
-   "blindspot_for": null,
-   "divergence": 0.384,
-   "category": "politique",
-   "terms_left": [
-    "relaxé",
-    "appel",
-    "candidat"
-   ],
-   "terms_right": [
-    "sarah knafo",
-    "knafo",
-    "sarah"
    ]
   },
   {
@@ -733,7 +733,7 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.476,
+   "divergence": 0.475,
    "category": "international",
    "terms_left": [
     "megaspeed",
@@ -763,7 +763,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.416,
+   "divergence": 0.419,
    "category": "société",
    "terms_left": [
     "loi",
@@ -772,8 +772,8 @@
    ],
    "terms_right": [
     "bruxelles",
-    "emmanuel macron",
-    "macron"
+    "état",
+    "feu"
    ]
   },
   {
@@ -809,7 +809,7 @@
   {
    "title": "Cyberattaque contre le Crédit Mutuel Arkéa : un préjudice revu largement à la hausse à 220 millions d'euros",
    "url": "https://information.tv5monde.com/afrique/russie-afrique-comment-des-etats-africains-tentent-dendiguer-les-recrutement-de-leurs-citoyens-par-les-forces-russes-2848847",
-   "n_members": 57,
+   "n_members": 58,
    "n_sources": 24,
    "counts": {
     "left": 4,
@@ -823,7 +823,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.713,
+   "divergence": 0.727,
    "category": "économie",
    "terms_left": [
     "potentiels",
@@ -831,9 +831,39 @@
     "sfr syndicats"
    ],
    "terms_right": [
-    "millions",
     "personnes",
+    "millions",
     "millions euros"
+   ]
+  },
+  {
+   "title": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, annonce David Amiel",
+   "url": "https://www.sudouest.fr/economie/impots/budget-canal-denonce-l-hostilite-persistante-du-gouvernement-apres-le-maintien-de-la-hausse-de-sa-tva-31920125.php",
+   "n_members": 56,
+   "n_sources": 24,
+   "counts": {
+    "left": 5,
+    "centre": 7,
+    "right": 12
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 8,
+    "opinion": 5
+   },
+   "blindspot_score": 0.412,
+   "blindspot_for": null,
+   "divergence": 0.801,
+   "category": "économie",
+   "terms_left": [
+    "finances",
+    "publiques",
+    "finances publiques"
+   ],
+   "terms_right": [
+    "euros",
+    "david",
+    "nouveaux"
    ]
   },
   {
@@ -883,7 +913,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.504,
+   "divergence": 0.503,
    "category": "international",
    "terms_left": [
     "prix",
@@ -897,9 +927,9 @@
    ]
   },
   {
-   "title": "Le JT de 13 heures de TF1 du samedi 19 décembre 2026",
+   "title": "Le JT de 20 heures de TF1 du vendredi 18 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 80,
+   "n_members": 81,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -935,7 +965,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.382,
+   "divergence": 0.379,
    "category": "société",
    "terms_left": [
     "viol",
@@ -965,12 +995,12 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.666,
+   "divergence": 0.644,
    "category": "société",
    "terms_left": [
     "etats-unis",
     "patrimoine",
-    "baisse"
+    "vie"
    ],
    "terms_right": [
     "euros",
@@ -995,17 +1025,17 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.385,
+   "divergence": 0.38,
    "category": "société",
    "terms_left": [
     "bolloré",
-    "ans",
-    "vincent bolloré"
+    "vincent bolloré",
+    "vincent"
    ],
    "terms_right": [
-    "rue aubagne",
-    "aubagne",
-    "rue"
+    "mois",
+    "marseille",
+    "toulouse"
    ]
   },
   {
@@ -1025,7 +1055,7 @@
    },
    "blindspot_score": 0.375,
    "blindspot_for": null,
-   "divergence": 0.765,
+   "divergence": 0.766,
    "category": "économie",
    "terms_left": [
     "budget",
@@ -1033,9 +1063,9 @@
     "énergie"
    ],
    "terms_right": [
-    "euros",
     "état",
-    "indemnités"
+    "français",
+    "euros"
    ]
   },
   {
@@ -1099,6 +1129,36 @@
    ]
   },
   {
+   "title": "Deux jeunes hommes mis en examen pour un projet « terroriste », le siège de LFI parmi les cibles envisagées",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+   "n_members": 40,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 7,
+    "opinion": 3
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.508,
+   "category": "faits-divers",
+   "terms_left": [
+    "suspects mis",
+    "laurent",
+    "attaque"
+   ],
+   "terms_right": [
+    "jeunes",
+    "hommes",
+    "projet"
+   ]
+  },
+  {
    "title": "Retraités : l’indexation de leurs pensions, ce sont eux qui la paient",
    "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/la-retraite-par-capitalisation-n-est-pas-un-tabou-pour-la-cfdt-qui-met-neanmoins-en-garde-contre-cette-solution_8317941.html",
    "n_members": 66,
@@ -1119,66 +1179,6 @@
    "category": "économie",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »",
-   "url": "https://www.liberation.fr/societe/logement/on-avait-deja-un-train-de-retard-maintenant-on-en-a-deux-a-mayotte-la-tres-lente-reconstruction-deux-ans-apres-le-cyclone-chido-20261211_IBJJ7XPIZFBSLAJCOUT25QEVOU/",
-   "n_members": 63,
-   "n_sources": 21,
-   "counts": {
-    "left": 2,
-    "centre": 11,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 6,
-    "opinion": 3
-   },
-   "blindspot_score": 0.6,
-   "blindspot_for": "gauche",
-   "divergence": 0.553,
-   "category": "politique",
-   "terms_left": [
-    "mayotte",
-    "commune",
-    "moselle"
-   ],
-   "terms_right": [
-    "france",
-    "noël",
-    "françois hollande"
-   ]
-  },
-  {
-   "title": "EN DIRECT, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté",
-   "url": "https://www.bfmtv.com/tech/cybersecurite/fuite-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements_AN-202612100309.html",
-   "n_members": 61,
-   "n_sources": 21,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": 0.636,
-   "blindspot_for": "gauche",
-   "divergence": 0.716,
-   "category": "international",
-   "terms_left": [
-    "guerre",
-    "échange prisonniers",
-    "vol"
-   ],
-   "terms_right": [
-    "cyberattaque",
-    "nouvelle",
-    "macron"
-   ]
   }
  ]
 }
