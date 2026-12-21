@@ -1,13 +1,13 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-21T17:05:53+00:00",
+ "generated_at": "2026-12-21T23:44:36+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
-   "title": "Assemblée : le budget de l'Etat 2027 définitivement adopté, après celui de la Sécurité sociale",
+   "title": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
    "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-   "n_members": 354,
+   "n_members": 355,
    "n_sources": 37,
    "counts": {
     "left": 8,
@@ -21,17 +21,17 @@
    },
    "blindspot_score": 0.304,
    "blindspot_for": null,
-   "divergence": 0.162,
+   "divergence": 0.164,
    "category": "politique",
    "terms_left": [
     "rn",
-    "direct",
-    "direct présidentielle"
+    "direct présidentielle",
+    "déposées"
    ],
    "terms_right": [
-    "adoption",
     "état",
-    "rejet"
+    "adoption",
+    "abattement"
    ]
   },
   {
@@ -81,7 +81,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.547,
+   "divergence": 0.569,
    "category": "société",
    "terms_left": [
     "rassemblement",
@@ -125,9 +125,9 @@
    ]
   },
   {
-   "title": "Explosion d’une usine de munitions en Serbie : la Russie pointée du doigt par le renseignement américain, selon «le New York Times»",
+   "title": "16 morts dans l’explosion d’une usine d’armement en Serbie : la Russie pointée du doigt par le renseignement américain",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 151,
+   "n_members": 154,
    "n_sources": 28,
    "counts": {
     "left": 7,
@@ -141,7 +141,7 @@
    },
    "blindspot_score": 0.067,
    "blindspot_for": null,
-   "divergence": 0.294,
+   "divergence": 0.3,
    "category": "international",
    "terms_left": [
     "explosion usine",
@@ -171,12 +171,12 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.195,
+   "divergence": 0.199,
    "category": "international",
    "terms_left": [
-    "extremis loi",
-    "bloque in",
-    "transparence affaire"
+    "députés",
+    "trump loi",
+    "extremis loi"
    ],
    "terms_right": [
     "veto donald",
@@ -185,9 +185,39 @@
    ]
   },
   {
+   "title": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, annonce David Amiel",
+   "url": "https://www.sudouest.fr/economie/impots/budget-canal-denonce-l-hostilite-persistante-du-gouvernement-apres-le-maintien-de-la-hausse-de-sa-tva-31920125.php",
+   "n_members": 63,
+   "n_sources": 27,
+   "counts": {
+    "left": 5,
+    "centre": 8,
+    "right": 14
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 9,
+    "opinion": 6
+   },
+   "blindspot_score": 0.474,
+   "blindspot_for": null,
+   "divergence": 0.792,
+   "category": "économie",
+   "terms_left": [
+    "publiques",
+    "finances",
+    "adoption"
+   ],
+   "terms_right": [
+    "euros",
+    "david",
+    "nouveaux"
+   ]
+  },
+  {
    "title": "Deux jeunes hommes mis en examen pour un projet « terroriste », le siège de LFI parmi les cibles envisagées",
    "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
-   "n_members": 72,
+   "n_members": 77,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -201,17 +231,47 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.409,
+   "divergence": 0.394,
    "category": "politique",
    "terms_left": [
+    "monde",
     "planifié",
-    "planifié action",
-    "suspects mis"
+    "planifié action"
    ],
    "terms_right": [
     "déjoué",
-    "attentat déjoué",
-    "hommes"
+    "hommes",
+    "jeunes"
+   ]
+  },
+  {
+   "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
+   "n_members": 75,
+   "n_sources": 26,
+   "counts": {
+    "left": 6,
+    "centre": 13,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.544,
+   "category": "international",
+   "terms_left": [
+    "hezbollah",
+    "beyrouth",
+    "partisans"
+   ],
+   "terms_right": [
+    "macron",
+    "emmanuel macron",
+    "emmanuel"
    ]
   },
   {
@@ -245,36 +305,6 @@
    ]
   },
   {
-   "title": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, annonce David Amiel",
-   "url": "https://www.sudouest.fr/economie/impots/budget-canal-denonce-l-hostilite-persistante-du-gouvernement-apres-le-maintien-de-la-hausse-de-sa-tva-31920125.php",
-   "n_members": 62,
-   "n_sources": 26,
-   "counts": {
-    "left": 5,
-    "centre": 7,
-    "right": 14
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 9,
-    "opinion": 6
-   },
-   "blindspot_score": 0.474,
-   "blindspot_for": null,
-   "divergence": 0.792,
-   "category": "économie",
-   "terms_left": [
-    "canal",
-    "adoption",
-    "finances"
-   ],
-   "terms_right": [
-    "comptes",
-    "euros",
-    "david"
-   ]
-  },
-  {
    "title": "Présidentielle 2027 : comment les candidats tentent de s'inviter aux repas de Noël",
    "url": "https://www.tf1info.fr/economie/videos/video-qui-sont-les-nouveaux-demandeurs-d-emploi-71803-2481247.html",
    "n_members": 48,
@@ -297,9 +327,9 @@
    "terms_right": []
   },
   {
-   "title": "Scandale Nvidia : le Sénat américain adopte trois projets de loi visant à restreindre l'exportation de puces",
+   "title": "Scandale Nvidia : des restrictions d’exportations de puces adoptées par le Sénat américain",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 70,
+   "n_members": 72,
    "n_sources": 25,
    "counts": {
     "left": 4,
@@ -313,17 +343,17 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.487,
+   "divergence": 0.504,
    "category": "international",
    "terms_left": [
+    "restrictions",
     "megaspeed",
-    "lutnick",
-    "howard"
+    "lutnick"
    ],
    "terms_right": [
     "nvidia jensen",
-    "puces",
-    "millions"
+    "huang",
+    "dollar"
    ]
   },
   {
@@ -343,7 +373,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.831,
+   "divergence": 0.832,
    "category": "international",
    "terms_left": [
     "mobilisation",
@@ -357,33 +387,33 @@
    ]
   },
   {
-   "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
-   "n_members": 63,
-   "n_sources": 25,
+   "title": "Bretagne : de vives tensions après le placement d’un enfant de la communauté des gens du voyage",
+   "url": "https://www.ladepeche.fr/2026/12/09/jlui-ferais-bouffer-sa-croix-de-bois-des-parents-deleves-indignes-par-les-paroles-dune-chanson-de-noel-daldebert-elle-est-retiree-apres-une-13693728.php",
+   "n_members": 80,
+   "n_sources": 24,
    "counts": {
-    "left": 6,
-    "centre": 13,
-    "right": 6
+    "left": 5,
+    "centre": 10,
+    "right": 9
    },
    "style_counts": {
-    "factuel": 15,
-    "mixte": 7,
-    "opinion": 3
+    "factuel": 11,
+    "mixte": 8,
+    "opinion": 5
    },
-   "blindspot_score": 0.0,
+   "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.565,
-   "category": "international",
+   "divergence": 0.56,
+   "category": "société",
    "terms_left": [
-    "beyrouth",
-    "partisans",
-    "hezbollah"
+    "rn",
+    "commune",
+    "maire rn"
    ],
    "terms_right": [
-    "emmanuel macron",
-    "emmanuel",
-    "macron"
+    "enfant",
+    "placement",
+    "violences"
    ]
   },
   {
@@ -403,17 +433,17 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.589,
+   "divergence": 0.582,
    "category": "international",
    "terms_left": [
-    "morts disparus",
     "disparus",
-    "morts"
+    "morts disparus",
+    "pluies"
    ],
    "terms_right": [
     "boue",
-    "personnes",
-    "el niño"
+    "el niño",
+    "niño"
    ]
   },
   {
@@ -463,17 +493,47 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.67,
+   "divergence": 0.681,
    "category": "économie",
    "terms_left": [
-    "salariés",
     "arnaques consommation",
-    "opérateur"
+    "milliards",
+    "milliards euros"
    ],
    "terms_right": [
-    "mutuel arkéa",
     "fraudes",
-    "crédit mutuel"
+    "mutuel arkéa",
+    "mutuel"
+   ]
+  },
+  {
+   "title": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
+   "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
+   "n_members": 47,
+   "n_sources": 24,
+   "counts": {
+    "left": 6,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.809,
+   "category": "économie",
+   "terms_left": [
+    "qu",
+    "prix",
+    "économie"
+   ],
+   "terms_right": [
+    "budget",
+    "noël",
+    "pib"
    ]
   },
   {
@@ -499,36 +559,6 @@
    "terms_right": []
   },
   {
-   "title": "Bretagne : de vives tensions après le placement d’un enfant de la communauté des gens du voyage",
-   "url": "https://www.ladepeche.fr/2026/12/09/jlui-ferais-bouffer-sa-croix-de-bois-des-parents-deleves-indignes-par-les-paroles-dune-chanson-de-noel-daldebert-elle-est-retiree-apres-une-13693728.php",
-   "n_members": 68,
-   "n_sources": 23,
-   "counts": {
-    "left": 4,
-    "centre": 10,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 7,
-    "opinion": 5
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.694,
-   "category": "société",
-   "terms_left": [
-    "rn",
-    "décision",
-    "maintient"
-   ],
-   "terms_right": [
-    "enfant",
-    "violences",
-    "voyage"
-   ]
-  },
-  {
    "title": "« La perpétuité pour un coup de poing ? » : ce que cache la dernière décision judiciaire dans l’affaire de Crépol",
    "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-une-accusation-de-viol-en-2000-au-coeur-d-une-decision-judiciaire-qui-pourrait-rebattre-les-cartes-de-l-enquete-20261215",
    "n_members": 64,
@@ -545,23 +575,23 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.381,
+   "divergence": 0.383,
    "category": "société",
    "terms_left": [
     "viol",
-    "affaire crépol",
-    "plainte"
+    "plainte",
+    "retenue"
    ],
    "terms_right": [
     "qu",
-    "décision",
-    "thomas crépol"
+    "patrick bruel",
+    "patrick"
    ]
   },
   {
    "title": "Présidentielle 2027 : Matthieu Pigasse se retire et prône une « coalition » autour de Mélenchon",
    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
-   "n_members": 50,
+   "n_members": 52,
    "n_sources": 23,
    "counts": {
     "left": 3,
@@ -589,39 +619,9 @@
    ]
   },
   {
-   "title": "Économie. Budget 2027 : l'inquiétude des collectivités, qui dénoncent des coupes inédites sur les finances locales",
-   "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
-   "n_members": 42,
-   "n_sources": 23,
-   "counts": {
-    "left": 6,
-    "centre": 10,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.815,
-   "category": "économie",
-   "terms_left": [
-    "qu",
-    "prix",
-    "économie"
-   ],
-   "terms_right": [
-    "budget",
-    "pib",
-    "noël"
-   ]
-  },
-  {
    "title": "Mobilisation du 19 décembre: les commerçants ont perdu 40% de leur chiffre d'affaires ce samedi par rapport à l'année précédente",
    "url": "https://www.leparisien.fr/economie/mobilisation-du-19-decembre-les-commercants-inquiets-serge-papin-pret-a-modifier-les-dates-des-soldes-dhiver-17-12-2026-7RPCHFWURBEA7AXU7YB3HQPMFA.php",
-   "n_members": 58,
+   "n_members": 59,
    "n_sources": 22,
    "counts": {
     "left": 3,
@@ -635,7 +635,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.835,
+   "divergence": 0.836,
    "category": "société",
    "terms_left": [
     "fin",
@@ -646,6 +646,66 @@
     "commerçants",
     "manifestations",
     "chiffre"
+   ]
+  },
+  {
+   "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
+   "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
+   "n_members": 46,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 7,
+    "opinion": 3
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.574,
+   "category": "société",
+   "terms_left": [
+    "presse",
+    "commission",
+    "commission carte"
+   ],
+   "terms_right": [
+    "cyberattaque",
+    "fidélité",
+    "données personnelles"
+   ]
+  },
+  {
+   "title": "Aide à l’Ukraine : stop ou encore, que proposent les candidats à l’Élysée ?",
+   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
+   "n_members": 40,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 5,
+    "opinion": 4
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.711,
+   "category": "international",
+   "terms_left": [
+    "extrême droite",
+    "extrême",
+    "saxe-anhalt"
+   ],
+   "terms_right": [
+    "afd",
+    "allemagne",
+    "macron"
    ]
   },
   {
@@ -687,17 +747,17 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.251,
+   "divergence": 0.249,
    "category": "culture",
    "terms_left": [
-    "hommage william",
     "compositeur",
-    "carrière"
+    "hommage william",
+    "dire"
    ],
    "terms_right": [
-    "ans",
     "états-unis",
-    "macron"
+    "macron",
+    "vie"
    ]
   },
   {
@@ -739,17 +799,47 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.789,
+   "divergence": 0.775,
    "category": "international",
    "terms_left": [
     "personnes",
-    "naufrage",
-    "lampedusa"
+    "femmes enfants",
+    "froid"
    ],
    "terms_right": [
-    "nice",
-    "policiers",
-    "lieu"
+    "migrants",
+    "originaires",
+    "thaïlande"
+   ]
+  },
+  {
+   "title": "Jean-Noël Barrot entre brièvement dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+   "url": "https://www.bfmtv.com/economie/entreprises/defense/c-est-une-nouvelle-usine-en-allemagne-qui-les-fabriquera-face-a-la-baisse-des-stocks-ukrainiens-des-pays-de-l-otan-commandent-des-missiles-intercepteurs-patriot-pour-2-5-milliards-d-euros_AD-202612150642.html",
+   "n_members": 56,
+   "n_sources": 20,
+   "counts": {
+    "left": 4,
+    "centre": 12,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 5,
+    "opinion": 1
+   },
+   "blindspot_score": 0.0,
+   "blindspot_for": null,
+   "divergence": 0.757,
+   "category": "international",
+   "terms_left": [
+    "israël",
+    "éducation",
+    "milliards dollars"
+   ],
+   "terms_right": [
+    "ministre",
+    "début",
+    "qu"
    ]
   },
   {
@@ -769,7 +859,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.691,
+   "divergence": 0.689,
    "category": "société",
    "terms_left": [
     "jours",
@@ -778,14 +868,14 @@
    ],
    "terms_right": [
     "heures",
-    "stationnement",
-    "euros"
+    "euros",
+    "stationnement"
    ]
   },
   {
-   "title": "EN DIRECT - Euro de handball : les Bleues sacrées après une finale de rêve",
+   "title": "Handball: les Bleues écrasent l'Allemagne et remportent leur deuxième Euro",
    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261210-mondial-f%C3%A9minin-61-ans-de-retard-sur-les-hommes",
-   "n_members": 86,
+   "n_members": 88,
    "n_sources": 19,
    "counts": {
     "left": 3,
@@ -799,17 +889,17 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.353,
+   "divergence": 0.354,
    "category": "sport",
    "terms_left": [
-    "pologne",
     "norvégiennes",
-    "handball bleues"
+    "compétition",
+    "reines"
    ],
    "terms_right": [
+    "norvège",
     "grâce",
-    "zaadi",
-    "norvège"
+    "france"
    ]
   },
   {
@@ -865,36 +955,6 @@
    ]
   },
   {
-   "title": "Jean-Noël Barrot entre brièvement dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-   "url": "https://www.bfmtv.com/economie/entreprises/defense/c-est-une-nouvelle-usine-en-allemagne-qui-les-fabriquera-face-a-la-baisse-des-stocks-ukrainiens-des-pays-de-l-otan-commandent-des-missiles-intercepteurs-patriot-pour-2-5-milliards-d-euros_AD-202612150642.html",
-   "n_members": 53,
-   "n_sources": 19,
-   "counts": {
-    "left": 3,
-    "centre": 12,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.143,
-   "blindspot_for": null,
-   "divergence": 0.807,
-   "category": "international",
-   "terms_left": [
-    "français",
-    "israël",
-    "dollars"
-   ],
-   "terms_right": [
-    "gaza",
-    "barrot",
-    "ministre"
-   ]
-  },
-  {
    "title": "Comment limiter les risques d'intoxication à Noël ? Voici les cinq précautions à prendre en cuisine",
    "url": "https://www.liberation.fr/societe/sante/epidemie-de-grippe-pour-des-seniors-des-hauts-de-france-trop-de-vaccins-tuent-le-vaccin-20261213_LC5XQTHHJVGA7DVHKFPDF5NRGA/",
    "n_members": 62,
@@ -911,7 +971,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.565,
+   "divergence": 0.566,
    "category": "société",
    "terms_left": [
     "covid bronchiolite",
@@ -925,9 +985,9 @@
    ]
   },
   {
-   "title": "Hamza \"la douane\" en stage à l'Élysée ? Pas de \"réponse formelle\" \"à ce stade\", dit la présidence",
+   "title": "«Hamza la douane» reçu à l'Élysée : l'invitation d'Emmanuel Macron provoque une vive polémique",
    "url": "https://www.lejdd.fr/Societe/emmanuel-macron-a-la-rescousse-de-hamza-la-douane-pour-lui-trouver-un-stage-191659",
-   "n_members": 49,
+   "n_members": 50,
    "n_sources": 18,
    "counts": {
     "left": 2,
@@ -943,21 +1003,43 @@
    "blindspot_for": "gauche",
    "divergence": 0.54,
    "category": "politique",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
+   "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+   "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
+   "n_members": 33,
+   "n_sources": 18,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 4,
+    "opinion": 1
+   },
+   "blindspot_score": 0.0,
+   "blindspot_for": null,
+   "divergence": 0.528,
+   "category": "international",
    "terms_left": [
-    "elysée",
-    "connu",
-    "collégien"
+    "gaza",
+    "visite",
+    "israël chef"
    ],
    "terms_right": [
-    "hamza",
-    "stage",
-    "douane"
+    "jean-noël barrot",
+    "jean-noël",
+    "barrot"
    ]
   },
   {
-   "title": "La neige fait son retour ce week-end dans les Pyrénées, les températures vont chuter brutalement",
+   "title": "\"C'est un beau cadeau de Noël\" : dans cette station des Pyrénées, l'arrivée de la neige soulage skieurs et professionnels",
    "url": "https://www.leprogres.fr/environnement/2026/12/11/redoux-pluie-ce-qui-vous-attend-la-semaine-prochaine-dans-nos-departements",
-   "n_members": 54,
+   "n_members": 56,
    "n_sources": 17,
    "counts": {
     "left": 1,
@@ -975,6 +1057,35 @@
    "category": "environnement",
    "terms_left": [],
    "terms_right": []
+  },
+  {
+   "title": "\"Je vais te mettre une balle dans la tête...\" : il violente ses proches et outrage des gendarmes, le prévenu est condamné à six mois d'emprisonnement avec sursis",
+   "url": "https://www.nicematin.com/societe/justice/le-jeune-motard-qui-avait-fauche-la-petite-kamilya-a-vallauris-ira-t-il-en-prison-le-tribunal-de-grasse-doit-rendre-sa-decision-ce-lundi-10775307",
+   "n_members": 51,
+   "n_sources": 17,
+   "counts": {
+    "left": 2,
+    "centre": 9,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 5,
+    "opinion": 1
+   },
+   "blindspot_score": 0.5,
+   "blindspot_for": null,
+   "divergence": 0.788,
+   "category": "faits-divers",
+   "terms_left": [
+    "sexuelle",
+    "château"
+   ],
+   "terms_right": [
+    "prison",
+    "motard",
+    "ans prison"
+   ]
   },
   {
    "title": "Heurts lors d'un match de Ligue Europa : l'OM devra jouer ses matchs européens à huis clos mais fait appel de la décision",
@@ -1001,7 +1112,7 @@
   {
    "title": "Présidentielle 2027. « On doit conserver l'essentiel » : dans le Nord, Édouard Philippe en campagne « sans renverser la table »",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-   "n_members": 42,
+   "n_members": 43,
    "n_sources": 17,
    "counts": {
     "left": 2,
@@ -1015,121 +1126,17 @@
    },
    "blindspot_score": 0.6,
    "blindspot_for": "gauche",
-   "divergence": 0.832,
+   "divergence": 0.836,
    "category": "politique",
    "terms_left": [
+    "nouvelle",
     "marine",
-    "pen",
-    "marine pen"
+    "pen"
    ],
    "terms_right": [
     "élection",
     "campagne",
-    "qu"
-   ]
-  },
-  {
-   "title": "Un ostéopathe du Doubs condamné à 15 ans de réclusion pour avoir violé des patientes",
-   "url": "https://www.nicematin.com/societe/justice/le-jeune-motard-qui-avait-fauche-la-petite-kamilya-a-vallauris-ira-t-il-en-prison-le-tribunal-de-grasse-doit-rendre-sa-decision-ce-lundi-10775307",
-   "n_members": 50,
-   "n_sources": 16,
-   "counts": {
-    "left": 1,
-    "centre": 9,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.714,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "faits-divers",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
-   "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
-   "n_members": 34,
-   "n_sources": 16,
-   "counts": {
-    "left": 1,
-    "centre": 8,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": 0.75,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "société",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
-   "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
-   "n_members": 30,
-   "n_sources": 16,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 3,
-    "opinion": 0
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.528,
-   "category": "international",
-   "terms_left": [
-    "français",
-    "pays",
-    "visite"
-   ],
-   "terms_right": [
-    "jean-noël barrot",
-    "jean-noël",
-    "barrot"
-   ]
-  },
-  {
-   "title": "Disparition. Frankie Valli, chanteur des Four Seasons et interprète de Can't Take My Eyes Off You, est mort à 92 ans",
-   "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html",
-   "n_members": 17,
-   "n_sources": 16,
-   "counts": {
-    "left": 4,
-    "centre": 8,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 6,
-    "opinion": 1
-   },
-   "blindspot_score": 0.0,
-   "blindspot_for": null,
-   "divergence": 0.256,
-   "category": "culture",
-   "terms_left": [
-    "mort",
-    "célèbre",
-    "seasons interprète"
-   ],
-   "terms_right": [
-    "famille",
-    "valli",
-    "qu"
+    "candidat horizons"
    ]
   }
  ]
