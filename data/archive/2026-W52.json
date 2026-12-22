@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-22T12:20:26+00:00",
+ "generated_at": "2026-12-22T19:32:58+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -21,7 +21,7 @@
    },
    "blindspot_score": 0.304,
    "blindspot_for": null,
-   "divergence": 0.164,
+   "divergence": 0.165,
    "category": "politique",
    "terms_left": [
     "rn",
@@ -81,17 +81,17 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.558,
+   "divergence": 0.509,
    "category": "société",
    "terms_left": [
     "statique",
-    "rassemblement",
-    "rassemblement statique"
+    "massif",
+    "nunez"
    ],
    "terms_right": [
+    "mobilisation",
     "noël",
-    "intérieur",
-    "ministre intérieur"
+    "manifestations"
    ]
   },
   {
@@ -111,7 +111,7 @@
    },
    "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.433,
+   "divergence": 0.432,
    "category": "politique",
    "terms_left": [
     "démocrates",
@@ -155,9 +155,31 @@
    ]
   },
   {
+   "title": "Présidentielle 2027 : comment les candidats tentent de s'inviter aux repas de Noël",
+   "url": "https://www.tf1info.fr/economie/videos/video-qui-sont-les-nouveaux-demandeurs-d-emploi-71803-2481247.html",
+   "n_members": 52,
+   "n_sources": 28,
+   "counts": {
+    "left": 3,
+    "centre": 16,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 18,
+    "mixte": 7,
+    "opinion": 3
+   },
+   "blindspot_score": 0.5,
+   "blindspot_for": null,
+   "divergence": 0.872,
+   "category": "politique",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
    "title": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 84,
+   "n_members": 92,
    "n_sources": 27,
    "counts": {
     "left": 5,
@@ -171,7 +193,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.497,
+   "divergence": 0.501,
    "category": "international",
    "terms_left": [
     "restrictions",
@@ -179,9 +201,9 @@
     "américains"
    ],
    "terms_right": [
-    "nvidia jensen",
     "huang",
-    "dollar"
+    "nvidia jensen",
+    "jensen huang"
    ]
   },
   {
@@ -205,8 +227,8 @@
    "category": "international",
    "terms_left": [
     "députés",
-    "extremis loi",
-    "bloque in"
+    "bloque in",
+    "extremis loi"
    ],
    "terms_right": [
     "veto donald",
@@ -231,23 +253,23 @@
    },
    "blindspot_score": 0.474,
    "blindspot_for": null,
-   "divergence": 0.785,
+   "divergence": 0.781,
    "category": "économie",
    "terms_left": [
-    "canal",
+    "français",
     "grève",
-    "finances"
+    "canal"
    ],
    "terms_right": [
     "euros",
-    "david",
-    "nouveaux"
+    "président",
+    "début"
    ]
   },
   {
-   "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+   "title": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
-   "n_members": 91,
+   "n_members": 100,
    "n_sources": 26,
    "counts": {
     "left": 6,
@@ -261,7 +283,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.509,
+   "divergence": 0.508,
    "category": "international",
    "terms_left": [
     "hezbollah",
@@ -275,9 +297,9 @@
    ]
   },
   {
-   "title": "Deux jeunes hommes mis en examen pour un projet « terroriste », le siège de LFI parmi les cibles envisagées",
+   "title": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
    "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
-   "n_members": 84,
+   "n_members": 86,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -291,7 +313,7 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.385,
+   "divergence": 0.38,
    "category": "politique",
    "terms_left": [
     "monde",
@@ -321,45 +343,23 @@
    },
    "blindspot_score": -0.077,
    "blindspot_for": null,
-   "divergence": 0.399,
+   "divergence": 0.402,
    "category": "culture",
    "terms_left": [
     "bola negra",
-    "negra",
-    "bola"
+    "bola",
+    "negra"
    ],
    "terms_right": [
     "dalaï-lama",
     "chine",
-    "costume inspiré"
+    "qu"
    ]
-  },
-  {
-   "title": "Présidentielle 2027 : comment les candidats tentent de s'inviter aux repas de Noël",
-   "url": "https://www.tf1info.fr/economie/videos/video-qui-sont-les-nouveaux-demandeurs-d-emploi-71803-2481247.html",
-   "n_members": 48,
-   "n_sources": 26,
-   "counts": {
-    "left": 3,
-    "centre": 15,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 17,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": 0.455,
-   "blindspot_for": null,
-   "divergence": 0.872,
-   "category": "politique",
-   "terms_left": [],
-   "terms_right": []
   },
   {
    "title": "Donald Trump : \"l'enfer sur terre\" promet le président de Cuba après les menaces du chef d'État américain",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261209-iran-face-%C3%A0-la-p%C3%A9nurie-d-%C3%A9nergie-les-autorit%C3%A9s-d%C3%A9cr%C3%A8tent-un-jour-f%C3%A9ri%C3%A9",
-   "n_members": 64,
+   "n_members": 65,
    "n_sources": 25,
    "counts": {
     "left": 4,
@@ -373,7 +373,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.824,
+   "divergence": 0.825,
    "category": "international",
    "terms_left": [
     "île",
@@ -389,7 +389,7 @@
   {
    "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
    "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
-   "n_members": 51,
+   "n_members": 52,
    "n_sources": 25,
    "counts": {
     "left": 6,
@@ -403,23 +403,53 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.816,
+   "divergence": 0.813,
    "category": "économie",
    "terms_left": [
-    "économie",
-    "actu",
-    "ans"
+    "présidentielle",
+    "qu",
+    "économie"
    ],
    "terms_right": [
-    "noël",
     "pib",
-    "budget"
+    "dépenses",
+    "noël"
    ]
   },
   {
-   "title": "Bretagne : de vives tensions après le placement d’un enfant de la communauté des gens du voyage",
+   "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et annonce son soutien à Raphaël Glucksmann",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+   "n_members": 43,
+   "n_sources": 25,
+   "counts": {
+    "left": 5,
+    "centre": 11,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 7,
+    "opinion": 5
+   },
+   "blindspot_score": 0.286,
+   "blindspot_for": null,
+   "divergence": 0.299,
+   "category": "politique",
+   "terms_left": [
+    "cité",
+    "qu",
+    "ecologistes"
+   ],
+   "terms_right": [
+    "lfi",
+    "écologistes",
+    "fonctions porte-parole"
+   ]
+  },
+  {
+   "title": "Bretagne : l'enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
    "url": "https://www.ladepeche.fr/2026/12/09/jlui-ferais-bouffer-sa-croix-de-bois-des-parents-deleves-indignes-par-les-paroles-dune-chanson-de-noel-daldebert-elle-est-retiree-apres-une-13693728.php",
-   "n_members": 81,
+   "n_members": 83,
    "n_sources": 24,
    "counts": {
     "left": 5,
@@ -433,23 +463,23 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.563,
+   "divergence": 0.527,
    "category": "société",
    "terms_left": [
     "rn",
     "maire rn",
-    "commune"
+    "décision"
    ],
    "terms_right": [
-    "enfant",
     "placement",
-    "pontivy"
+    "enfant",
+    "garçon"
    ]
   },
   {
    "title": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 79,
+   "n_members": 81,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -485,23 +515,23 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.42,
+   "divergence": 0.398,
    "category": "société",
    "terms_left": [
-    "loi",
     "loi logement",
+    "loi",
     "logement"
    ],
    "terms_right": [
     "bruxelles",
-    "état",
-    "feu"
+    "projet",
+    "gouvernement"
    ]
   },
   {
    "title": "Cyberattaque visant le Crédit Mutuel Arkéa : neuf mises en examen, le préjudice revu à 220 millions d’euros",
    "url": "https://information.tv5monde.com/afrique/russie-afrique-comment-des-etats-africains-tentent-dendiguer-les-recrutement-de-leurs-citoyens-par-les-forces-russes-2848847",
-   "n_members": 62,
+   "n_members": 63,
    "n_sources": 24,
    "counts": {
     "left": 4,
@@ -524,14 +554,74 @@
    ],
    "terms_right": [
     "fraudes",
-    "mutuel arkéa",
-    "crédit mutuel"
+    "français",
+    "mois"
    ]
   },
   {
-   "title": "Le JT de 20 heures de TF1 du dimanche 20 décembre 2026",
+   "title": "Présidentielle 2027 : à quelles dates l'élection aura-t-elle lieu ? La décision prise \"dans les jours qui viennent\"",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
+   "n_members": 60,
+   "n_sources": 24,
+   "counts": {
+    "left": 3,
+    "centre": 11,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 5
+   },
+   "blindspot_score": 0.538,
+   "blindspot_for": null,
+   "divergence": 0.51,
+   "category": "politique",
+   "terms_left": [
+    "invité",
+    "union",
+    "prône"
+   ],
+   "terms_right": [
+    "jours",
+    "décision",
+    "dates"
+   ]
+  },
+  {
+   "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
+   "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
+   "n_members": 58,
+   "n_sources": 24,
+   "counts": {
+    "left": 4,
+    "centre": 13,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.557,
+   "category": "société",
+   "terms_left": [
+    "presse",
+    "commission",
+    "journalistes"
+   ],
+   "terms_right": [
+    "données personnelles",
+    "personnelles",
+    "visé"
+   ]
+  },
+  {
+   "title": "Le JT de 13 heures de TF1 du dimanche 20 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 82,
+   "n_members": 83,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -567,7 +657,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.383,
+   "divergence": 0.384,
    "category": "société",
    "terms_left": [
     "viol",
@@ -627,12 +717,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.838,
+   "divergence": 0.841,
    "category": "société",
    "terms_left": [
     "lycéenne",
     "élèves",
-    "fin"
+    "mois"
    ],
    "terms_right": [
     "commerçants",
@@ -641,63 +731,63 @@
    ]
   },
   {
-   "title": "Présidentielle 2027 : à quelles dates l'élection aura-t-elle lieu ? La décision prise \"dans les jours qui viennent\"",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
-   "n_members": 59,
-   "n_sources": 23,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 6,
-    "opinion": 5
-   },
-   "blindspot_score": 0.538,
-   "blindspot_for": null,
-   "divergence": 0.509,
-   "category": "politique",
-   "terms_left": [
-    "invité",
-    "union",
-    "prône"
-   ],
-   "terms_right": [
-    "jours",
-    "décision",
-    "dates"
-   ]
-  },
-  {
-   "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
-   "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
-   "n_members": 52,
+   "title": "Volodymyr Zelensky annonce que l'Ukraine a frappé pour la première fois \"avec succès\" une cible russe avec son missile FP-7",
+   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
+   "n_members": 57,
    "n_sources": 23,
    "counts": {
     "left": 4,
-    "centre": 12,
+    "centre": 10,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.385,
+   "blindspot_for": null,
+   "divergence": 0.738,
+   "category": "international",
+   "terms_left": [
+    "saxe-anhalt",
+    "extrême",
+    "extrême droite"
+   ],
+   "terms_right": [
+    "russe",
+    "fois",
+    "russes"
+   ]
+  },
+  {
+   "title": "Carburants : des prix plus bas jusqu'à fin février ?",
+   "url": "https://www.ladepeche.fr/2026/12/09/trafic-de-drogue-la-police-suit-discretement-un-go-fast-et-surprend-quatre-suspects-en-train-de-decharger-400-kg-de-cannabis-en-pleine-journee-pres-de-13694069.php",
+   "n_members": 65,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 11,
     "right": 7
    },
    "style_counts": {
-    "factuel": 12,
-    "mixte": 8,
-    "opinion": 3
+    "factuel": 14,
+    "mixte": 6,
+    "opinion": 2
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.543,
-   "category": "société",
+   "divergence": 0.851,
+   "category": "économie",
    "terms_left": [
-    "presse",
-    "commission",
-    "dizaines"
+    "pêche",
+    "quotas pêche",
+    "quotas"
    ],
    "terms_right": [
-    "données personnelles",
-    "personnelles",
-    "données"
+    "prix",
+    "mois",
+    "jusqu"
    ]
   },
   {
@@ -717,7 +807,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.756,
+   "divergence": 0.757,
    "category": "international",
    "terms_left": [
     "israël",
@@ -728,66 +818,6 @@
     "ministre",
     "ministre israélien",
     "israélien"
-   ]
-  },
-  {
-   "title": "Prix du carburant en baisse: un plein de SP95 de 50 litres coûte 15 euros de moins aujourd'hui qu'en septembre 2026",
-   "url": "https://www.ladepeche.fr/2026/12/09/trafic-de-drogue-la-police-suit-discretement-un-go-fast-et-surprend-quatre-suspects-en-train-de-decharger-400-kg-de-cannabis-en-pleine-journee-pres-de-13694069.php",
-   "n_members": 61,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": 0.273,
-   "blindspot_for": null,
-   "divergence": 0.866,
-   "category": "économie",
-   "terms_left": [
-    "pêche",
-    "quotas pêche",
-    "ue"
-   ],
-   "terms_right": [
-    "bce",
-    "taux",
-    "mois"
-   ]
-  },
-  {
-   "title": "Guerre en Ukraine : Zaporijia est dans une situation \"extrêmement difficile\", alerte Zelensky",
-   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 50,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 10,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 4
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.724,
-   "category": "international",
-   "terms_left": [
-    "saxe-anhalt",
-    "extrême droite",
-    "extrême"
-   ],
-   "terms_right": [
-    "fois",
-    "russe",
-    "macron"
    ]
   },
   {
@@ -807,7 +837,7 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.248,
+   "divergence": 0.251,
    "category": "culture",
    "terms_left": [
     "compositeur",
@@ -817,7 +847,7 @@
    "terms_right": [
     "états-unis",
     "macron",
-    "vie"
+    "ans"
    ]
   },
   {
@@ -837,7 +867,7 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.326,
+   "divergence": 0.327,
    "category": "sport",
    "terms_left": [
     "norvégiennes",
@@ -847,13 +877,13 @@
    "terms_right": [
     "norvège",
     "france",
-    "grâce"
+    "allemagne"
    ]
   },
   {
-   "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine",
+   "title": "Guerre en Ukraine : le pont de Crimée de nouveau ciblé par Kiev, le trafic ferroviaire suspendu",
    "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/",
-   "n_members": 66,
+   "n_members": 67,
    "n_sources": 20,
    "counts": {
     "left": 2,
@@ -867,7 +897,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.452,
+   "divergence": 0.474,
    "category": "international",
    "terms_left": [
     "mer",
@@ -875,8 +905,8 @@
     "mer noire"
    ],
    "terms_right": [
-    "russie",
     "russe",
+    "russie",
     "ukraine pont"
    ]
   },
@@ -919,12 +949,12 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.772,
+   "divergence": 0.755,
    "category": "international",
    "terms_left": [
     "personnes",
-    "femmes enfants",
-    "froid"
+    "morts",
+    "gaza"
    ],
    "terms_right": [
     "migrants",
@@ -949,23 +979,45 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.69,
+   "divergence": 0.701,
    "category": "société",
    "terms_left": [
-    "jours",
-    "semaine",
-    "sncf"
+    "tarifs",
+    "tarifs stationnement",
+    "semaine"
    ],
    "terms_right": [
-    "heures",
     "stationnement",
-    "euros"
+    "heures",
+    "jusqu"
    ]
+  },
+  {
+   "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
+   "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
+   "n_members": 42,
+   "n_sources": 20,
+   "counts": {
+    "left": 2,
+    "centre": 8,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 5,
+    "opinion": 4
+   },
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": null,
+   "category": "économie",
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "VRAI OU FAUX. Lire sur les lèvres, deviner un dé, travailler seul 24 heures... Que sait vraiment faire GPT-6.3 Astra, le nouveau modèle de ChatGPT ?",
    "url": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-les-nouveaux-super-pouvoirs-de-chat-gpt-17-12_VN-202612170109.html",
-   "n_members": 35,
+   "n_members": 36,
    "n_sources": 20,
    "counts": {
     "left": 3,
@@ -979,10 +1031,18 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.698,
+   "divergence": 0.833,
    "category": "sciences-tech",
-   "terms_left": [],
-   "terms_right": []
+   "terms_left": [
+    "tuerie",
+    "canada",
+    "openai"
+   ],
+   "terms_right": [
+    "ia",
+    "noël",
+    "astra"
+   ]
   },
   {
    "title": "L’OM écrase Castanet 5-0 et se qualifie pour les 16es de finale",
@@ -1023,7 +1083,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.568,
+   "divergence": 0.574,
    "category": "société",
    "terms_left": [
     "covid bronchiolite",
@@ -1033,13 +1093,43 @@
    "terms_right": [
     "noël",
     "repas",
-    "éviter"
+    "famille"
    ]
   },
   {
-   "title": "Nations unies : face à l’impasse, la Guyanienne Catherine Pollard choisie pour assurer la direction par intérim",
+   "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
+   "n_members": 50,
+   "n_sources": 19,
+   "counts": {
+    "left": 2,
+    "centre": 7,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 9,
+    "mixte": 7,
+    "opinion": 3
+   },
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": 0.831,
+   "category": "politique",
+   "terms_left": [
+    "lisnard",
+    "david",
+    "david lisnard"
+   ],
+   "terms_right": [
+    "france",
+    "emmanuel",
+    "qu"
+   ]
+  },
+  {
+   "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
    "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-jeudi-10-decembre-2026-9976686",
-   "n_members": 40,
+   "n_members": 41,
    "n_sources": 19,
    "counts": {
     "left": 3,
@@ -1053,7 +1143,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.51,
+   "divergence": 0.522,
    "category": "international",
    "terms_left": [
     "tête onu",
@@ -1061,83 +1151,9 @@
     "antonio"
    ],
    "terms_right": [
-    "diplomate",
     "général",
-    "secrétaire général"
-   ]
-  },
-  {
-   "title": "«Hamza la douane» reçu à l'Élysée : l'invitation d'Emmanuel Macron provoque une vive polémique",
-   "url": "https://www.lejdd.fr/Societe/emmanuel-macron-a-la-rescousse-de-hamza-la-douane-pour-lui-trouver-un-stage-191659",
-   "n_members": 51,
-   "n_sources": 18,
-   "counts": {
-    "left": 2,
-    "centre": 7,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 4,
-    "opinion": 5
-   },
-   "blindspot_score": 0.636,
-   "blindspot_for": "gauche",
-   "divergence": 0.54,
-   "category": "politique",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Après les sanctions visant l'OM en Ligue Europa, le collectif Génération Marseille estime que l'UEFA est \"complaisante avec les nazis\"",
-   "url": "https://www.cnews.fr/sport/2026-12-14/football-le-manager-des-arbitres-professionnels-surpris-en-train-de-critiquer",
-   "n_members": 47,
-   "n_sources": 18,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 4,
-    "opinion": 2
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.581,
-   "category": "sport",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "En Israël, Jean-Noël Barrot dénonce la \"progression effrénée\" de la colonisation en Cisjordanie occupée",
-   "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
-   "n_members": 35,
-   "n_sources": 18,
-   "counts": {
-    "left": 4,
-    "centre": 10,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 4,
-    "opinion": 1
-   },
-   "blindspot_score": 0.0,
-   "blindspot_for": null,
-   "divergence": 0.548,
-   "category": "international",
-   "terms_left": [
-    "gaza",
-    "israël chef",
-    "israélien"
-   ],
-   "terms_right": [
-    "jean-noël barrot",
-    "jean-noël",
-    "barrot"
+    "secrétaire général",
+    "fin"
    ]
   }
  ]
