@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-21T23:44:36+00:00",
+ "generated_at": "2026-12-22T04:50:37+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -21,17 +21,17 @@
    },
    "blindspot_score": 0.304,
    "blindspot_for": null,
-   "divergence": 0.164,
+   "divergence": 0.165,
    "category": "politique",
    "terms_left": [
     "rn",
     "direct présidentielle",
-    "déposées"
+    "direct"
    ],
    "terms_right": [
-    "état",
     "adoption",
-    "abattement"
+    "état",
+    "dernières"
    ]
   },
   {
@@ -51,7 +51,7 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.25,
+   "divergence": 0.251,
    "category": "international",
    "terms_left": [
     "tel-aviv",
@@ -81,7 +81,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.569,
+   "divergence": 0.57,
    "category": "société",
    "terms_left": [
     "rassemblement",
@@ -127,7 +127,7 @@
   {
    "title": "16 morts dans l’explosion d’une usine d’armement en Serbie : la Russie pointée du doigt par le renseignement américain",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 154,
+   "n_members": 155,
    "n_sources": 28,
    "counts": {
     "left": 7,
@@ -171,7 +171,7 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.199,
+   "divergence": 0.2,
    "category": "international",
    "terms_left": [
     "députés",
@@ -201,12 +201,12 @@
    },
    "blindspot_score": 0.474,
    "blindspot_for": null,
-   "divergence": 0.792,
+   "divergence": 0.793,
    "category": "économie",
    "terms_left": [
     "publiques",
     "finances",
-    "adoption"
+    "finances publiques"
    ],
    "terms_right": [
     "euros",
@@ -215,9 +215,39 @@
    ]
   },
   {
+   "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
+   "n_members": 83,
+   "n_sources": 26,
+   "counts": {
+    "left": 6,
+    "centre": 13,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 8,
+    "opinion": 3
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.546,
+   "category": "international",
+   "terms_left": [
+    "hezbollah",
+    "beyrouth",
+    "partisans"
+   ],
+   "terms_right": [
+    "macron",
+    "emmanuel macron",
+    "emmanuel"
+   ]
+  },
+  {
    "title": "Deux jeunes hommes mis en examen pour un projet « terroriste », le siège de LFI parmi les cibles envisagées",
    "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
-   "n_members": 77,
+   "n_members": 78,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -245,39 +275,39 @@
    ]
   },
   {
-   "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
-   "n_members": 75,
+   "title": "Scandale Nvidia : des restrictions d’exportations de puces adoptées par le Sénat américain",
+   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
+   "n_members": 76,
    "n_sources": 26,
    "counts": {
-    "left": 6,
+    "left": 4,
     "centre": 13,
-    "right": 7
+    "right": 9
    },
    "style_counts": {
     "factuel": 15,
     "mixte": 8,
     "opinion": 3
    },
-   "blindspot_score": 0.077,
+   "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.544,
+   "divergence": 0.5,
    "category": "international",
    "terms_left": [
-    "hezbollah",
-    "beyrouth",
-    "partisans"
+    "restrictions",
+    "megaspeed",
+    "lutnick"
    ],
    "terms_right": [
-    "macron",
-    "emmanuel macron",
-    "emmanuel"
+    "nvidia jensen",
+    "huang",
+    "dollar"
    ]
   },
   {
    "title": "Dune 3 : l’avant-première officielle annulée en Chine à cause d’un costume inspiré du Dalaï-Lama",
    "url": "https://www.tf1info.fr/culture/videos/video-zendaya-a-l-affiche-de-dune-troisieme-partie-sa-plus-grande-fierte-90339-2480507.html",
-   "n_members": 64,
+   "n_members": 65,
    "n_sources": 26,
    "counts": {
     "left": 7,
@@ -327,36 +357,6 @@
    "terms_right": []
   },
   {
-   "title": "Scandale Nvidia : des restrictions d’exportations de puces adoptées par le Sénat américain",
-   "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 72,
-   "n_sources": 25,
-   "counts": {
-    "left": 4,
-    "centre": 12,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 8,
-    "opinion": 3
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.504,
-   "category": "international",
-   "terms_left": [
-    "restrictions",
-    "megaspeed",
-    "lutnick"
-   ],
-   "terms_right": [
-    "nvidia jensen",
-    "huang",
-    "dollar"
-   ]
-  },
-  {
    "title": "Donald Trump : \"l'enfer sur terre\" promet le président de Cuba après les menaces du chef d'État américain",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261209-iran-face-%C3%A0-la-p%C3%A9nurie-d-%C3%A9nergie-les-autorit%C3%A9s-d%C3%A9cr%C3%A8tent-un-jour-f%C3%A9ri%C3%A9",
    "n_members": 63,
@@ -384,6 +384,36 @@
     "cuba",
     "président",
     "états-unis"
+   ]
+  },
+  {
+   "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
+   "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
+   "n_members": 50,
+   "n_sources": 25,
+   "counts": {
+    "left": 6,
+    "centre": 12,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.813,
+   "category": "économie",
+   "terms_left": [
+    "économie",
+    "prix",
+    "publique"
+   ],
+   "terms_right": [
+    "budget",
+    "noël",
+    "pib"
    ]
   },
   {
@@ -419,7 +449,7 @@
   {
    "title": "Plusieurs morts et disparus en Équateur, après les pluies et crues liées au phénomène El Niño",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 74,
+   "n_members": 76,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -501,39 +531,9 @@
     "milliards euros"
    ],
    "terms_right": [
-    "fraudes",
     "mutuel arkéa",
+    "fraudes",
     "mutuel"
-   ]
-  },
-  {
-   "title": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
-   "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
-   "n_members": 47,
-   "n_sources": 24,
-   "counts": {
-    "left": 6,
-    "centre": 11,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.809,
-   "category": "économie",
-   "terms_left": [
-    "qu",
-    "prix",
-    "économie"
-   ],
-   "terms_right": [
-    "budget",
-    "noël",
-    "pib"
    ]
   },
   {
@@ -589,9 +589,39 @@
    ]
   },
   {
-   "title": "Présidentielle 2027 : Matthieu Pigasse se retire et prône une « coalition » autour de Mélenchon",
+   "title": "Mobilisation du 19 décembre: les commerçants ont perdu 40% de leur chiffre d'affaires ce samedi par rapport à l'année précédente",
+   "url": "https://www.leparisien.fr/economie/mobilisation-du-19-decembre-les-commercants-inquiets-serge-papin-pret-a-modifier-les-dates-des-soldes-dhiver-17-12-2026-7RPCHFWURBEA7AXU7YB3HQPMFA.php",
+   "n_members": 60,
+   "n_sources": 23,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 9,
+    "opinion": 1
+   },
+   "blindspot_score": 0.385,
+   "blindspot_for": null,
+   "divergence": 0.836,
+   "category": "société",
+   "terms_left": [
+    "fin",
+    "mois",
+    "lycéenne"
+   ],
+   "terms_right": [
+    "commerçants",
+    "manifestations",
+    "chiffre"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : à quelles dates l'élection aura-t-elle lieu ? La décision prise \"dans les jours qui viennent\"",
    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
-   "n_members": 52,
+   "n_members": 54,
    "n_sources": 23,
    "counts": {
     "left": 3,
@@ -614,44 +644,14 @@
    ],
    "terms_right": [
     "jours",
-    "jours viennent",
-    "viennent"
-   ]
-  },
-  {
-   "title": "Mobilisation du 19 décembre: les commerçants ont perdu 40% de leur chiffre d'affaires ce samedi par rapport à l'année précédente",
-   "url": "https://www.leparisien.fr/economie/mobilisation-du-19-decembre-les-commercants-inquiets-serge-papin-pret-a-modifier-les-dates-des-soldes-dhiver-17-12-2026-7RPCHFWURBEA7AXU7YB3HQPMFA.php",
-   "n_members": 59,
-   "n_sources": 22,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 8,
-    "opinion": 1
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.836,
-   "category": "société",
-   "terms_left": [
-    "fin",
-    "lycéenne",
-    "élèves"
-   ],
-   "terms_right": [
-    "commerçants",
-    "manifestations",
-    "chiffre"
+    "décision",
+    "prise"
    ]
   },
   {
    "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
    "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
-   "n_members": 46,
+   "n_members": 47,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -679,9 +679,9 @@
    ]
   },
   {
-   "title": "Aide à l’Ukraine : stop ou encore, que proposent les candidats à l’Élysée ?",
+   "title": "EN DIRECT, guerre en Ukraine : l’Ukraine recevra 9,8 milliards d’euros de l’UE cette semaine, annonce Volodymyr Zelensky",
    "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 40,
+   "n_members": 43,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -695,7 +695,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.711,
+   "divergence": 0.718,
    "category": "international",
    "terms_left": [
     "extrême droite",
@@ -761,6 +761,36 @@
    ]
   },
   {
+   "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine",
+   "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/",
+   "n_members": 66,
+   "n_sources": 20,
+   "counts": {
+    "left": 2,
+    "centre": 12,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 5,
+    "opinion": 1
+   },
+   "blindspot_score": 0.5,
+   "blindspot_for": null,
+   "divergence": 0.44,
+   "category": "international",
+   "terms_left": [
+    "mer",
+    "noire",
+    "mer noire"
+   ],
+   "terms_right": [
+    "russie",
+    "russe",
+    "crimée"
+   ]
+  },
+  {
    "title": "Affaire Epstein : Melania Trump exige des excuses d'un élu républicain",
    "url": "https://fr.euronews.com/2026/12/11/les-chefs-de-lue-verront-xi-jinping-au-g20-apres-des-mesures-contre-les-imports-chinois",
    "n_members": 61,
@@ -815,7 +845,7 @@
   {
    "title": "Jean-Noël Barrot entre brièvement dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
    "url": "https://www.bfmtv.com/economie/entreprises/defense/c-est-une-nouvelle-usine-en-allemagne-qui-les-fabriquera-face-a-la-baisse-des-stocks-ukrainiens-des-pays-de-l-otan-commandent-des-missiles-intercepteurs-patriot-pour-2-5-milliards-d-euros_AD-202612150642.html",
-   "n_members": 56,
+   "n_members": 58,
    "n_sources": 20,
    "counts": {
     "left": 4,
@@ -829,12 +859,12 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.757,
+   "divergence": 0.753,
    "category": "international",
    "terms_left": [
     "israël",
-    "éducation",
-    "milliards dollars"
+    "français",
+    "éducation"
    ],
    "terms_right": [
     "ministre",
@@ -889,7 +919,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.354,
+   "divergence": 0.355,
    "category": "sport",
    "terms_left": [
     "norvégiennes",
@@ -923,36 +953,6 @@
    "category": "sport",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "Guerre en Ukraine : le pont de Crimée de nouveau ciblé par Kiev, le trafic ferroviaire suspendu",
-   "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/",
-   "n_members": 65,
-   "n_sources": 19,
-   "counts": {
-    "left": 2,
-    "centre": 11,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 1
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.439,
-   "category": "international",
-   "terms_left": [
-    "mer",
-    "noire",
-    "mer noire"
-   ],
-   "terms_right": [
-    "russie",
-    "russe",
-    "crimée"
-   ]
   },
   {
    "title": "Comment limiter les risques d'intoxication à Noël ? Voici les cinq précautions à prendre en cuisine",
@@ -1005,6 +1005,36 @@
    "category": "politique",
    "terms_left": [],
    "terms_right": []
+  },
+  {
+   "title": "Nations unies : face à l’impasse, la Guyanienne Catherine Pollard choisie pour assurer la direction par intérim",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-jeudi-10-decembre-2026-9976686",
+   "n_members": 35,
+   "n_sources": 18,
+   "counts": {
+    "left": 3,
+    "centre": 10,
+    "right": 5
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 4,
+    "opinion": 2
+   },
+   "blindspot_score": 0.25,
+   "blindspot_for": null,
+   "divergence": 0.522,
+   "category": "international",
+   "terms_left": [
+    "onu",
+    "antonio guterres",
+    "antonio"
+   ],
+   "terms_right": [
+    "diplomate",
+    "général",
+    "secrétaire général"
+   ]
   },
   {
    "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
@@ -1061,7 +1091,7 @@
   {
    "title": "\"Je vais te mettre une balle dans la tête...\" : il violente ses proches et outrage des gendarmes, le prévenu est condamné à six mois d'emprisonnement avec sursis",
    "url": "https://www.nicematin.com/societe/justice/le-jeune-motard-qui-avait-fauche-la-petite-kamilya-a-vallauris-ira-t-il-en-prison-le-tribunal-de-grasse-doit-rendre-sa-decision-ce-lundi-10775307",
-   "n_members": 51,
+   "n_members": 52,
    "n_sources": 17,
    "counts": {
     "left": 2,
@@ -1108,36 +1138,6 @@
    "category": "sport",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "Présidentielle 2027. « On doit conserver l'essentiel » : dans le Nord, Édouard Philippe en campagne « sans renverser la table »",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-   "n_members": 43,
-   "n_sources": 17,
-   "counts": {
-    "left": 2,
-    "centre": 7,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 7,
-    "opinion": 1
-   },
-   "blindspot_score": 0.6,
-   "blindspot_for": "gauche",
-   "divergence": 0.836,
-   "category": "politique",
-   "terms_left": [
-    "nouvelle",
-    "marine",
-    "pen"
-   ],
-   "terms_right": [
-    "élection",
-    "campagne",
-    "candidat horizons"
-   ]
   }
  ]
 }
