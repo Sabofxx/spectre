@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-23T00:05:03+00:00",
+ "generated_at": "2026-12-23T06:22:24+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -141,7 +141,7 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.302,
+   "divergence": 0.305,
    "category": "international",
    "terms_left": [
     "explosion usine",
@@ -179,7 +179,7 @@
   {
    "title": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 93,
+   "n_members": 94,
    "n_sources": 27,
    "counts": {
     "left": 5,
@@ -223,7 +223,7 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.205,
+   "divergence": 0.206,
    "category": "international",
    "terms_left": [
     "députés",
@@ -299,7 +299,7 @@
   {
    "title": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
    "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
-   "n_members": 86,
+   "n_members": 87,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -343,12 +343,12 @@
    },
    "blindspot_score": -0.077,
    "blindspot_for": null,
-   "divergence": 0.403,
+   "divergence": 0.409,
    "category": "culture",
    "terms_left": [
     "bola negra",
-    "bola",
-    "negra"
+    "negra",
+    "bola"
    ],
    "terms_right": [
     "dalaï-lama",
@@ -403,7 +403,7 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.551,
+   "divergence": 0.55,
    "category": "société",
    "terms_left": [
     "presse",
@@ -419,7 +419,7 @@
   {
    "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
    "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
-   "n_members": 53,
+   "n_members": 54,
    "n_sources": 25,
    "counts": {
     "left": 6,
@@ -449,7 +449,7 @@
   {
    "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et annonce son soutien à Raphaël Glucksmann",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-   "n_members": 47,
+   "n_members": 49,
    "n_sources": 25,
    "counts": {
     "left": 5,
@@ -463,7 +463,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.276,
+   "divergence": 0.277,
    "category": "politique",
    "terms_left": [
     "ecologistes",
@@ -472,9 +472,31 @@
    ],
    "terms_right": [
     "lfi",
-    "écologistes",
-    "annoncé"
+    "annoncé",
+    "écologistes"
    ]
+  },
+  {
+   "title": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
+   "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
+   "n_members": 84,
+   "n_sources": 24,
+   "counts": {
+    "left": 3,
+    "centre": 15,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 5,
+    "opinion": 3
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.582,
+   "category": "international",
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Bretagne : l'enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
@@ -505,28 +527,6 @@
     "enfant",
     "violences"
    ]
-  },
-  {
-   "title": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
-   "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 83,
-   "n_sources": 24,
-   "counts": {
-    "left": 3,
-    "centre": 15,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.582,
-   "category": "international",
-   "terms_left": [],
-   "terms_right": []
   },
   {
    "title": "ENTRETIEN. Interdiction des réseaux sociaux aux moins de 15 ans : \"Je veux que nos enfants grandissent avec le numérique, mais pas sous son emprise\", explique la ministre Anne Le Hénanff",
@@ -641,6 +641,36 @@
    "terms_right": []
   },
   {
+   "title": "Guerre en Ukraine : Zaporijia est dans une situation \"extrêmement difficile\", alerte Zelensky",
+   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
+   "n_members": 64,
+   "n_sources": 23,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.385,
+   "blindspot_for": null,
+   "divergence": 0.737,
+   "category": "international",
+   "terms_left": [
+    "extrême",
+    "extrême droite",
+    "service"
+   ],
+   "terms_right": [
+    "nouvelle",
+    "fois",
+    "russe"
+   ]
+  },
+  {
    "title": "« La perpétuité pour un coup de poing ? » : ce que cache la dernière décision judiciaire dans l’affaire de Crépol",
    "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-une-accusation-de-viol-en-2000-au-coeur-d-une-decision-judiciaire-qui-pourrait-rebattre-les-cartes-de-l-enquete-20261215",
    "n_members": 64,
@@ -668,36 +698,6 @@
     "qu",
     "patrick bruel",
     "patrick"
-   ]
-  },
-  {
-   "title": "Guerre en Ukraine : Zaporijia est dans une situation \"extrêmement difficile\", alerte Zelensky",
-   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 61,
-   "n_sources": 23,
-   "counts": {
-    "left": 4,
-    "centre": 10,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.733,
-   "category": "international",
-   "terms_left": [
-    "extrême",
-    "extrême droite",
-    "saxe-anhalt"
-   ],
-   "terms_right": [
-    "nouvelle",
-    "fois",
-    "russe"
    ]
   },
   {
@@ -747,12 +747,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.842,
+   "divergence": 0.844,
    "category": "société",
    "terms_left": [
     "lycéenne",
-    "élèves",
-    "mois"
+    "mois",
+    "perdu"
    ],
    "terms_right": [
     "commerçants",
@@ -821,6 +821,58 @@
    ]
   },
   {
+   "title": "Mort de Maradona : les soignants tous reconnus coupables, jusqu'à dix ans de prison prononcés",
+   "url": "https://information.tv5monde.com/international/negligences-ou-coup-du-sort-la-justice-argentine-tranche-sur-la-mort-de-maradona-2849731",
+   "n_members": 55,
+   "n_sources": 21,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.435,
+   "category": "international",
+   "terms_left": [
+    "condamnés",
+    "philip",
+    "philip young"
+   ],
+   "terms_right": [
+    "procès",
+    "diego maradona",
+    "nice"
+   ]
+  },
+  {
+   "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
+   "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
+   "n_members": 51,
+   "n_sources": 21,
+   "counts": {
+    "left": 2,
+    "centre": 9,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 5,
+    "opinion": 4
+   },
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": null,
+   "category": "économie",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
    "title": "Mort de William Sheller : des obsèques intimes dans le Loiret, ses cendres reposeront aux États-Unis",
    "url": "https://www.liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE/",
    "n_members": 48,
@@ -847,37 +899,7 @@
    "terms_right": [
     "états-unis",
     "macron",
-    "ans"
-   ]
-  },
-  {
-   "title": "Viols et soumission chimique de Joanne Young : l'«affaire Pelicot» britannique tranchée ce lundi, lors d'un procès historique",
-   "url": "https://information.tv5monde.com/international/negligences-ou-coup-du-sort-la-justice-argentine-tranche-sur-la-mort-de-maradona-2849731",
-   "n_members": 47,
-   "n_sources": 21,
-   "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": 0.2,
-   "blindspot_for": null,
-   "divergence": 0.449,
-   "category": "international",
-   "terms_left": [
-    "condamnés",
-    "philip",
-    "philip young"
-   ],
-   "terms_right": [
-    "diego maradona",
-    "mort diego",
-    "procès"
+    "homme heureux"
    ]
   },
   {
@@ -897,23 +919,23 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.327,
+   "divergence": 0.347,
    "category": "sport",
    "terms_left": [
-    "norvégiennes",
+    "handball bleues",
     "sacre",
-    "compétition"
+    "finale euro"
    ],
    "terms_right": [
+    "équipe france",
     "norvège",
-    "france",
     "allemagne"
    ]
   },
   {
-   "title": "Guerre en Ukraine : le pont de Crimée de nouveau ciblé par Kiev, le trafic ferroviaire suspendu",
+   "title": "Guerre en Ukraine : le pont de Crimée de nouveau visé par une frappe, le trafic ferroviaire suspendu",
    "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/",
-   "n_members": 67,
+   "n_members": 68,
    "n_sources": 20,
    "counts": {
     "left": 2,
@@ -927,7 +949,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.469,
+   "divergence": 0.451,
    "category": "international",
    "terms_left": [
     "mer",
@@ -935,9 +957,39 @@
     "mer noire"
    ],
    "terms_right": [
+    "russie",
     "russe",
-    "crimée",
-    "russie"
+    "ukraine pont"
+   ]
+  },
+  {
+   "title": "Fêtes de fin d'année : pourquoi il vaut mieux éviter de laisser les enfants tremper leurs lèvres dans l'alcool d'après cette étude américaine",
+   "url": "https://www.liberation.fr/societe/sante/epidemie-de-grippe-pour-des-seniors-des-hauts-de-france-trop-de-vaccins-tuent-le-vaccin-20261213_LC5XQTHHJVGA7DVHKFPDF5NRGA/",
+   "n_members": 66,
+   "n_sources": 20,
+   "counts": {
+    "left": 3,
+    "centre": 12,
+    "right": 5
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 1
+   },
+   "blindspot_score": 0.25,
+   "blindspot_for": null,
+   "divergence": 0.575,
+   "category": "société",
+   "terms_left": [
+    "covid bronchiolite",
+    "laisser enfants",
+    "alcool"
+   ],
+   "terms_right": [
+    "noël",
+    "repas",
+    "an"
    ]
   },
   {
@@ -1023,31 +1075,9 @@
    ]
   },
   {
-   "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
-   "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
-   "n_members": 48,
-   "n_sources": 20,
-   "counts": {
-    "left": 2,
-    "centre": 8,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 5,
-    "opinion": 4
-   },
-   "blindspot_score": 0.667,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "économie",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
    "title": "Incendie de Crans-Montana : le parquet promet d'agir avec « célérité »",
    "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-incendie-de-crans-montana-si-la-douleur-cherche-des-visages-la-justice-doit-chercher-des-responsabilites-souligne-l-avocate-de-jessica-moretti_8334135.html",
-   "n_members": 45,
+   "n_members": 46,
    "n_sources": 20,
    "counts": {
     "left": 2,
@@ -1067,9 +1097,38 @@
    "terms_right": []
   },
   {
-   "title": "VRAI OU FAUX. Lire sur les lèvres, deviner un dé, travailler seul 24 heures... Que sait vraiment faire GPT-6.3 Astra, le nouveau modèle de ChatGPT ?",
+   "title": "Noël : de plus en plus de Français ont recours à l'IA pour faire leurs cadeaux, un gain de temps et d'argent",
+   "url": "https://www.challenges.fr/luxe/noel-nos-idees-de-cadeaux-de-derniere-minute-pour-faire-plaisir-a-ses-proches-avec-elegance-et-originalite_647572",
+   "n_members": 38,
+   "n_sources": 20,
+   "counts": {
+    "left": 5,
+    "centre": 7,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 9,
+    "mixte": 9,
+    "opinion": 2
+   },
+   "blindspot_score": 0.231,
+   "blindspot_for": null,
+   "divergence": 0.678,
+   "category": "société",
+   "terms_left": [
+    "cadeaux noël",
+    "français"
+   ],
+   "terms_right": [
+    "ia",
+    "fin",
+    "budget"
+   ]
+  },
+  {
+   "title": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment capable de telles prouesses ?",
    "url": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-les-nouveaux-super-pouvoirs-de-chat-gpt-17-12_VN-202612170109.html",
-   "n_members": 36,
+   "n_members": 37,
    "n_sources": 20,
    "counts": {
     "left": 3,
@@ -1094,58 +1153,6 @@
     "ia",
     "noël",
     "astra"
-   ]
-  },
-  {
-   "title": "L’OM écrase Castanet 5-0 et se qualifie pour les 16es de finale",
-   "url": "https://www.leparisien.fr/sports/football/psg/coupe-intercontinentale-2026-le-psg-defiera-la-surprise-sud-africaine-mamelodi-sundowns-en-finale-12-12-2026-4MAPXRDO2NFPHGHWRWUXSO2PAE.php",
-   "n_members": 71,
-   "n_sources": 19,
-   "counts": {
-    "left": 2,
-    "centre": 11,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 1
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.455,
-   "category": "sport",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Fêtes de fin d'année : pourquoi il vaut mieux éviter de laisser les enfants tremper leurs lèvres dans l'alcool d'après cette étude américaine",
-   "url": "https://www.liberation.fr/societe/sante/epidemie-de-grippe-pour-des-seniors-des-hauts-de-france-trop-de-vaccins-tuent-le-vaccin-20261213_LC5XQTHHJVGA7DVHKFPDF5NRGA/",
-   "n_members": 65,
-   "n_sources": 19,
-   "counts": {
-    "left": 3,
-    "centre": 11,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 6,
-    "opinion": 1
-   },
-   "blindspot_score": 0.25,
-   "blindspot_for": null,
-   "divergence": 0.575,
-   "category": "société",
-   "terms_left": [
-    "covid bronchiolite",
-    "laisser enfants",
-    "alcool"
-   ],
-   "terms_right": [
-    "noël",
-    "repas",
-    "famille"
    ]
   }
  ]
