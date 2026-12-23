@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-23T06:22:24+00:00",
+ "generated_at": "2026-12-23T14:11:02+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -51,17 +51,17 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.25,
+   "divergence": 0.264,
    "category": "international",
    "terms_left": [
     "tel-aviv",
-    "arabes",
-    "députés"
+    "qu",
+    "violences"
    ],
    "terms_right": [
     "netanyahou",
     "benyamin netanyahou",
-    "nouveau"
+    "nouveau ministre"
    ]
   },
   {
@@ -81,12 +81,12 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.517,
+   "divergence": 0.518,
    "category": "société",
    "terms_left": [
     "nouvelle",
-    "nouvelle journée",
-    "massif"
+    "massif",
+    "nouvelle journée"
    ],
    "terms_right": [
     "mobilisation",
@@ -96,8 +96,8 @@
   },
   {
    "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-   "url": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/apres-les-elections-de-mi-mandat-aux-etats-unis-les-democrates-auront-la-plus-large-majorite-depuis-1992-a-la-chambre-des-representants_8295608.html",
-   "n_members": 282,
+   "url": "https://information.tv5monde.com/international/les-democrates-lancent-la-course-2028-apres-leur-triomphe-aux-elections-de-mi-mandat-2846811",
+   "n_members": 277,
    "n_sources": 31,
    "counts": {
     "left": 4,
@@ -111,23 +111,23 @@
    },
    "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.431,
+   "divergence": 0.402,
    "category": "politique",
    "terms_left": [
-    "démocrates",
-    "large",
-    "libéralisme"
+    "libéralisme",
+    "percée",
+    "direct présidentielle"
    ],
    "terms_right": [
     "sondage",
     "tour",
-    "marine"
+    "pen"
    ]
   },
   {
-   "title": "Explosion en Serbie : le renseignement américain pointe la Russie, selon le New York Times",
+   "title": "Explosion en Serbie: ce que l'on sait des soupçons qui visent la Russie",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 159,
+   "n_members": 164,
    "n_sources": 29,
    "counts": {
     "left": 7,
@@ -141,45 +141,53 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.305,
+   "divergence": 0.282,
    "category": "international",
    "terms_left": [
-    "explosion usine",
     "munitions",
+    "belgrade",
     "usine munitions"
    ],
    "terms_right": [
-    "explosions",
     "explosion serbie",
-    "blessés"
+    "explosions",
+    "russie"
    ]
   },
   {
    "title": "Présidentielle 2027 : comment les candidats tentent de s'inviter aux repas de Noël",
    "url": "https://www.tf1info.fr/economie/videos/video-qui-sont-les-nouveaux-demandeurs-d-emploi-71803-2481247.html",
-   "n_members": 52,
-   "n_sources": 28,
+   "n_members": 53,
+   "n_sources": 29,
    "counts": {
-    "left": 3,
+    "left": 4,
     "centre": 16,
     "right": 9
    },
    "style_counts": {
     "factuel": 18,
     "mixte": 7,
-    "opinion": 3
+    "opinion": 4
    },
-   "blindspot_score": 0.5,
+   "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.872,
+   "divergence": 0.889,
    "category": "politique",
-   "terms_left": [],
-   "terms_right": []
+   "terms_left": [
+    "droite",
+    "guerre",
+    "parents"
+   ],
+   "terms_right": [
+    "noël",
+    "présidentielle",
+    "famille"
+   ]
   },
   {
    "title": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 94,
+   "n_members": 95,
    "n_sources": 27,
    "counts": {
     "left": 5,
@@ -193,17 +201,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.501,
+   "divergence": 0.494,
    "category": "international",
    "terms_left": [
     "restrictions",
     "etats-unis",
-    "américains"
+    "américaines"
    ],
    "terms_right": [
-    "huang",
     "nvidia jensen",
-    "jensen huang"
+    "huang",
+    "dollar"
    ]
   },
   {
@@ -253,7 +261,7 @@
    },
    "blindspot_score": 0.474,
    "blindspot_for": null,
-   "divergence": 0.782,
+   "divergence": 0.78,
    "category": "économie",
    "terms_left": [
     "français",
@@ -263,7 +271,7 @@
    "terms_right": [
     "euros",
     "début",
-    "nouveaux"
+    "face"
    ]
   },
   {
@@ -283,7 +291,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.504,
+   "divergence": 0.508,
    "category": "international",
    "terms_left": [
     "hezbollah",
@@ -313,17 +321,17 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.38,
+   "divergence": 0.348,
    "category": "politique",
    "terms_left": [
     "monde",
-    "planifié",
-    "planifié action"
+    "insoumis",
+    "projet attaque"
    ],
    "terms_right": [
     "déjoué",
     "violent",
-    "jeunes"
+    "nihilisme violent"
    ]
   },
   {
@@ -343,17 +351,47 @@
    },
    "blindspot_score": -0.077,
    "blindspot_for": null,
-   "divergence": 0.409,
+   "divergence": 0.408,
    "category": "culture",
    "terms_left": [
     "bola negra",
-    "negra",
-    "bola"
+    "bola",
+    "negra"
    ],
    "terms_right": [
     "dalaï-lama",
     "chine",
     "qu"
+   ]
+  },
+  {
+   "title": "DIRECT. Clint Eastwood est mort à l'âge de 96 ans, pluie d'hommages au monument d'Hollywood",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-clint-eastwood-mort-d-un-monument-de-l-histoire-du-cin%C3%A9ma",
+   "n_members": 79,
+   "n_sources": 25,
+   "counts": {
+    "left": 7,
+    "centre": 10,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 9,
+    "opinion": 3
+   },
+   "blindspot_score": 0.067,
+   "blindspot_for": null,
+   "divergence": 0.205,
+   "category": "culture",
+   "terms_left": [
+    "mort",
+    "mort âge",
+    "américain mort"
+   ],
+   "terms_right": [
+    "éteint",
+    "carrière",
+    "eastwood décédé"
    ]
   },
   {
@@ -373,7 +411,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.819,
+   "divergence": 0.82,
    "category": "international",
    "terms_left": [
     "américain",
@@ -384,6 +422,36 @@
     "noël",
     "états-unis",
     "jour"
+   ]
+  },
+  {
+   "title": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
+   "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
+   "n_members": 60,
+   "n_sources": 25,
+   "counts": {
+    "left": 6,
+    "centre": 12,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.789,
+   "category": "économie",
+   "terms_left": [
+    "qu",
+    "droite",
+    "ans"
+   ],
+   "terms_right": [
+    "dépenses",
+    "indemnités",
+    "pib"
    ]
   },
   {
@@ -403,7 +471,7 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.55,
+   "divergence": 0.534,
    "category": "société",
    "terms_left": [
     "presse",
@@ -417,39 +485,9 @@
    ]
   },
   {
-   "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
-   "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
-   "n_members": 54,
-   "n_sources": 25,
-   "counts": {
-    "left": 6,
-    "centre": 12,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.805,
-   "category": "économie",
-   "terms_left": [
-    "présidentielle",
-    "qu",
-    "économie"
-   ],
-   "terms_right": [
-    "dépenses",
-    "noël",
-    "pib"
-   ]
-  },
-  {
    "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et annonce son soutien à Raphaël Glucksmann",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-   "n_members": 49,
+   "n_members": 54,
    "n_sources": 25,
    "counts": {
     "left": 5,
@@ -463,12 +501,12 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.277,
+   "divergence": 0.269,
    "category": "politique",
    "terms_left": [
-    "ecologistes",
     "cité",
-    "qu"
+    "qu",
+    "ecologistes"
    ],
    "terms_right": [
     "lfi",
@@ -477,9 +515,9 @@
    ]
   },
   {
-   "title": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
+   "title": "Pérou : au moins 25 morts dans une coulée de boue après cinq jours de recherches",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 84,
+   "n_members": 85,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -515,7 +553,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.528,
+   "divergence": 0.534,
    "category": "société",
    "terms_left": [
     "rn",
@@ -524,8 +562,8 @@
    ],
    "terms_right": [
     "placement",
-    "enfant",
-    "violences"
+    "violences",
+    "enfant"
    ]
   },
   {
@@ -545,7 +583,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.398,
+   "divergence": 0.397,
    "category": "société",
    "terms_left": [
     "loi logement",
@@ -575,12 +613,12 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.71,
+   "divergence": 0.723,
    "category": "économie",
    "terms_left": [
-    "free",
-    "opérateur",
-    "free orange"
+    "arnaques consommation",
+    "arnaques",
+    "préjudice"
    ],
    "terms_right": [
     "fraudes",
@@ -605,23 +643,23 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.51,
+   "divergence": 0.473,
    "category": "politique",
    "terms_left": [
     "invité",
-    "union",
-    "prône"
+    "david",
+    "présidentielle matthieu"
    ],
    "terms_right": [
+    "dates",
     "jours",
-    "décision",
-    "dates"
+    "décision"
    ]
   },
   {
-   "title": "Le JT de 13 heures de TF1 du dimanche 20 décembre 2026",
+   "title": "Le JT de 13 heures de TF1 du mardi 22 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
-   "n_members": 83,
+   "n_members": 84,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -641,9 +679,9 @@
    "terms_right": []
   },
   {
-   "title": "Guerre en Ukraine : Zaporijia est dans une situation \"extrêmement difficile\", alerte Zelensky",
+   "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
    "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 64,
+   "n_members": 70,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -657,17 +695,17 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.737,
+   "divergence": 0.72,
    "category": "international",
    "terms_left": [
-    "extrême",
-    "extrême droite",
-    "service"
+    "saxe-anhalt",
+    "direct",
+    "extrême"
    ],
    "terms_right": [
-    "nouvelle",
     "fois",
-    "russe"
+    "russe",
+    "morts"
    ]
   },
   {
@@ -747,17 +785,17 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.844,
+   "divergence": 0.772,
    "category": "société",
    "terms_left": [
     "lycéenne",
     "mois",
-    "perdu"
+    "élèves"
    ],
    "terms_right": [
     "commerçants",
     "manifestations",
-    "chiffre"
+    "chiffre affaires"
    ]
   },
   {
@@ -777,7 +815,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.849,
+   "divergence": 0.85,
    "category": "économie",
    "terms_left": [
     "pêche",
@@ -821,9 +859,31 @@
    ]
   },
   {
+   "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
+   "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
+   "n_members": 55,
+   "n_sources": 22,
+   "counts": {
+    "left": 2,
+    "centre": 9,
+    "right": 11
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 6,
+    "opinion": 4
+   },
+   "blindspot_score": 0.692,
+   "blindspot_for": "gauche",
+   "divergence": null,
+   "category": "économie",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
    "title": "Mort de Maradona : les soignants tous reconnus coupables, jusqu'à dix ans de prison prononcés",
    "url": "https://information.tv5monde.com/international/negligences-ou-coup-du-sort-la-justice-argentine-tranche-sur-la-mort-de-maradona-2849731",
-   "n_members": 55,
+   "n_members": 60,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -837,40 +897,18 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.435,
+   "divergence": 0.429,
    "category": "international",
    "terms_left": [
-    "condamnés",
     "philip",
-    "philip young"
+    "philip young",
+    "condamnés"
    ],
    "terms_right": [
     "procès",
     "diego maradona",
-    "nice"
+    "qu"
    ]
-  },
-  {
-   "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
-   "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
-   "n_members": 51,
-   "n_sources": 21,
-   "counts": {
-    "left": 2,
-    "centre": 9,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 5,
-    "opinion": 4
-   },
-   "blindspot_score": 0.667,
-   "blindspot_for": "gauche",
-   "divergence": null,
-   "category": "économie",
-   "terms_left": [],
-   "terms_right": []
   },
   {
    "title": "Mort de William Sheller : des obsèques intimes dans le Loiret, ses cendres reposeront aux États-Unis",
@@ -889,7 +927,7 @@
    },
    "blindspot_score": 0.167,
    "blindspot_for": null,
-   "divergence": 0.251,
+   "divergence": 0.25,
    "category": "culture",
    "terms_left": [
     "compositeur",
@@ -897,9 +935,38 @@
     "dire"
    ],
    "terms_right": [
-    "états-unis",
-    "macron",
-    "homme heureux"
+    "ans",
+    "homme",
+    "états-unis"
+   ]
+  },
+  {
+   "title": "Les vols à l'étalage dans les commerces augmentent pendant la période de Noël",
+   "url": "https://www.challenges.fr/luxe/noel-nos-idees-de-cadeaux-de-derniere-minute-pour-faire-plaisir-a-ses-proches-avec-elegance-et-originalite_647572",
+   "n_members": 41,
+   "n_sources": 21,
+   "counts": {
+    "left": 5,
+    "centre": 7,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 9,
+    "mixte": 10,
+    "opinion": 2
+   },
+   "blindspot_score": 0.286,
+   "blindspot_for": null,
+   "divergence": 0.702,
+   "category": "économie",
+   "terms_left": [
+    "cadeaux noël",
+    "français"
+   ],
+   "terms_right": [
+    "ia",
+    "sud",
+    "jour"
    ]
   },
   {
@@ -919,7 +986,7 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.347,
+   "divergence": 0.357,
    "category": "sport",
    "terms_left": [
     "handball bleues",
@@ -928,8 +995,8 @@
    ],
    "terms_right": [
     "équipe france",
-    "norvège",
-    "allemagne"
+    "france",
+    "norvège"
    ]
   },
   {
@@ -949,17 +1016,17 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.451,
+   "divergence": 0.464,
    "category": "international",
    "terms_left": [
-    "mer",
-    "noire",
-    "mer noire"
+    "direct",
+    "mer noire",
+    "noire"
    ],
    "terms_right": [
-    "russie",
+    "ukraine pont",
     "russe",
-    "ukraine pont"
+    "pont crimée"
    ]
   },
   {
@@ -979,17 +1046,17 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.575,
+   "divergence": 0.573,
    "category": "société",
    "terms_left": [
-    "covid bronchiolite",
     "laisser enfants",
-    "alcool"
+    "alcool",
+    "enfants"
    ],
    "terms_right": [
     "noël",
-    "repas",
-    "an"
+    "risques",
+    "repas"
    ]
   },
   {
@@ -1031,53 +1098,53 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.755,
+   "divergence": 0.784,
    "category": "international",
    "terms_left": [
     "personnes",
-    "morts",
-    "gaza"
+    "femmes enfants",
+    "île"
    ],
    "terms_right": [
     "migrants",
-    "originaires",
-    "birmanie"
+    "enfants",
+    "nombre"
    ]
   },
   {
-   "title": "Rythmes scolaires à Paris : les conseils d’école appelés à voter début 2027 pour la semaine de 4 ou 5 jours",
-   "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/transilien-avant-un-lundi-tres-difficile-les-lignes-j-et-l-rouleront-au-ralenti-ce-dimanche-12-12-2026-2NGL66Q5EVDAFC2JUONFVCLRAA.php",
-   "n_members": 50,
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
+   "n_members": 56,
    "n_sources": 20,
    "counts": {
-    "left": 5,
-    "centre": 6,
-    "right": 9
+    "left": 2,
+    "centre": 8,
+    "right": 10
    },
    "style_counts": {
-    "factuel": 7,
-    "mixte": 8,
-    "opinion": 5
+    "factuel": 10,
+    "mixte": 7,
+    "opinion": 3
    },
-   "blindspot_score": 0.286,
-   "blindspot_for": null,
-   "divergence": 0.7,
-   "category": "société",
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": 0.811,
+   "category": "politique",
    "terms_left": [
-    "tarifs",
-    "tarifs stationnement",
-    "semaine"
+    "présidentielle",
+    "david",
+    "david lisnard"
    ],
    "terms_right": [
-    "stationnement",
-    "heures",
-    "jusqu"
+    "france",
+    "droite",
+    "emmanuel"
    ]
   },
   {
-   "title": "Incendie de Crans-Montana : le parquet promet d'agir avec « célérité »",
+   "title": "Deux morts dans l'incendie d'une chambre de bonne dans le 16e arrondissement de Paris",
    "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-incendie-de-crans-montana-si-la-douleur-cherche-des-visages-la-justice-doit-chercher-des-responsabilites-souligne-l-avocate-de-jessica-moretti_8334135.html",
-   "n_members": 46,
+   "n_members": 55,
    "n_sources": 20,
    "counts": {
     "left": 2,
@@ -1091,68 +1158,17 @@
    },
    "blindspot_score": 0.556,
    "blindspot_for": null,
-   "divergence": 0.516,
+   "divergence": 0.42,
    "category": "faits-divers",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Noël : de plus en plus de Français ont recours à l'IA pour faire leurs cadeaux, un gain de temps et d'argent",
-   "url": "https://www.challenges.fr/luxe/noel-nos-idees-de-cadeaux-de-derniere-minute-pour-faire-plaisir-a-ses-proches-avec-elegance-et-originalite_647572",
-   "n_members": 38,
-   "n_sources": 20,
-   "counts": {
-    "left": 5,
-    "centre": 7,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 9,
-    "opinion": 2
-   },
-   "blindspot_score": 0.231,
-   "blindspot_for": null,
-   "divergence": 0.678,
-   "category": "société",
    "terms_left": [
-    "cadeaux noël",
-    "français"
+    "mort",
+    "causes mort",
+    "causes"
    ],
    "terms_right": [
-    "ia",
-    "fin",
-    "budget"
-   ]
-  },
-  {
-   "title": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment capable de telles prouesses ?",
-   "url": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-les-nouveaux-super-pouvoirs-de-chat-gpt-17-12_VN-202612170109.html",
-   "n_members": 37,
-   "n_sources": 20,
-   "counts": {
-    "left": 3,
-    "centre": 12,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 7,
-    "opinion": 1
-   },
-   "blindspot_score": 0.25,
-   "blindspot_for": null,
-   "divergence": 0.833,
-   "category": "sciences-tech",
-   "terms_left": [
-    "tuerie",
-    "canada",
-    "openai"
-   ],
-   "terms_right": [
-    "ia",
-    "noël",
-    "astra"
+    "crans-montana",
+    "incendie",
+    "seveso"
    ]
   }
  ]
