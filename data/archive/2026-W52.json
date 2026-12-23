@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-22T19:32:58+00:00",
+ "generated_at": "2026-12-23T00:05:03+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -51,7 +51,7 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.249,
+   "divergence": 0.25,
    "category": "international",
    "terms_left": [
     "tel-aviv",
@@ -81,12 +81,12 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.509,
+   "divergence": 0.517,
    "category": "société",
    "terms_left": [
-    "statique",
-    "massif",
-    "nunez"
+    "nouvelle",
+    "nouvelle journée",
+    "massif"
    ],
    "terms_right": [
     "mobilisation",
@@ -96,7 +96,7 @@
   },
   {
    "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-   "url": "https://www.lefigaro.fr/international/midterms-2026-les-derniers-depouillements-confirment-la-victoire-historique-du-parti-democrate-20261122",
+   "url": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/apres-les-elections-de-mi-mandat-aux-etats-unis-les-democrates-auront-la-plus-large-majorite-depuis-1992-a-la-chambre-des-representants_8295608.html",
    "n_members": 282,
    "n_sources": 31,
    "counts": {
@@ -111,7 +111,7 @@
    },
    "blindspot_score": 0.529,
    "blindspot_for": null,
-   "divergence": 0.432,
+   "divergence": 0.431,
    "category": "politique",
    "terms_left": [
     "démocrates",
@@ -125,33 +125,33 @@
    ]
   },
   {
-   "title": "16 morts dans l’explosion d’une usine d’armement en Serbie : la Russie pointée du doigt par le renseignement américain",
+   "title": "Explosion en Serbie : le renseignement américain pointe la Russie, selon le New York Times",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 155,
-   "n_sources": 28,
+   "n_members": 159,
+   "n_sources": 29,
    "counts": {
     "left": 7,
     "centre": 13,
-    "right": 8
+    "right": 9
    },
    "style_counts": {
     "factuel": 16,
     "mixte": 9,
-    "opinion": 3
+    "opinion": 4
    },
-   "blindspot_score": 0.067,
+   "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.3,
+   "divergence": 0.302,
    "category": "international",
    "terms_left": [
     "explosion usine",
-    "belgrade",
-    "usine"
+    "munitions",
+    "usine munitions"
    ],
    "terms_right": [
     "explosions",
     "explosion serbie",
-    "renseignement américain"
+    "blessés"
    ]
   },
   {
@@ -179,7 +179,7 @@
   {
    "title": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 92,
+   "n_members": 93,
    "n_sources": 27,
    "counts": {
     "left": 5,
@@ -253,23 +253,23 @@
    },
    "blindspot_score": 0.474,
    "blindspot_for": null,
-   "divergence": 0.781,
+   "divergence": 0.782,
    "category": "économie",
    "terms_left": [
     "français",
     "grève",
-    "canal"
+    "publiques"
    ],
    "terms_right": [
     "euros",
-    "président",
-    "début"
+    "début",
+    "nouveaux"
    ]
   },
   {
    "title": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
-   "n_members": 100,
+   "n_members": 101,
    "n_sources": 26,
    "counts": {
     "left": 6,
@@ -283,12 +283,12 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.508,
+   "divergence": 0.504,
    "category": "international",
    "terms_left": [
     "hezbollah",
     "partisans",
-    "gouvernement"
+    "beyrouth"
    ],
    "terms_right": [
     "macron",
@@ -343,7 +343,7 @@
    },
    "blindspot_score": -0.077,
    "blindspot_for": null,
-   "divergence": 0.402,
+   "divergence": 0.403,
    "category": "culture",
    "terms_left": [
     "bola negra",
@@ -373,23 +373,53 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.825,
+   "divergence": 0.819,
    "category": "international",
    "terms_left": [
-    "île",
-    "washington",
-    "président américain"
+    "américain",
+    "mobilisation",
+    "américaine"
    ],
    "terms_right": [
     "noël",
-    "cuba",
-    "états-unis"
+    "états-unis",
+    "jour"
+   ]
+  },
+  {
+   "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
+   "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
+   "n_members": 60,
+   "n_sources": 25,
+   "counts": {
+    "left": 5,
+    "centre": 13,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 9,
+    "opinion": 3
+   },
+   "blindspot_score": 0.167,
+   "blindspot_for": null,
+   "divergence": 0.551,
+   "category": "société",
+   "terms_left": [
+    "presse",
+    "commission",
+    "journalistes"
+   ],
+   "terms_right": [
+    "données personnelles",
+    "personnelles",
+    "visé"
    ]
   },
   {
    "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
    "url": "https://www.alternatives-economiques.fr/la-dette-ce-cadeau-de-depart-a-3-600-milliards-d-euros-d-emmanuel-macron_16-12-2026",
-   "n_members": 52,
+   "n_members": 53,
    "n_sources": 25,
    "counts": {
     "left": 6,
@@ -403,7 +433,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.813,
+   "divergence": 0.805,
    "category": "économie",
    "terms_left": [
     "présidentielle",
@@ -411,15 +441,15 @@
     "économie"
    ],
    "terms_right": [
-    "pib",
     "dépenses",
-    "noël"
+    "noël",
+    "pib"
    ]
   },
   {
    "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et annonce son soutien à Raphaël Glucksmann",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-   "n_members": 43,
+   "n_members": 47,
    "n_sources": 25,
    "counts": {
     "left": 5,
@@ -433,17 +463,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.299,
+   "divergence": 0.276,
    "category": "politique",
    "terms_left": [
+    "ecologistes",
     "cité",
-    "qu",
-    "ecologistes"
+    "qu"
    ],
    "terms_right": [
     "lfi",
     "écologistes",
-    "fonctions porte-parole"
+    "annoncé"
    ]
   },
   {
@@ -463,7 +493,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.527,
+   "divergence": 0.528,
    "category": "société",
    "terms_left": [
     "rn",
@@ -473,13 +503,13 @@
    "terms_right": [
     "placement",
     "enfant",
-    "garçon"
+    "violences"
    ]
   },
   {
    "title": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 81,
+   "n_members": 83,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -589,36 +619,6 @@
    ]
   },
   {
-   "title": "E. Leclerc victime d'une cyberattaque, des données de cartes de fidélité compromises",
-   "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
-   "n_members": 58,
-   "n_sources": 24,
-   "counts": {
-    "left": 4,
-    "centre": 13,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 8,
-    "opinion": 3
-   },
-   "blindspot_score": 0.273,
-   "blindspot_for": null,
-   "divergence": 0.557,
-   "category": "société",
-   "terms_left": [
-    "presse",
-    "commission",
-    "journalistes"
-   ],
-   "terms_right": [
-    "données personnelles",
-    "personnelles",
-    "visé"
-   ]
-  },
-  {
    "title": "Le JT de 13 heures de TF1 du dimanche 20 décembre 2026",
    "url": "https://www.sudouest.fr/economie/achat/pouvoir-d-achat-le-decret-actant-la-hausse-du-smic-a-plus-de-1-500-euros-net-au-1er-decembre-est-paru-ce-jeudi-au-journal-officiel-31677764.php",
    "n_members": 83,
@@ -657,7 +657,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.384,
+   "divergence": 0.383,
    "category": "société",
    "terms_left": [
     "viol",
@@ -668,6 +668,36 @@
     "qu",
     "patrick bruel",
     "patrick"
+   ]
+  },
+  {
+   "title": "Guerre en Ukraine : Zaporijia est dans une situation \"extrêmement difficile\", alerte Zelensky",
+   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
+   "n_members": 61,
+   "n_sources": 23,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 5,
+    "opinion": 5
+   },
+   "blindspot_score": 0.385,
+   "blindspot_for": null,
+   "divergence": 0.733,
+   "category": "international",
+   "terms_left": [
+    "extrême",
+    "extrême droite",
+    "saxe-anhalt"
+   ],
+   "terms_right": [
+    "nouvelle",
+    "fois",
+    "russe"
    ]
   },
   {
@@ -717,7 +747,7 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.841,
+   "divergence": 0.842,
    "category": "société",
    "terms_left": [
     "lycéenne",
@@ -731,39 +761,9 @@
    ]
   },
   {
-   "title": "Volodymyr Zelensky annonce que l'Ukraine a frappé pour la première fois \"avec succès\" une cible russe avec son missile FP-7",
-   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 57,
-   "n_sources": 23,
-   "counts": {
-    "left": 4,
-    "centre": 10,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.738,
-   "category": "international",
-   "terms_left": [
-    "saxe-anhalt",
-    "extrême",
-    "extrême droite"
-   ],
-   "terms_right": [
-    "russe",
-    "fois",
-    "russes"
-   ]
-  },
-  {
    "title": "Carburants : des prix plus bas jusqu'à fin février ?",
    "url": "https://www.ladepeche.fr/2026/12/09/trafic-de-drogue-la-police-suit-discretement-un-go-fast-et-surprend-quatre-suspects-en-train-de-decharger-400-kg-de-cannabis-en-pleine-journee-pres-de-13694069.php",
-   "n_members": 65,
+   "n_members": 66,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -777,7 +777,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.851,
+   "divergence": 0.849,
    "category": "économie",
    "terms_left": [
     "pêche",
@@ -786,8 +786,8 @@
    ],
    "terms_right": [
     "prix",
-    "mois",
-    "jusqu"
+    "jusqu",
+    "mois"
    ]
   },
   {
@@ -851,6 +851,36 @@
    ]
   },
   {
+   "title": "Viols et soumission chimique de Joanne Young : l'«affaire Pelicot» britannique tranchée ce lundi, lors d'un procès historique",
+   "url": "https://information.tv5monde.com/international/negligences-ou-coup-du-sort-la-justice-argentine-tranche-sur-la-mort-de-maradona-2849731",
+   "n_members": 47,
+   "n_sources": 21,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.449,
+   "category": "international",
+   "terms_left": [
+    "condamnés",
+    "philip",
+    "philip young"
+   ],
+   "terms_right": [
+    "diego maradona",
+    "mort diego",
+    "procès"
+   ]
+  },
+  {
    "title": "Handball: les Bleues écrasent l'Allemagne et remportent leur deuxième Euro",
    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261210-mondial-f%C3%A9minin-61-ans-de-retard-sur-les-hommes",
    "n_members": 91,
@@ -897,7 +927,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.474,
+   "divergence": 0.469,
    "category": "international",
    "terms_left": [
     "mer",
@@ -906,8 +936,8 @@
    ],
    "terms_right": [
     "russe",
-    "russie",
-    "ukraine pont"
+    "crimée",
+    "russie"
    ]
   },
   {
@@ -979,7 +1009,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.701,
+   "divergence": 0.7,
    "category": "société",
    "terms_left": [
     "tarifs",
@@ -995,7 +1025,7 @@
   {
    "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
    "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
-   "n_members": 42,
+   "n_members": 48,
    "n_sources": 20,
    "counts": {
     "left": 2,
@@ -1011,6 +1041,28 @@
    "blindspot_for": "gauche",
    "divergence": null,
    "category": "économie",
+   "terms_left": [],
+   "terms_right": []
+  },
+  {
+   "title": "Incendie de Crans-Montana : le parquet promet d'agir avec « célérité »",
+   "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-incendie-de-crans-montana-si-la-douleur-cherche-des-visages-la-justice-doit-chercher-des-responsabilites-souligne-l-avocate-de-jessica-moretti_8334135.html",
+   "n_members": 45,
+   "n_sources": 20,
+   "counts": {
+    "left": 2,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 7,
+    "opinion": 1
+   },
+   "blindspot_score": 0.556,
+   "blindspot_for": null,
+   "divergence": 0.516,
+   "category": "faits-divers",
    "terms_left": [],
    "terms_right": []
   },
@@ -1083,7 +1135,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.574,
+   "divergence": 0.575,
    "category": "société",
    "terms_left": [
     "covid bronchiolite",
@@ -1094,66 +1146,6 @@
     "noël",
     "repas",
     "famille"
-   ]
-  },
-  {
-   "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-   "n_members": 50,
-   "n_sources": 19,
-   "counts": {
-    "left": 2,
-    "centre": 7,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 9,
-    "mixte": 7,
-    "opinion": 3
-   },
-   "blindspot_score": 0.667,
-   "blindspot_for": "gauche",
-   "divergence": 0.831,
-   "category": "politique",
-   "terms_left": [
-    "lisnard",
-    "david",
-    "david lisnard"
-   ],
-   "terms_right": [
-    "france",
-    "emmanuel",
-    "qu"
-   ]
-  },
-  {
-   "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-jeudi-10-decembre-2026-9976686",
-   "n_members": 41,
-   "n_sources": 19,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.522,
-   "category": "international",
-   "terms_left": [
-    "tête onu",
-    "onu",
-    "antonio"
-   ],
-   "terms_right": [
-    "général",
-    "secrétaire général",
-    "fin"
    ]
   }
  ]
