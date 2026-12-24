@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-23T20:04:06+00:00",
+ "generated_at": "2026-12-24T00:35:11+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -97,15 +97,15 @@
   {
    "title": "DIRECT. Clint Eastwood est mort à l'âge de 96 ans, pluie d'hommages au monument d'Hollywood",
    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-clint-eastwood-mort-d-un-monument-de-l-histoire-du-cin%C3%A9ma",
-   "n_members": 103,
-   "n_sources": 31,
+   "n_members": 104,
+   "n_sources": 32,
    "counts": {
     "left": 8,
-    "centre": 14,
+    "centre": 15,
     "right": 9
    },
    "style_counts": {
-    "factuel": 17,
+    "factuel": 18,
     "mixte": 10,
     "opinion": 4
    },
@@ -171,7 +171,7 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.283,
+   "divergence": 0.28,
    "category": "international",
    "terms_left": [
     "munitions",
@@ -182,6 +182,36 @@
     "explosion serbie",
     "explosions usine",
     "blessés"
+   ]
+  },
+  {
+   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril",
+   "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
+   "n_members": 58,
+   "n_sources": 29,
+   "counts": {
+    "left": 5,
+    "centre": 14,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 8,
+    "opinion": 5
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.478,
+   "category": "politique",
+   "terms_left": [
+    "majorité",
+    "partis",
+    "changement dates"
+   ],
+   "terms_right": [
+    "tour",
+    "lieu",
+    "initialement"
    ]
   },
   {
@@ -215,36 +245,6 @@
    ]
   },
   {
-   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril",
-   "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
-   "n_members": 52,
-   "n_sources": 29,
-   "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 8,
-    "opinion": 5
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.463,
-   "category": "politique",
-   "terms_left": [
-    "majorité",
-    "partis",
-    "changement dates"
-   ],
-   "terms_right": [
-    "tour",
-    "lieu",
-    "initialement"
-   ]
-  },
-  {
    "title": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
    "n_members": 96,
@@ -261,7 +261,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.492,
+   "divergence": 0.491,
    "category": "international",
    "terms_left": [
     "restrictions",
@@ -321,7 +321,7 @@
    },
    "blindspot_score": 0.474,
    "blindspot_for": null,
-   "divergence": 0.78,
+   "divergence": 0.779,
    "category": "économie",
    "terms_left": [
     "français",
@@ -351,7 +351,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.479,
+   "divergence": 0.481,
    "category": "international",
    "terms_left": [
     "hezbollah",
@@ -360,8 +360,8 @@
    ],
    "terms_right": [
     "macron",
-    "emmanuel macron",
-    "emmanuel"
+    "casques bleus",
+    "casques"
    ]
   },
   {
@@ -381,7 +381,7 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.38,
+   "divergence": 0.388,
    "category": "politique",
    "terms_left": [
     "insoumis",
@@ -397,7 +397,7 @@
   {
    "title": "Cyberattaque de la Commission de la carte de presse : près de 157.000 journalistes concernés",
    "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
-   "n_members": 70,
+   "n_members": 72,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -411,7 +411,7 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.405,
+   "divergence": 0.372,
    "category": "société",
    "terms_left": [
     "presse",
@@ -420,8 +420,8 @@
    ],
    "terms_right": [
     "personnes",
-    "personnelles",
-    "données personnelles"
+    "visé",
+    "professionnels ccijp"
    ]
   },
   {
@@ -445,8 +445,8 @@
    "category": "culture",
    "terms_left": [
     "bola negra",
-    "bola",
-    "negra"
+    "negra",
+    "bola"
    ],
    "terms_right": [
     "dalaï-lama",
@@ -547,7 +547,7 @@
   {
    "title": "Pérou : au moins 25 morts dans une coulée de boue après cinq jours de recherches",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 87,
+   "n_members": 89,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -561,15 +561,23 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.582,
+   "divergence": 0.447,
    "category": "international",
-   "terms_left": [],
-   "terms_right": []
+   "terms_left": [
+    "boue andes",
+    "disparus",
+    "andes"
+   ],
+   "terms_right": [
+    "personnes",
+    "jours",
+    "pays"
+   ]
   },
   {
    "title": "Bretagne : l'enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
    "url": "https://www.ladepeche.fr/2026/12/09/jlui-ferais-bouffer-sa-croix-de-bois-des-parents-deleves-indignes-par-les-paroles-dune-chanson-de-noel-daldebert-elle-est-retiree-apres-une-13693728.php",
-   "n_members": 85,
+   "n_members": 88,
    "n_sources": 24,
    "counts": {
     "left": 5,
@@ -583,23 +591,23 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.533,
+   "divergence": 0.498,
    "category": "société",
    "terms_left": [
     "rn",
     "maire rn",
-    "décision"
+    "justice"
    ],
    "terms_right": [
     "placement",
-    "violences",
-    "enfant"
+    "garçon",
+    "ans"
    ]
   },
   {
-   "title": "Guerre en Ukraine : Zaporijia est dans une situation \"extrêmement difficile\", alerte Zelensky",
+   "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
    "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 73,
+   "n_members": 74,
    "n_sources": 24,
    "counts": {
     "left": 4,
@@ -673,7 +681,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.396,
+   "divergence": 0.395,
    "category": "société",
    "terms_left": [
     "loi logement",
@@ -737,9 +745,9 @@
    "terms_right": []
   },
   {
-   "title": "Circonstance aggravante de racisme contre les Blancs dans l'affaire Crépol: le parquet général en cassation",
+   "title": "Meurtre de Thomas à Crépol : le parquet général se pourvoit en cassation contre la circonstance aggravante de racisme",
    "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-une-accusation-de-viol-en-2000-au-coeur-d-une-decision-judiciaire-qui-pourrait-rebattre-les-cartes-de-l-enquete-20261215",
-   "n_members": 68,
+   "n_members": 72,
    "n_sources": 23,
    "counts": {
     "left": 5,
@@ -753,17 +761,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.36,
+   "divergence": 0.354,
    "category": "société",
    "terms_left": [
     "retenue",
-    "blanche",
-    "viol"
+    "viol",
+    "blanche"
    ],
    "terms_right": [
+    "cassation",
     "qu",
-    "meurtre thomas",
-    "racisme anti-blancs"
+    "thomas crépol"
    ]
   },
   {
@@ -783,12 +791,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.793,
+   "divergence": 0.795,
    "category": "société",
    "terms_left": [
     "lycéenne",
     "élèves",
-    "perdu"
+    "lycées"
    ],
    "terms_right": [
     "commerçants",
@@ -889,7 +897,7 @@
   {
    "title": "Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
    "url": "https://www.tf1info.fr/international/video-nos-projets-sont-compromis-en-australie-le-piratage-a-grande-echelle-d-une-enseigne-de-supermarches-gache-les-preparatifs-de-noel-2483603.html",
-   "n_members": 57,
+   "n_members": 59,
    "n_sources": 22,
    "counts": {
     "left": 2,
@@ -909,9 +917,39 @@
    "terms_right": []
   },
   {
-   "title": "Les vols à l'étalage dans les commerces augmentent pendant la période de Noël",
+   "title": "ONU : Catherine Pollard désignée pour assurer l'intérim à la tête de l'organisation",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-jeudi-10-decembre-2026-9976686",
+   "n_members": 56,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 3
+   },
+   "blindspot_score": 0.273,
+   "blindspot_for": null,
+   "divergence": 0.391,
+   "category": "international",
+   "terms_left": [
+    "tête onu",
+    "mois",
+    "nouveau"
+   ],
+   "terms_right": [
+    "diplomate",
+    "onu intérim",
+    "diplomate guyanienne"
+   ]
+  },
+  {
+   "title": "Noël : pourquoi les vols à l'étalage se multiplient pendant les fêtes",
    "url": "https://www.challenges.fr/luxe/noel-nos-idees-de-cadeaux-de-derniere-minute-pour-faire-plaisir-a-ses-proches-avec-elegance-et-originalite_647572",
-   "n_members": 46,
+   "n_members": 51,
    "n_sources": 22,
    "counts": {
     "left": 5,
@@ -925,17 +963,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.712,
+   "divergence": 0.739,
    "category": "économie",
    "terms_left": [
-    "cadeaux noël",
-    "français",
-    "cadeaux"
+    "année",
+    "qu",
+    "semaine"
    ],
    "terms_right": [
+    "fêtes",
     "fin",
-    "sud",
-    "sens"
+    "sud"
    ]
   },
   {
@@ -1001,7 +1039,7 @@
   {
    "title": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
    "url": "https://www.nicematin.com/societe/politique/c-est-le-modele-dont-veut-s-inspirer-david-lisnard-comment-fonctionne-l-assurance-maladie-aux-pays-bas-10777724",
-   "n_members": 43,
+   "n_members": 44,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -1045,7 +1083,7 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.337,
+   "divergence": 0.346,
    "category": "sport",
    "terms_left": [
     "sacre",
@@ -1053,9 +1091,9 @@
     "handball bleues"
    ],
    "terms_right": [
+    "france féminine",
     "norvège",
-    "euro féminin",
-    "zaadi"
+    "équipe france"
    ]
   },
   {
@@ -1131,36 +1169,6 @@
    "category": "international",
    "terms_left": [],
    "terms_right": []
-  },
-  {
-   "title": "Île inhabitée, campement entouré de barbelés... En Thaïlande, plus de 120 migrants du Bangladesh et de Birmanie retrouvés",
-   "url": "https://www.leparisien.fr/societe/protoxyde-dazote-au-moins-16-morts-sur-les-routes-en-2026-des-saisies-en-cascade-le-gouvernement-sonne-lalerte-16-12-2026-ES4VLZ6FWFDDDLAGX24HBJPNZQ.php",
-   "n_members": 60,
-   "n_sources": 20,
-   "counts": {
-    "left": 4,
-    "centre": 12,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": 0.0,
-   "blindspot_for": null,
-   "divergence": 0.784,
-   "category": "international",
-   "terms_left": [
-    "personnes",
-    "femmes enfants",
-    "île"
-   ],
-   "terms_right": [
-    "migrants",
-    "enfants",
-    "nombre"
-   ]
   }
  ]
 }
