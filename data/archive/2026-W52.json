@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-24T20:24:02+00:00",
+ "generated_at": "2026-12-25T00:28:52+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -126,7 +126,7 @@
   },
   {
    "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-   "url": "https://www.franceinfo.fr/elections/edouard-philippe-propose-un-debat-televise-avant-mi-decembre-a-david-lisnard-qu-il-soupconn-de-ne-pas-etre-etanche-avec-l-extreme-droite_8298417.html",
+   "url": "https://www.leparisien.fr/elections/presidentielle/son-objectif-ce-nest-pas-de-rassembler-la-droite-philippe-propose-un-debat-a-lisnard-24-11-2026-BK5ODLZ7UBDPVCVVLGJFLJRW5U.php",
    "n_members": 277,
    "n_sources": 30,
    "counts": {
@@ -155,9 +155,9 @@
    ]
   },
   {
-   "title": "Explosion en Serbie: ce que l'on sait des soupçons qui visent la Russie",
+   "title": "La Russie accusée d'être responsable des explosions dans une usine de munitions en Serbie, qui a tué 20 personnes",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
-   "n_members": 165,
+   "n_members": 166,
    "n_sources": 29,
    "counts": {
     "left": 7,
@@ -171,12 +171,12 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.28,
+   "divergence": 0.276,
    "category": "international",
    "terms_left": [
     "munitions",
     "usine munitions",
-    "belgrade"
+    "explosion usine"
    ],
    "terms_right": [
     "explosion serbie",
@@ -261,7 +261,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.47,
+   "divergence": 0.469,
    "category": "international",
    "terms_left": [
     "etats-unis",
@@ -291,12 +291,12 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.341,
+   "divergence": 0.335,
    "category": "société",
    "terms_left": [
+    "piratage",
     "dizaines",
-    "dizaines milliers",
-    "intrusion"
+    "dizaines milliers"
    ],
    "terms_right": [
     "cyberattaque",
@@ -365,6 +365,36 @@
    ]
   },
   {
+   "title": "Guerre en Ukraine : la Russie frappe durement Kiev à la veille de la trêve de Noël",
+   "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
+   "n_members": 108,
+   "n_sources": 26,
+   "counts": {
+    "left": 5,
+    "centre": 14,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 9,
+    "opinion": 2
+   },
+   "blindspot_score": 0.167,
+   "blindspot_for": null,
+   "divergence": 0.4,
+   "category": "international",
+   "terms_left": [
+    "moscou",
+    "moscou kiev",
+    "noël moscou"
+   ],
+   "terms_right": [
+    "missiles",
+    "noël russie",
+    "soir"
+   ]
+  },
+  {
    "title": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
    "n_members": 102,
@@ -381,7 +411,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.468,
+   "divergence": 0.467,
    "category": "international",
    "terms_left": [
     "hezbollah",
@@ -392,36 +422,6 @@
     "macron",
     "casques bleus",
     "casques"
-   ]
-  },
-  {
-   "title": "Guerre en Ukraine : la Russie frappe durement Kiev à la veille de la trêve de Noël",
-   "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 102,
-   "n_sources": 26,
-   "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 9,
-    "opinion": 2
-   },
-   "blindspot_score": 0.167,
-   "blindspot_for": null,
-   "divergence": 0.407,
-   "category": "international",
-   "terms_left": [
-    "moscou",
-    "moscou kiev",
-    "kyiv"
-   ],
-   "terms_right": [
-    "missiles",
-    "noël russie",
-    "soir"
    ]
   },
   {
@@ -441,17 +441,17 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.397,
+   "divergence": 0.412,
    "category": "politique",
    "terms_left": [
     "nuñez",
     "laurent nuñez",
-    "mélenchon"
+    "ministre"
    ],
    "terms_right": [
-    "ans",
     "déjoué",
-    "qu"
+    "ans",
+    "projet"
    ]
   },
   {
@@ -487,7 +487,7 @@
   {
    "title": "Modification des dates de la présidentielle: la plupart des candidats saluent le changement, Jean-Luc Mélenchon dénonce une situation \"insupportable\"",
    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
-   "n_members": 80,
+   "n_members": 81,
    "n_sources": 25,
    "counts": {
     "left": 3,
@@ -501,7 +501,7 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.525,
+   "divergence": 0.531,
    "category": "politique",
    "terms_left": [
     "présidentielle matthieu",
@@ -511,7 +511,7 @@
    "terms_right": [
     "dates",
     "élection",
-    "tour"
+    "élection présidentielle"
    ]
   },
   {
@@ -561,17 +561,17 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.785,
+   "divergence": 0.779,
    "category": "économie",
    "terms_left": [
     "ans",
-    "droite",
-    "monde"
+    "monde",
+    "conseil constitutionnel"
    ],
    "terms_right": [
     "dépenses",
-    "gouvernement",
-    "indemnités licenciement"
+    "pib",
+    "français"
    ]
   },
   {
@@ -651,7 +651,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.46,
+   "divergence": 0.454,
    "category": "société",
    "terms_left": [
     "rn",
@@ -660,8 +660,8 @@
    ],
    "terms_right": [
     "placement",
-    "tante",
-    "garçon"
+    "jours",
+    "enfant placé"
    ]
   },
   {
@@ -681,12 +681,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.716,
+   "divergence": 0.712,
    "category": "international",
    "terms_left": [
     "direct",
-    "direct guerre",
-    "saxe-anhalt"
+    "frappes",
+    "direct guerre"
    ],
    "terms_right": [
     "russe",
@@ -794,8 +794,8 @@
    "divergence": 0.362,
    "category": "société",
    "terms_left": [
-    "blanche",
     "viol",
+    "blanche",
     "race"
    ],
    "terms_right": [
@@ -825,13 +825,13 @@
    "category": "international",
    "terms_left": [
     "mois",
-    "haute",
-    "nouveau"
+    "nouveau",
+    "prendre"
    ],
    "terms_right": [
     "guyanienne catherine",
-    "guyanienne",
-    "diriger"
+    "organisation",
+    "femme"
    ]
   },
   {
@@ -911,7 +911,7 @@
    },
    "blindspot_score": 0.571,
    "blindspot_for": null,
-   "divergence": 0.725,
+   "divergence": 0.724,
    "category": "économie",
    "terms_left": [],
    "terms_right": [
@@ -976,8 +976,8 @@
    ],
    "terms_right": [
     "ministre",
-    "gadi eisenkot",
-    "gadi"
+    "nouveau",
+    "gadi eisenkot"
    ]
   },
   {
@@ -1043,7 +1043,7 @@
   {
    "title": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
    "url": "https://www.nicematin.com/societe/politique/c-est-le-modele-dont-veut-s-inspirer-david-lisnard-comment-fonctionne-l-assurance-maladie-aux-pays-bas-10777724",
-   "n_members": 49,
+   "n_members": 53,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -1057,7 +1057,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.616,
+   "divergence": 0.63,
    "category": "politique",
    "terms_left": [
     "grand",
@@ -1067,7 +1067,7 @@
    "terms_right": [
     "présidentielle",
     "candidat",
-    "david"
+    "élection"
    ]
   },
   {
@@ -1087,7 +1087,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.707,
+   "divergence": 0.712,
    "category": "société",
    "terms_left": [
     "porte",
@@ -1096,8 +1096,8 @@
    ],
    "terms_right": [
     "fêtes",
-    "tension",
-    "france"
+    "france",
+    "tension"
    ]
   },
   {
@@ -1117,17 +1117,17 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.417,
+   "divergence": 0.41,
    "category": "international",
    "terms_left": [
     "condamnés",
-    "football",
-    "légende"
+    "philip",
+    "philip young"
    ],
    "terms_right": [
     "diego maradona",
-    "nice",
-    "mois"
+    "mois",
+    "nice"
    ]
   },
   {
@@ -1161,33 +1161,33 @@
    ]
   },
   {
-   "title": "Serbie : la transition politique avance sur fond de soupçons de sabotage russe",
-   "url": "https://www.challenges.fr/monde/la-russie-profite-des-explosions-en-serbie-comment-la-perte-de-lusine-prva-iskra-aggrave-le-deficit-de-poudre-de-lotan_647615",
-   "n_members": 43,
+   "title": "Toujours poursuivie par la cancel culture, J.K. Rowling persiste, signe… et gagne",
+   "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html",
+   "n_members": 44,
    "n_sources": 21,
    "counts": {
-    "left": 6,
-    "centre": 8,
-    "right": 7
+    "left": 7,
+    "centre": 10,
+    "right": 4
    },
    "style_counts": {
-    "factuel": 9,
+    "factuel": 11,
     "mixte": 8,
-    "opinion": 4
+    "opinion": 2
    },
-   "blindspot_score": 0.077,
+   "blindspot_score": -0.273,
    "blindspot_for": null,
-   "divergence": 0.746,
-   "category": "international",
+   "divergence": 0.394,
+   "category": "culture",
    "terms_left": [
-    "ministre",
-    "liste étudiante",
-    "liste"
+    "nouvelle série",
+    "série harry",
+    "transphobie"
    ],
    "terms_right": [
-    "usine",
-    "explosion",
-    "morts"
+    "hbo max",
+    "max",
+    "saga"
    ]
   }
  ]
