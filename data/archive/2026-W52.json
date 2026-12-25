@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-25T14:26:21+00:00",
+ "generated_at": "2026-12-25T20:00:08+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -36,7 +36,7 @@
   },
   {
    "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
-   "url": "https://www.liberation.fr/international/moyen-orient/reforme-judiciaire-audiovisuel-7-octobre-lopposition-a-netanyahou-deja-a-loeuvre-au-parlement-israelien-pour-demanteler-son-heritage-20261125_SHWETJWCTVBPNFNXFR6SR4PRB4/",
+   "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-et-le-parti-de-gauche-nouent-un-accord-de-coalition-20261126_H6VS3XPF2RHSXG52PJ7STVQAAA/",
    "n_members": 314,
    "n_sources": 33,
    "counts": {
@@ -171,7 +171,7 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.272,
+   "divergence": 0.273,
    "category": "international",
    "terms_left": [
     "munitions",
@@ -187,7 +187,7 @@
   {
    "title": "Les dates de la présidentielle avancées aux 11 et 25 avril",
    "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
-   "n_members": 76,
+   "n_members": 77,
    "n_sources": 29,
    "counts": {
     "left": 5,
@@ -215,9 +215,9 @@
    ]
   },
   {
-   "title": "Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël",
+   "title": "\"C'est un repas de famille, pas un meeting politique\": les inévitables disputes autour de l’élection présidentielle à la table de Noël",
    "url": "https://www.tf1info.fr/economie/videos/video-qui-sont-les-nouveaux-demandeurs-d-emploi-71803-2481247.html",
-   "n_members": 59,
+   "n_members": 60,
    "n_sources": 29,
    "counts": {
     "left": 4,
@@ -231,23 +231,23 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.893,
+   "divergence": 0.895,
    "category": "politique",
    "terms_left": [
-    "politique",
     "guerre",
-    "droite"
+    "droite",
+    "politique"
    ],
    "terms_right": [
     "noël",
     "présidentielle",
-    "jouets"
+    "candidats"
    ]
   },
   {
-   "title": "États-Unis : Le Congrès adopte des restrictions à l'exportation de puces",
+   "title": "Donald Trump semble avoir tranché: les restrictions sur les ventes de puces américaines à la Chine ne concerneront que les modèles les plus avancés",
    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/1-an-pour-jensen-huang-chat-gpt-revele-sa-consommation-d-eau-le-journal-de-l-eco-du-10-decembre_EN-202612100232.html",
-   "n_members": 104,
+   "n_members": 105,
    "n_sources": 28,
    "counts": {
     "left": 6,
@@ -261,7 +261,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.452,
+   "divergence": 0.455,
    "category": "international",
    "terms_left": [
     "lutnick",
@@ -291,7 +291,7 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.351,
+   "divergence": 0.373,
    "category": "société",
    "terms_left": [
     "milliers",
@@ -299,9 +299,39 @@
     "dizaines milliers"
    ],
    "terms_right": [
-    "cyberattaque",
     "suspect",
-    "identité"
+    "cyberattaque",
+    "parquet"
+   ]
+  },
+  {
+   "title": "Guerre en Ukraine : la Russie frappe durement Kiev à la veille de la trêve de Noël",
+   "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
+   "n_members": 139,
+   "n_sources": 27,
+   "counts": {
+    "left": 6,
+    "centre": 14,
+    "right": 7
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 10,
+    "opinion": 2
+   },
+   "blindspot_score": 0.077,
+   "blindspot_for": null,
+   "divergence": 0.329,
+   "category": "international",
+   "terms_left": [
+    "direct",
+    "direct guerre",
+    "moscou kiev"
+   ],
+   "terms_right": [
+    "jusqu",
+    "soir",
+    "cours"
    ]
   },
   {
@@ -365,36 +395,6 @@
    ]
   },
   {
-   "title": "Guerre en Ukraine : la Russie frappe durement Kiev à la veille de la trêve de Noël",
-   "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 132,
-   "n_sources": 26,
-   "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 9,
-    "opinion": 2
-   },
-   "blindspot_score": 0.167,
-   "blindspot_for": null,
-   "divergence": 0.339,
-   "category": "international",
-   "terms_left": [
-    "direct",
-    "direct guerre",
-    "moscou kiev"
-   ],
-   "terms_right": [
-    "jusqu",
-    "missiles",
-    "cours"
-   ]
-  },
-  {
    "title": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mardi-15-decembre-2026-6353762",
    "n_members": 102,
@@ -411,17 +411,17 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.467,
+   "divergence": 0.47,
    "category": "international",
    "terms_left": [
     "hezbollah",
     "beyrouth",
-    "retrait"
+    "finul"
    ],
    "terms_right": [
     "macron",
-    "casques bleus",
-    "casques"
+    "emmanuel macron",
+    "emmanuel"
    ]
   },
   {
@@ -441,7 +441,7 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.395,
+   "divergence": 0.39,
    "category": "politique",
    "terms_left": [
     "nuñez",
@@ -451,7 +451,7 @@
    "terms_right": [
     "déjoué",
     "ans",
-    "qu"
+    "cibles"
    ]
   },
   {
@@ -485,9 +485,39 @@
    ]
   },
   {
+   "title": "Harry Potter : les fans conquis par les premiers épisodes de la série",
+   "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html",
+   "n_members": 63,
+   "n_sources": 26,
+   "counts": {
+    "left": 8,
+    "centre": 12,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 9,
+    "opinion": 3
+   },
+   "blindspot_score": -0.143,
+   "blindspot_for": null,
+   "divergence": 0.316,
+   "category": "culture",
+   "terms_left": [
+    "qu",
+    "of",
+    "autrice"
+   ],
+   "terms_right": [
+    "épisodes",
+    "saga",
+    "premiers"
+   ]
+  },
+  {
    "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
    "url": "https://www.mediapart.fr/journal/culture-et-idees/171226/l-ecrivain-aurelien-bellanger-face-aux-nouveaux-vitraux-de-notre-dame-tout-grand-sujet-esthetiqu",
-   "n_members": 59,
+   "n_members": 63,
    "n_sources": 26,
    "counts": {
     "left": 5,
@@ -501,12 +531,12 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.53,
+   "divergence": 0.513,
    "category": "société",
    "terms_left": [
     "ans",
     "patiente",
-    "demande"
+    "emmanuel"
    ],
    "terms_right": [
     "accès accéléré",
@@ -591,12 +621,12 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.251,
+   "divergence": 0.255,
    "category": "politique",
    "terms_left": [
     "marseille",
     "ecologistes",
-    "quitté"
+    "militants"
    ],
    "terms_right": [
     "lfi",
@@ -621,7 +651,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.777,
+   "divergence": 0.787,
    "category": "économie",
    "terms_left": [
     "conseil constitutionnel",
@@ -629,45 +659,15 @@
     "conseil"
    ],
    "terms_right": [
-    "dépenses",
+    "gouvernement",
     "pib",
-    "gouvernement"
+    "français"
    ]
   },
   {
-   "title": "Harry Potter : les fans conquis par les premiers épisodes de la série",
-   "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html",
-   "n_members": 60,
-   "n_sources": 25,
-   "counts": {
-    "left": 8,
-    "centre": 12,
-    "right": 5
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 8,
-    "opinion": 3
-   },
-   "blindspot_score": -0.231,
-   "blindspot_for": null,
-   "divergence": 0.335,
-   "category": "culture",
-   "terms_left": [
-    "qu",
-    "retour",
-    "nouvelle série"
-   ],
-   "terms_right": [
-    "hbo max",
-    "max",
-    "saga"
-   ]
-  },
-  {
-   "title": "Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts",
+   "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
-   "n_members": 104,
+   "n_members": 106,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -681,17 +681,17 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.455,
+   "divergence": 0.444,
    "category": "international",
    "terms_left": [
     "boue andes",
-    "morts",
-    "disparus"
+    "andes",
+    "morts"
    ],
    "terms_right": [
     "mine",
     "personnes",
-    "jours"
+    "pluies"
    ]
   },
   {
@@ -711,17 +711,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.456,
+   "divergence": 0.445,
    "category": "société",
    "terms_left": [
     "rn",
-    "justice",
-    "décision"
+    "maire rn",
+    "justice"
    ],
    "terms_right": [
     "placement",
-    "enfant placé",
-    "violences"
+    "violences",
+    "enfant"
    ]
   },
   {
@@ -741,16 +741,16 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.721,
+   "divergence": 0.714,
    "category": "international",
    "terms_left": [
     "direct",
-    "frappes",
-    "direct guerre"
+    "direct guerre",
+    "saxe-anhalt"
    ],
    "terms_right": [
     "morts",
-    "zelensky",
+    "russe",
     "fois"
    ]
   },
@@ -867,7 +867,7 @@
   {
    "title": "Meurtre de Thomas à Crépol : le parquet général se pourvoit en cassation contre la circonstance aggravante de racisme",
    "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-une-accusation-de-viol-en-2000-au-coeur-d-une-decision-judiciaire-qui-pourrait-rebattre-les-cartes-de-l-enquete-20261215",
-   "n_members": 75,
+   "n_members": 76,
    "n_sources": 23,
    "counts": {
     "left": 5,
@@ -881,7 +881,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.361,
+   "divergence": 0.364,
    "category": "société",
    "terms_left": [
     "viol",
@@ -979,7 +979,7 @@
   {
    "title": "Quel est le projet de David Lisnard pour la Sécurité sociale?",
    "url": "https://www.nicematin.com/societe/politique/c-est-le-modele-dont-veut-s-inspirer-david-lisnard-comment-fonctionne-l-assurance-maladie-aux-pays-bas-10777724",
-   "n_members": 57,
+   "n_members": 58,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -993,17 +993,17 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.616,
+   "divergence": 0.579,
    "category": "politique",
    "terms_left": [
     "grand",
-    "projet",
+    "bruno maire",
     "maire"
    ],
    "terms_right": [
     "présidentielle",
-    "élection",
-    "veut"
+    "politique",
+    "france"
    ]
   },
   {
@@ -1045,17 +1045,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.746,
+   "divergence": 0.747,
    "category": "économie",
    "terms_left": [
-    "cadeaux noël",
     "parents",
+    "cadeaux noël",
     "semaine"
    ],
    "terms_right": [
     "fêtes",
-    "fin",
-    "sens"
+    "vols",
+    "fin"
    ]
   },
   {
@@ -1091,7 +1091,7 @@
   {
    "title": "Pantin : des jumelles de trois mois défenestrées par l'ex-compagnon de leur mère, leur pronostic vital engagé",
    "url": "https://www.humanite.fr/societe/crimes-racistes/attaque-raciste-a-lisieux-un-automobiliste-a-tente-de-renverser-trois-enfants-des-autocollants-dextreme-droite-retrouves-chez-lui",
-   "n_members": 59,
+   "n_members": 60,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -1105,12 +1105,12 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.572,
+   "divergence": 0.573,
    "category": "faits-divers",
    "terms_left": [
-    "ans",
-    "également",
-    "violence"
+    "violence",
+    "ex-compagne",
+    "mois ex-compagne"
    ],
    "terms_right": [
     "pantin",
@@ -1135,23 +1135,23 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.704,
+   "divergence": 0.715,
    "category": "société",
    "terms_left": [
     "porte",
-    "appels",
-    "porte plainte"
+    "porte plainte",
+    "plainte"
    ],
    "terms_right": [
     "france",
-    "fêtes",
-    "santé"
+    "santé",
+    "fêtes"
    ]
   },
   {
-   "title": "Mort de Maradona : les soignants tous reconnus coupables, jusqu'à dix ans de prison prononcés",
-   "url": "https://information.tv5monde.com/international/negligences-ou-coup-du-sort-la-justice-argentine-tranche-sur-la-mort-de-maradona-2849731",
-   "n_members": 60,
+   "title": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
+   "url": "https://www.tf1info.fr/international/video-c-est-toujours-tres-flou-mais-suffisamment-concret-une-operation-americaine-a-cuba-est-elle-deja-prevue-2483731.html",
+   "n_members": 63,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -1160,22 +1160,22 @@
    },
    "style_counts": {
     "factuel": 13,
-    "mixte": 6,
-    "opinion": 2
+    "mixte": 5,
+    "opinion": 3
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.369,
+   "divergence": 0.496,
    "category": "international",
    "terms_left": [
-    "football",
-    "condamnés",
-    "argentine"
+    "etats-unis",
+    "annonce",
+    "dit"
    ],
    "terms_right": [
-    "mois",
-    "diego maradona",
-    "jusqu"
+    "éventuelle",
+    "militaire",
+    "intervention"
    ]
   }
  ]
