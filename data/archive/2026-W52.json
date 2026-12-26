@@ -1,12 +1,12 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-26T10:44:50+00:00",
+ "generated_at": "2026-12-26T16:44:28+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
    "title": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
-   "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
+   "url": "https://www.sudouest.fr/culture/programmes-tv/budget-le-senat-s-oppose-a-la-hausse-de-tva-sur-la-tele-payante-combattue-par-canal-31691357.php",
    "n_members": 355,
    "n_sources": 37,
    "counts": {
@@ -81,17 +81,17 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.17,
+   "divergence": 0.152,
    "category": "culture",
    "terms_left": [
     "cinéaste",
     "mort",
-    "mort ans"
+    "légende cinéma"
    ],
    "terms_right": [
-    "acteur réalisateur",
-    "qu",
-    "acteur"
+    "acteur",
+    "réalisateur",
+    "monde"
    ]
   },
   {
@@ -126,7 +126,7 @@
   },
   {
    "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-   "url": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html",
+   "url": "https://www.leprogres.fr/elections/2026/11/26/david-lisnard-propose-la-creation-d-une-green-card-pour-limiter-le-nombre-d-immigres",
    "n_members": 277,
    "n_sources": 30,
    "counts": {
@@ -155,6 +155,36 @@
    ]
   },
   {
+   "title": "Présidentielle: que change l'avancée des dates de l'élection aux 11 et 25 avril 2027?",
+   "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
+   "n_members": 79,
+   "n_sources": 30,
+   "counts": {
+    "left": 5,
+    "centre": 15,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 17,
+    "mixte": 8,
+    "opinion": 5
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.43,
+   "category": "politique",
+   "terms_left": [
+    "mois",
+    "décision",
+    "change"
+   ],
+   "terms_right": [
+    "tour",
+    "avancée",
+    "lieu"
+   ]
+  },
+  {
    "title": "La Russie accusée d'être responsable des explosions dans une usine de munitions en Serbie, qui a tué 20 personnes",
    "url": "https://www.bfmtv.com/international/europe/plusieurs-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-les-autorites-ordonnent-l-evacuation-des-lieux_AN-202612120089.html",
    "n_members": 169,
@@ -171,47 +201,17 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.266,
+   "divergence": 0.277,
    "category": "international",
    "terms_left": [
-    "munitions",
-    "usine munitions",
-    "explosion usine"
+    "explosion usine",
+    "belgrade",
+    "usine"
    ],
    "terms_right": [
     "explosion serbie",
     "explosions usine",
     "blessés"
-   ]
-  },
-  {
-   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril",
-   "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
-   "n_members": 77,
-   "n_sources": 29,
-   "counts": {
-    "left": 5,
-    "centre": 14,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 8,
-    "opinion": 5
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.481,
-   "category": "politique",
-   "terms_left": [
-    "mois",
-    "campagne",
-    "partis"
-   ],
-   "terms_right": [
-    "tour",
-    "lieu",
-    "initialement"
    ]
   },
   {
@@ -231,12 +231,12 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.894,
+   "divergence": 0.898,
    "category": "politique",
    "terms_left": [
-    "guerre",
-    "droite",
-    "politique"
+    "fêtes",
+    "politique",
+    "enfants"
    ],
    "terms_right": [
     "noël",
@@ -261,7 +261,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.454,
+   "divergence": 0.458,
    "category": "international",
    "terms_left": [
     "lutnick",
@@ -269,9 +269,9 @@
     "howard lutnick"
    ],
    "terms_right": [
-    "trump",
     "dollar",
-    "nvidia jensen"
+    "nvidia jensen",
+    "an"
    ]
   },
   {
@@ -291,7 +291,7 @@
    },
    "blindspot_score": 0.143,
    "blindspot_for": null,
-   "divergence": 0.373,
+   "divergence": 0.343,
    "category": "société",
    "terms_left": [
     "milliers",
@@ -301,13 +301,43 @@
    "terms_right": [
     "suspect",
     "cyberattaque",
-    "parquet"
+    "visé"
+   ]
+  },
+  {
+   "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
+   "url": "https://www.mediapart.fr/journal/culture-et-idees/171226/l-ecrivain-aurelien-bellanger-face-aux-nouveaux-vitraux-de-notre-dame-tout-grand-sujet-esthetiqu",
+   "n_members": 66,
+   "n_sources": 28,
+   "counts": {
+    "left": 6,
+    "centre": 12,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 8,
+    "opinion": 5
+   },
+   "blindspot_score": 0.25,
+   "blindspot_for": null,
+   "divergence": 0.508,
+   "category": "société",
+   "terms_left": [
+    "patiente",
+    "ans",
+    "qu"
+   ],
+   "terms_right": [
+    "accès accéléré",
+    "accéléré",
+    "actions hostiles"
    ]
   },
   {
    "title": "Guerre en Ukraine : la Russie frappe durement Kiev à la veille de la trêve de Noël",
    "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 167,
+   "n_members": 174,
    "n_sources": 27,
    "counts": {
     "left": 6,
@@ -321,7 +351,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.291,
+   "divergence": 0.286,
    "category": "international",
    "terms_left": [
     "direct",
@@ -329,9 +359,9 @@
     "moscou"
    ],
    "terms_right": [
-    "soir",
     "jusqu",
-    "noël russie"
+    "noël russie",
+    "occasion"
    ]
   },
   {
@@ -362,36 +392,6 @@
     "veto donald",
     "congrès",
     "face"
-   ]
-  },
-  {
-   "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
-   "url": "https://www.mediapart.fr/journal/culture-et-idees/171226/l-ecrivain-aurelien-bellanger-face-aux-nouveaux-vitraux-de-notre-dame-tout-grand-sujet-esthetiqu",
-   "n_members": 65,
-   "n_sources": 27,
-   "counts": {
-    "left": 5,
-    "centre": 12,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 8,
-    "opinion": 4
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.513,
-   "category": "société",
-   "terms_left": [
-    "ans",
-    "patiente",
-    "demande"
-   ],
-   "terms_right": [
-    "accès accéléré",
-    "accéléré",
-    "actions hostiles"
    ]
   },
   {
@@ -485,6 +485,36 @@
    ]
   },
   {
+   "title": "Harry Potter : les fans conquis par les premiers épisodes de la série",
+   "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html",
+   "n_members": 69,
+   "n_sources": 26,
+   "counts": {
+    "left": 8,
+    "centre": 12,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 9,
+    "opinion": 3
+   },
+   "blindspot_score": -0.143,
+   "blindspot_for": null,
+   "divergence": 0.309,
+   "category": "culture",
+   "terms_left": [
+    "qu",
+    "of",
+    "autrice rowling"
+   ],
+   "terms_right": [
+    "épisodes",
+    "saga",
+    "premiers"
+   ]
+  },
+  {
    "title": "Dune 3 : l’avant-première officielle annulée en Chine à cause d’un costume inspiré du Dalaï-Lama",
    "url": "https://www.tf1info.fr/culture/videos/video-zendaya-a-l-affiche-de-dune-troisieme-partie-sa-plus-grande-fierte-90339-2480507.html",
    "n_members": 65,
@@ -515,36 +545,6 @@
    ]
   },
   {
-   "title": "Harry Potter : les fans conquis par les premiers épisodes de la série",
-   "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html",
-   "n_members": 65,
-   "n_sources": 26,
-   "counts": {
-    "left": 8,
-    "centre": 12,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 9,
-    "opinion": 3
-   },
-   "blindspot_score": -0.143,
-   "blindspot_for": null,
-   "divergence": 0.311,
-   "category": "culture",
-   "terms_left": [
-    "qu",
-    "of",
-    "autrice rowling"
-   ],
-   "terms_right": [
-    "épisodes",
-    "saga",
-    "premiers"
-   ]
-  },
-  {
    "title": "Modification des dates de la présidentielle: la plupart des candidats saluent le changement, Jean-Luc Mélenchon dénonce une situation \"insupportable\"",
    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
    "n_members": 84,
@@ -561,7 +561,7 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.538,
+   "divergence": 0.533,
    "category": "politique",
    "terms_left": [
     "présidentielle matthieu",
@@ -621,17 +621,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.255,
+   "divergence": 0.261,
    "category": "politique",
    "terms_left": [
     "marseille",
     "ecologistes",
-    "acte"
+    "mélenchon"
    ],
    "terms_right": [
+    "écologistes",
     "lfi",
-    "direct",
-    "écologistes"
+    "direct"
    ]
   },
   {
@@ -651,17 +651,17 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.791,
+   "divergence": 0.793,
    "category": "économie",
    "terms_left": [
-    "conseil constitutionnel",
-    "constitutionnel",
-    "conseil"
+    "qu",
+    "direct",
+    "élection"
    ],
    "terms_right": [
     "pib",
-    "gouvernement",
-    "français"
+    "nicolas",
+    "journal"
    ]
   },
   {
@@ -681,12 +681,12 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.44,
+   "divergence": 0.441,
    "category": "international",
    "terms_left": [
     "boue andes",
-    "andes",
-    "disparus"
+    "disparus",
+    "andes"
    ],
    "terms_right": [
     "mine",
@@ -741,16 +741,16 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.701,
+   "divergence": 0.697,
    "category": "international",
    "terms_left": [
     "direct",
     "direct guerre",
-    "saxe-anhalt"
+    "extrême"
    ],
    "terms_right": [
+    "allemagne",
     "russe",
-    "fois",
     "morts"
    ]
   },
@@ -845,7 +845,7 @@
   {
    "title": "Le JT de 13 heures de TF1 du vendredi 25 décembre 2026",
    "url": "https://www.cnews.fr/france/2026-11-26/smic-prix-du-gaz-heures-creuses-delectricite-tout-ce-qui-change-au-1er-decembre",
-   "n_members": 87,
+   "n_members": 86,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -911,7 +911,7 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.794,
+   "divergence": 0.793,
    "category": "société",
    "terms_left": [
     "lycéenne",
@@ -993,23 +993,23 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.57,
+   "divergence": 0.566,
    "category": "politique",
    "terms_left": [
     "candidat",
     "grand",
-    "bruno maire"
+    "équipe"
    ],
    "terms_right": [
-    "politique",
     "veut",
-    "face"
+    "politique",
+    "candidats"
    ]
   },
   {
    "title": "Pantin : des jumelles de trois mois défenestrées par l'ex-compagnon de leur mère, leur pronostic vital engagé",
    "url": "https://www.humanite.fr/societe/crimes-racistes/attaque-raciste-a-lisieux-un-automobiliste-a-tente-de-renverser-trois-enfants-des-autocollants-dextreme-droite-retrouves-chez-lui",
-   "n_members": 76,
+   "n_members": 91,
    "n_sources": 22,
    "counts": {
     "left": 4,
@@ -1023,17 +1023,17 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.531,
+   "divergence": 0.495,
    "category": "faits-divers",
    "terms_left": [
+    "enfants",
     "mois ex-compagne",
-    "violence",
-    "famille"
+    "violence"
    ],
    "terms_right": [
     "vue",
-    "pantin",
-    "étage"
+    "seine-saint-denis",
+    "pantin"
    ]
   },
   {
@@ -1059,6 +1059,36 @@
    "terms_right": []
   },
   {
+   "title": "Amérique du Sud : le phénomène El Niño provoque des inondations et des glissements de terrain meurtriers",
+   "url": "https://information.tv5monde.com/international/el-nino-lessentiel-de-la-semaine-2849062",
+   "n_members": 62,
+   "n_sources": 22,
+   "counts": {
+    "left": 5,
+    "centre": 13,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 5,
+    "opinion": 2
+   },
+   "blindspot_score": -0.111,
+   "blindspot_for": null,
+   "divergence": 0.476,
+   "category": "environnement",
+   "terms_left": [
+    "niveau",
+    "épisode",
+    "qu"
+   ],
+   "terms_right": [
+    "phénomène el",
+    "personnes",
+    "paraguay"
+   ]
+  },
+  {
    "title": "Noël 2026 : où l'inflation pèse le plus sur les budgets de fête européens",
    "url": "https://www.challenges.fr/luxe/noel-nos-idees-de-cadeaux-de-derniere-minute-pour-faire-plaisir-a-ses-proches-avec-elegance-et-originalite_647572",
    "n_members": 61,
@@ -1075,17 +1105,17 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.738,
+   "divergence": 0.737,
    "category": "économie",
    "terms_left": [
     "cadeaux noël",
     "angoisse",
-    "noël"
+    "angoisse noël"
    ],
    "terms_right": [
     "cadeaux",
-    "ia",
-    "fêtes"
+    "fêtes",
+    "ia"
    ]
   },
   {
@@ -1119,39 +1149,9 @@
    ]
   },
   {
-   "title": "Épidémies : grippe, Covid et bronchiolite progressent avant les fêtes, comme en 2025",
-   "url": "https://www.ladepeche.fr/2026/12/15/disparition-de-sandra-rowies-un-corps-dans-un-camion-poubelle-a-1-000-km-de-chez-elle-lenigme-de-la-couverture-pourquoi-sa-famille-ne-croit-pas-a-13704368.php",
-   "n_members": 65,
-   "n_sources": 21,
-   "counts": {
-    "left": 3,
-    "centre": 12,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 6,
-    "opinion": 1
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.708,
-   "category": "société",
-   "terms_left": [
-    "cancer",
-    "pancréas",
-    "cancer pancréas"
-   ],
-   "terms_right": [
-    "fêtes",
-    "santé",
-    "urgences"
-   ]
-  },
-  {
    "title": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
    "url": "https://www.tf1info.fr/international/video-c-est-toujours-tres-flou-mais-suffisamment-concret-une-operation-americaine-a-cuba-est-elle-deja-prevue-2483731.html",
-   "n_members": 64,
+   "n_members": 71,
    "n_sources": 21,
    "counts": {
     "left": 4,
@@ -1165,17 +1165,17 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.498,
+   "divergence": 0.518,
    "category": "international",
    "terms_left": [
     "etats-unis",
     "dit",
-    "armée"
+    "déclaré"
    ],
    "terms_right": [
     "éventuelle",
     "trump",
-    "intervention"
+    "cuba"
    ]
   }
  ]
