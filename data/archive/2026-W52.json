@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-26T20:35:50+00:00",
+ "generated_at": "2026-12-27T00:15:51+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -141,47 +141,17 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.42,
+   "divergence": 0.429,
    "category": "politique",
    "terms_left": [
-    "mois",
     "change",
-    "annonce élysée"
+    "annonce élysée",
+    "mois"
    ],
    "terms_right": [
-    "tour",
+    "avancée",
     "élection présidentielle",
-    "avancée"
-   ]
-  },
-  {
-   "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-   "url": "https://contrepoints.org/liberer-lecole-david-lisnard-sur-la-ligne-de-liref-contrepoints/",
-   "n_members": 277,
-   "n_sources": 29,
-   "counts": {
-    "left": 3,
-    "centre": 13,
-    "right": 13
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 7,
-    "opinion": 7
-   },
-   "blindspot_score": 0.625,
-   "blindspot_for": "gauche",
-   "divergence": 0.387,
-   "category": "politique",
-   "terms_left": [
-    "libéralisme",
-    "percée",
-    "direct présidentielle"
-   ],
-   "terms_right": [
-    "sondage",
-    "tour",
-    "pen"
+    "jour"
    ]
   },
   {
@@ -242,6 +212,36 @@
     "noël",
     "présidentielle",
     "candidats"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-il-pourrait-meme-embarquer-avec-nous-la-main-tendue-de-sebastien-chenu-a-destination-de-david-lisnard-20261127",
+   "n_members": 277,
+   "n_sources": 28,
+   "counts": {
+    "left": 3,
+    "centre": 13,
+    "right": 12
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 7,
+    "opinion": 6
+   },
+   "blindspot_score": 0.6,
+   "blindspot_for": "gauche",
+   "divergence": 0.387,
+   "category": "politique",
+   "terms_left": [
+    "libéralisme",
+    "percée",
+    "direct présidentielle"
+   ],
+   "terms_right": [
+    "sondage",
+    "tour",
+    "pen"
    ]
   },
   {
@@ -321,7 +321,7 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.508,
+   "divergence": 0.507,
    "category": "société",
    "terms_left": [
     "patiente",
@@ -337,7 +337,7 @@
   {
    "title": "Guerre en Ukraine : reprise des attaques à Kiev, après la fin de la trêve de Noël",
    "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 180,
+   "n_members": 182,
    "n_sources": 27,
    "counts": {
     "left": 6,
@@ -360,8 +360,8 @@
    ],
    "terms_right": [
     "jusqu",
-    "noël russie",
-    "soir"
+    "russe",
+    "noël russie"
    ]
   },
   {
@@ -681,7 +681,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.429,
+   "divergence": 0.43,
    "category": "international",
    "terms_left": [
     "boue andes",
@@ -711,7 +711,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.437,
+   "divergence": 0.439,
    "category": "société",
    "terms_left": [
     "rn",
@@ -719,9 +719,9 @@
     "justice"
    ],
    "terms_right": [
+    "enfant",
     "placement",
-    "violences",
-    "enfant"
+    "enfant placé"
    ]
   },
   {
@@ -771,17 +771,17 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.31,
+   "divergence": 0.299,
    "category": "international",
    "terms_left": [
-    "nouveau",
+    "diplomate guyanienne",
     "mois",
-    "tête onu"
+    "prendre"
    ],
    "terms_right": [
     "onu intérim",
-    "guyanienne catherine",
-    "organisation"
+    "femme",
+    "conseil sécurité"
    ]
   },
   {
@@ -881,7 +881,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.353,
+   "divergence": 0.347,
    "category": "société",
    "terms_left": [
     "viol",
@@ -890,8 +890,8 @@
    ],
    "terms_right": [
     "parquet",
-    "cassation",
-    "racisme anti-blancs"
+    "racisme anti-blancs",
+    "anti-blancs"
    ]
   },
   {
@@ -1023,17 +1023,17 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.474,
+   "divergence": 0.47,
    "category": "faits-divers",
    "terms_left": [
     "enfants",
     "risque",
-    "risque réclusion"
+    "mois ex-compagne"
    ],
    "terms_right": [
     "vue",
     "pantin",
-    "défenestré"
+    "examen"
    ]
   },
   {
@@ -1064,6 +1064,36 @@
     "paraguay",
     "équateur",
     "phénomène"
+   ]
+  },
+  {
+   "title": "Finlande : l'engin volant abattu «probablement» un missile russe chargé d'explosifs selon Helsinki",
+   "url": "https://www.liberation.fr/international/europe/en-mer-baltique-la-russie-reinvestit-une-ancienne-base-navale-sovietique-20261222_CXQJL7IQYBENPITSYW5MYBLTOI/",
+   "n_members": 68,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 12,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 5,
+    "opinion": 2
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.319,
+   "category": "international",
+   "terms_left": [
+    "assuré",
+    "abat",
+    "finlande abat"
+   ],
+   "terms_right": [
+    "avion",
+    "avion militaire",
+    "militaire russe"
    ]
   },
   {
@@ -1146,36 +1176,6 @@
     "ministre",
     "guerre",
     "nouveau"
-   ]
-  },
-  {
-   "title": "Serbie : une présidentielle sous le choc des explosions meurtrières",
-   "url": "https://www.challenges.fr/monde/la-russie-profite-des-explosions-en-serbie-comment-la-perte-de-lusine-prva-iskra-aggrave-le-deficit-de-poudre-de-lotan_647615",
-   "n_members": 50,
-   "n_sources": 22,
-   "counts": {
-    "left": 6,
-    "centre": 8,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 10,
-    "mixte": 8,
-    "opinion": 4
-   },
-   "blindspot_score": 0.143,
-   "blindspot_for": null,
-   "divergence": 0.683,
-   "category": "international",
-   "terms_left": [
-    "ministre",
-    "liste étudiante",
-    "liste"
-   ],
-   "terms_right": [
-    "europe",
-    "morts",
-    "usine"
    ]
   }
  ]
