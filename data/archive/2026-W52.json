@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-27T13:46:44+00:00",
+ "generated_at": "2026-12-27T18:40:30+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
@@ -81,7 +81,7 @@
    },
    "blindspot_score": 0.111,
    "blindspot_for": null,
-   "divergence": 0.132,
+   "divergence": 0.131,
    "category": "culture",
    "terms_left": [
     "cinéaste",
@@ -141,17 +141,17 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.437,
+   "divergence": 0.45,
    "category": "politique",
    "terms_left": [
-    "change",
-    "annonce élysée",
-    "mois"
+    "élection",
+    "annonce",
+    "change"
    ],
    "terms_right": [
     "avancée",
-    "élection présidentielle",
-    "présidentielle"
+    "ministre",
+    "élection présidentielle"
    ]
   },
   {
@@ -171,7 +171,7 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.28,
+   "divergence": 0.281,
    "category": "international",
    "terms_left": [
     "explosion usine",
@@ -208,7 +208,7 @@
   },
   {
    "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-   "url": "https://www.nicematin.com/societe/politique/depense-publique-ecole-immigration-retraites-mais-au-fait-c-est-quoi-le-programme-tres-liberal-de-david-lisnard-base-sur-des-economies-massives-10769370",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-david-lisnard-les-coulisses-d-une-percee-eclair_VN-202611270909.html",
    "n_members": 277,
    "n_sources": 28,
    "counts": {
@@ -267,6 +267,36 @@
    ]
   },
   {
+   "title": "Liban : le chef militaire du Hezbollah tué dans une frappe israélienne",
+   "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
+   "n_members": 82,
+   "n_sources": 28,
+   "counts": {
+    "left": 6,
+    "centre": 13,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 16,
+    "mixte": 8,
+    "opinion": 4
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.556,
+   "category": "international",
+   "terms_left": [
+    "gaza",
+    "ans",
+    "bombardements"
+   ],
+   "terms_right": [
+    "frappe",
+    "israélienne",
+    "hezbollah"
+   ]
+  },
+  {
    "title": "Un suspect interpellé pour la cyberattaque de la Commission de la carte de presse",
    "url": "https://www.ouest-france.fr/societe/cyberattaque/e-leclerc-victime-dune-cyberattaque-touchant-les-donnees-personnelles-des-clients-detenteurs-dune-carte-de-fidelite-831c8090-fba1-11f1-a606-fb5dc38b9a4b",
    "n_members": 82,
@@ -313,23 +343,23 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.503,
+   "divergence": 0.416,
    "category": "société",
    "terms_left": [
-    "patiente",
+    "annoncé",
     "ans",
     "qu"
    ],
    "terms_right": [
+    "traitement",
     "accès accéléré",
-    "accéléré",
-    "actions hostiles"
+    "accéléré"
    ]
   },
   {
-   "title": "Guerre en Ukraine : reprise des attaques à Kiev, après la fin de la trêve de Noël",
+   "title": "Ukraine : de nouvelles frappes sur Kiev, moins de 48h après la fin de la trêve avec la Russie",
    "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 184,
+   "n_members": 186,
    "n_sources": 27,
    "counts": {
     "left": 6,
@@ -343,17 +373,17 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.256,
+   "divergence": 0.254,
    "category": "international",
    "terms_left": [
     "direct",
     "direct guerre",
-    "moscou"
+    "fragile"
    ],
    "terms_right": [
-    "noël russie",
-    "frappes",
-    "temporaire"
+    "russe",
+    "kiev",
+    "malgré"
    ]
   },
   {
@@ -477,36 +507,6 @@
    ]
   },
   {
-   "title": "Liban : le chef militaire du Hezbollah tué dans une frappe israélienne",
-   "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
-   "n_members": 77,
-   "n_sources": 26,
-   "counts": {
-    "left": 6,
-    "centre": 13,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 7,
-    "opinion": 3
-   },
-   "blindspot_score": 0.077,
-   "blindspot_for": null,
-   "divergence": 0.563,
-   "category": "international",
-   "terms_left": [
-    "gaza",
-    "ans",
-    "sud"
-   ],
-   "terms_right": [
-    "frappe",
-    "israélienne",
-    "hezbollah"
-   ]
-  },
-  {
    "title": "Harry Potter : les fans conquis par les premiers épisodes de la série",
    "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html",
    "n_members": 70,
@@ -523,17 +523,47 @@
    },
    "blindspot_score": -0.143,
    "blindspot_for": null,
-   "divergence": 0.311,
+   "divergence": 0.305,
    "category": "culture",
    "terms_left": [
-    "qu",
     "of",
+    "qu",
     "casting"
    ],
    "terms_right": [
     "saga",
     "épisodes",
     "premiers"
+   ]
+  },
+  {
+   "title": "Présidentielle en Serbie: journée de scrutin après le choc des explosions, le candidat du mouvement étudiant est favori",
+   "url": "https://www.challenges.fr/monde/la-russie-profite-des-explosions-en-serbie-comment-la-perte-de-lusine-prva-iskra-aggrave-le-deficit-de-poudre-de-lotan_647615",
+   "n_members": 66,
+   "n_sources": 26,
+   "counts": {
+    "left": 7,
+    "centre": 10,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 9,
+    "opinion": 4
+   },
+   "blindspot_score": 0.125,
+   "blindspot_for": null,
+   "divergence": 0.631,
+   "category": "international",
+   "terms_left": [
+    "ministre",
+    "mouvement",
+    "étudiant"
+   ],
+   "terms_right": [
+    "morts",
+    "président",
+    "usine"
    ]
   },
   {
@@ -583,7 +613,7 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.521,
+   "divergence": 0.517,
    "category": "politique",
    "terms_left": [
     "présidentielle matthieu",
@@ -593,7 +623,37 @@
    "terms_right": [
     "dates",
     "élection",
-    "élection présidentielle"
+    "présidentielle"
+   ]
+  },
+  {
+   "title": "Guerre en Ukraine : Kiev affirme avoir frappé une usine russe avec son propre missile balistique FP-7, une première depuis le début du conflit",
+   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
+   "n_members": 80,
+   "n_sources": 25,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 6,
+    "opinion": 5
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.695,
+   "category": "international",
+   "terms_left": [
+    "direct",
+    "direct guerre",
+    "saxe-anhalt"
+   ],
+   "terms_right": [
+    "russe",
+    "fois",
+    "ukraine"
    ]
   },
   {
@@ -687,36 +747,6 @@
    ]
   },
   {
-   "title": "Serbie : une présidentielle sous le choc des explosions meurtrières",
-   "url": "https://www.challenges.fr/monde/la-russie-profite-des-explosions-en-serbie-comment-la-perte-de-lusine-prva-iskra-aggrave-le-deficit-de-poudre-de-lotan_647615",
-   "n_members": 59,
-   "n_sources": 25,
-   "counts": {
-    "left": 7,
-    "centre": 9,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 9,
-    "opinion": 4
-   },
-   "blindspot_score": 0.125,
-   "blindspot_for": null,
-   "divergence": 0.671,
-   "category": "international",
-   "terms_left": [
-    "ministre",
-    "liste étudiante",
-    "liste"
-   ],
-   "terms_right": [
-    "pouvoir",
-    "usine",
-    "explosion"
-   ]
-  },
-  {
    "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
    "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
    "n_members": 109,
@@ -733,7 +763,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.436,
+   "divergence": 0.439,
    "category": "international",
    "terms_left": [
     "boue andes",
@@ -741,8 +771,8 @@
     "pérou morts"
    ],
    "terms_right": [
-    "pays",
     "boue",
+    "pays",
     "victime"
    ]
   },
@@ -777,36 +807,6 @@
    ]
   },
   {
-   "title": "Guerre en Ukraine : Volodymyr Zelensky dévoile les images d'une frappe «100% efficace» du nouveau missile balistique ukrainien",
-   "url": "https://www.lejdd.fr/International/allemagne-larrivee-historique-de-lafd-au-pouvoir-en-saxe-anhalt-ebranle-le-cordon-sanitaire-191169",
-   "n_members": 75,
-   "n_sources": 24,
-   "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 5,
-    "opinion": 5
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.696,
-   "category": "international",
-   "terms_left": [
-    "direct",
-    "direct guerre",
-    "extrême"
-   ],
-   "terms_right": [
-    "allemagne",
-    "russe",
-    "morts"
-   ]
-  },
-  {
    "title": "ONU : faute d'accord, la Guyanienne Catherine Pollard nommée secrétaire générale par intérim",
    "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-jeudi-10-decembre-2026-9976686",
    "n_members": 64,
@@ -823,17 +823,17 @@
    },
    "blindspot_score": 0.231,
    "blindspot_for": null,
-   "divergence": 0.3,
+   "divergence": 0.297,
    "category": "international",
    "terms_left": [
+    "guterres",
     "antonio guterres",
-    "antonio",
-    "guterres"
+    "antonio"
    ],
    "terms_right": [
     "onu intérim",
     "succession",
-    "femme"
+    "intérim"
    ]
   },
   {
@@ -933,7 +933,7 @@
    },
    "blindspot_score": 0.286,
    "blindspot_for": null,
-   "divergence": 0.339,
+   "divergence": 0.34,
    "category": "société",
    "terms_left": [
     "viol",
@@ -1045,7 +1045,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.563,
+   "divergence": 0.562,
    "category": "politique",
    "terms_left": [
     "grand",
@@ -1054,8 +1054,38 @@
    ],
    "terms_right": [
     "veut",
-    "politique",
-    "candidats"
+    "rn",
+    "sébastien"
+   ]
+  },
+  {
+   "title": "Manifestations en Israël: de \"graves violences\" dans des affrontements entre les militants pro-Netanyahu et la police",
+   "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261222-l-afd-au-pouvoir-en-saxe-anhalt-un-laboratoire-pour-l-extr%C3%AAme-droite",
+   "n_members": 55,
+   "n_sources": 23,
+   "counts": {
+    "left": 7,
+    "centre": 12,
+    "right": 4
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 7,
+    "opinion": 1
+   },
+   "blindspot_score": -0.273,
+   "blindspot_for": null,
+   "divergence": 0.591,
+   "category": "international",
+   "terms_left": [
+    "benyamin",
+    "rue",
+    "police"
+   ],
+   "terms_right": [
+    "netanyahu",
+    "benjamin",
+    "benjamin netanyahu"
    ]
   },
   {
@@ -1081,6 +1111,36 @@
    "terms_right": []
   },
   {
+   "title": "Etats-Unis : Trump fait adopter une loi menaçant les appellations européennes protégées",
+   "url": "https://fr.euronews.com/2026/12/21/le-farm-bill-2026-des-etats-unis-autorise-lusage-generique-de-denominations-dop-italiennes",
+   "n_members": 40,
+   "n_sources": 23,
+   "counts": {
+    "left": 2,
+    "centre": 11,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": 0.573,
+   "category": "économie",
+   "terms_left": [
+    "etats-unis",
+    "origine",
+    "protégée"
+   ],
+   "terms_right": [
+    "français",
+    "américains",
+    "camembert"
+   ]
+  },
+  {
    "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
    "url": "https://www.humanite.fr/societe/crimes-racistes/attaque-raciste-a-lisieux-un-automobiliste-a-tente-de-renverser-trois-enfants-des-autocollants-dextreme-droite-retrouves-chez-lui",
    "n_members": 98,
@@ -1097,7 +1157,7 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.444,
+   "divergence": 0.442,
    "category": "faits-divers",
    "terms_left": [
     "enfants",
@@ -1107,67 +1167,7 @@
    "terms_right": [
     "ans",
     "examen",
-    "meurtre"
-   ]
-  },
-  {
-   "title": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
-   "url": "https://www.tf1info.fr/international/video-c-est-toujours-tres-flou-mais-suffisamment-concret-une-operation-americaine-a-cuba-est-elle-deja-prevue-2483731.html",
-   "n_members": 81,
-   "n_sources": 22,
-   "counts": {
-    "left": 4,
-    "centre": 12,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.2,
-   "blindspot_for": null,
-   "divergence": 0.528,
-   "category": "international",
-   "terms_left": [
-    "etats-unis",
-    "dit",
-    "déclaré"
-   ],
-   "terms_right": [
-    "trump",
-    "donald trump",
-    "donald"
-   ]
-  },
-  {
-   "title": "Amérique du Sud : le phénomène El Niño provoque des inondations et des glissements de terrain meurtriers",
-   "url": "https://information.tv5monde.com/international/el-nino-lessentiel-de-la-semaine-2849062",
-   "n_members": 73,
-   "n_sources": 22,
-   "counts": {
-    "left": 5,
-    "centre": 13,
-    "right": 4
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": -0.111,
-   "blindspot_for": null,
-   "divergence": 0.417,
-   "category": "environnement",
-   "terms_left": [
-    "niveau",
-    "mètres",
-    "atteint"
-   ],
-   "terms_right": [
-    "phénomène",
-    "équateur",
-    "personnes"
+    "bébés"
    ]
   }
  ]
