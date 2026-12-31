@@ -1,13 +1,13 @@
 {
  "week": "2026-W53",
- "generated_at": "2026-12-31T09:41:24+00:00",
+ "generated_at": "2026-12-31T17:38:33+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
-   "title": "Cuba : les États-Unis frappent des cibles militaires sur l'île communiste",
+   "title": "DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane",
    "url": "https://www.tf1info.fr/international/video-c-est-toujours-tres-flou-mais-suffisamment-concret-une-operation-americaine-a-cuba-est-elle-deja-prevue-2483731.html",
-   "n_members": 494,
+   "n_members": 499,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -21,7 +21,7 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.297,
+   "divergence": 0.309,
    "category": "international",
    "terms_left": [
     "etats-unis",
@@ -141,7 +141,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.481,
+   "divergence": 0.48,
    "category": "international",
    "terms_left": [
     "gaza",
@@ -171,23 +171,23 @@
    },
    "blindspot_score": 0.125,
    "blindspot_for": null,
-   "divergence": 0.457,
+   "divergence": 0.472,
    "category": "international",
    "terms_left": [
-    "mouvement",
     "ministre",
-    "mouvement étudiant"
+    "mouvement étudiant",
+    "étudiant"
    ],
    "terms_right": [
-    "candidat étudiants",
-    "présidentielle serbie",
-    "élu"
+    "élu",
+    "candidat",
+    "candidat étudiants"
    ]
   },
   {
    "title": "Ukraine : Kiev attaquée quelques heures avant la trêve du Nouvel An",
    "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 236,
+   "n_members": 244,
    "n_sources": 27,
    "counts": {
     "left": 6,
@@ -201,17 +201,77 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.23,
+   "divergence": 0.227,
    "category": "international",
    "terms_left": [
     "direct",
     "direct guerre",
-    "soir"
+    "deuxième"
    ],
    "terms_right": [
     "kiev",
     "frappes",
     "ukraine kiev"
+   ]
+  },
+  {
+   "title": "La question pas si bête : Pourquoi les cyberattaques se multiplient ?",
+   "url": "https://www.bfmtv.com/economie/replay-emissions/le-contre-pied/video-anthony-morel-face-a-etienne-bracq-cyber-faut-il-avoir-peur-pour-nos-comptes-en-banque-24-12_VN-202612240194.html",
+   "n_members": 64,
+   "n_sources": 27,
+   "counts": {
+    "left": 4,
+    "centre": 13,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 10,
+    "opinion": 2
+   },
+   "blindspot_score": 0.429,
+   "blindspot_for": null,
+   "divergence": 0.876,
+   "category": "économie",
+   "terms_left": [
+    "cyberattaques",
+    "état",
+    "menace"
+   ],
+   "terms_right": [
+    "année",
+    "france",
+    "face"
+   ]
+  },
+  {
+   "title": "Le site de l’Assemblée nationale inaccessible après une cyberattaque",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html",
+   "n_members": 78,
+   "n_sources": 26,
+   "counts": {
+    "left": 4,
+    "centre": 14,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 9,
+    "opinion": 3
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.456,
+   "category": "société",
+   "terms_left": [
+    "paiement amendes",
+    "agirait pirate",
+    "piratage nuit"
+   ],
+   "terms_right": [
+    "jusqu",
+    "gouv",
+    "cyberattaques"
    ]
   },
   {
@@ -231,7 +291,7 @@
    },
    "blindspot_score": -0.143,
    "blindspot_for": null,
-   "divergence": 0.279,
+   "divergence": 0.28,
    "category": "culture",
    "terms_left": [
     "retour",
@@ -245,33 +305,33 @@
    ]
   },
   {
-   "title": "Le site de l’Assemblée nationale inaccessible après une cyberattaque",
-   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html",
-   "n_members": 60,
+   "title": "Finances publiques. Budgets 2027 : le Conseil constitutionnel valide l'essentiel des textes, la « taxe lapin » censurée",
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
+   "n_members": 52,
    "n_sources": 26,
    "counts": {
-    "left": 4,
-    "centre": 14,
-    "right": 8
+    "left": 6,
+    "centre": 11,
+    "right": 9
    },
    "style_counts": {
     "factuel": 14,
     "mixte": 9,
     "opinion": 3
    },
-   "blindspot_score": 0.333,
+   "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.43,
-   "category": "société",
+   "divergence": 0.336,
+   "category": "économie",
    "terms_left": [
-    "paiement amendes",
-    "fr",
-    "agirait pirate"
+    "contrats",
+    "publié",
+    "budget"
    ],
    "terms_right": [
-    "cyberattaque",
-    "assemblée nationale",
-    "assemblée"
+    "sages",
+    "budgets",
+    "état"
    ]
   },
   {
@@ -305,33 +365,33 @@
    ]
   },
   {
-   "title": "Intelligence artificielle, failles de sécurité… Pourquoi les cyberattaques se multiplient en France",
-   "url": "https://www.bfmtv.com/economie/replay-emissions/le-contre-pied/video-anthony-morel-face-a-etienne-bracq-cyber-faut-il-avoir-peur-pour-nos-comptes-en-banque-24-12_VN-202612240194.html",
-   "n_members": 62,
+   "title": "Remboursement maladie, prix du gaz et du tabac… ce qui change au 1er janvier 2027",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
+   "n_members": 64,
    "n_sources": 25,
    "counts": {
-    "left": 4,
-    "centre": 11,
+    "left": 5,
+    "centre": 10,
     "right": 10
    },
    "style_counts": {
-    "factuel": 14,
+    "factuel": 12,
     "mixte": 9,
-    "opinion": 2
+    "opinion": 4
    },
-   "blindspot_score": 0.429,
+   "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.874,
+   "divergence": 0.754,
    "category": "économie",
    "terms_left": [
-    "cyberattaques",
-    "état",
-    "menace"
+    "tva",
+    "tva canal",
+    "cinéma"
    ],
    "terms_right": [
-    "année",
-    "france",
-    "face"
+    "changements",
+    "nouvelle",
+    "er"
    ]
   },
   {
@@ -351,7 +411,7 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.634,
+   "divergence": 0.638,
    "category": "économie",
    "terms_left": [
     "etats-unis",
@@ -359,9 +419,9 @@
     "protégée"
    ],
    "terms_right": [
-    "trump",
     "camembert",
-    "donald"
+    "trump",
+    "bientôt"
    ]
   },
   {
@@ -381,7 +441,7 @@
    },
    "blindspot_score": 0.091,
    "blindspot_for": null,
-   "divergence": 0.245,
+   "divergence": 0.238,
    "category": "international",
    "terms_left": [
     "enquête",
@@ -392,6 +452,36 @@
     "aérien",
     "espace aérien",
     "espace"
+   ]
+  },
+  {
+   "title": "Tempête Éric : 63 départements de France en vigilance orange, les transports perturbés",
+   "url": "https://www.cnews.fr/monde/2026-12-28/etats-unis-les-images-impressionnantes-de-la-tempete-de-neige-qui-pris-au-piege",
+   "n_members": 76,
+   "n_sources": 24,
+   "counts": {
+    "left": 5,
+    "centre": 11,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 8,
+    "opinion": 2
+   },
+   "blindspot_score": 0.231,
+   "blindspot_for": null,
+   "divergence": 0.424,
+   "category": "environnement",
+   "terms_left": [
+    "devraient",
+    "supprimés",
+    "partie france"
+   ],
+   "terms_right": [
+    "éric",
+    "tempête éric",
+    "passage"
    ]
   },
   {
@@ -441,7 +531,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.391,
+   "divergence": 0.392,
    "category": "économie",
    "terms_left": [
     "grand",
@@ -455,39 +545,39 @@
    ]
   },
   {
-   "title": "Prix du tabac, titres-restaurants, revalorisation des pensions de base... Tout ce qui va changer dans votre quotidien le 1er janvier 2027",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-   "n_members": 55,
+   "title": "Près de 190 millions d'entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
+   "url": "https://www.bfmtv.com/economie/la-croissance-slovene-frole-les-4-en-2026-le-petit-pays-de-2-millions-d-habitants-est-sacre-economie-de-l-annee-par-the-economist-tandis-que-la-france-degringole-de-23-places-au-classement_AV-202612260082.html",
+   "n_members": 52,
    "n_sources": 24,
    "counts": {
     "left": 4,
-    "centre": 10,
-    "right": 10
+    "centre": 9,
+    "right": 11
    },
    "style_counts": {
-    "factuel": 12,
+    "factuel": 11,
     "mixte": 8,
-    "opinion": 4
+    "opinion": 5
    },
-   "blindspot_score": 0.429,
+   "blindspot_score": 0.467,
    "blindspot_for": null,
-   "divergence": 0.759,
+   "divergence": 0.7,
    "category": "économie",
    "terms_left": [
-    "tva",
-    "tva canal",
-    "cinéma"
+    "millions spectateurs",
+    "spectateurs",
+    "rapport"
    ],
    "terms_right": [
-    "année",
-    "nouvelle",
-    "euros"
+    "français",
+    "entrées",
+    "millions entrées"
    ]
   },
   {
    "title": "Après l’incursion d’un missile russe, la Finlande veut «contrer toutes les menaces aériennes»",
    "url": "https://www.europe1.fr/international/ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-1263521",
-   "n_members": 43,
+   "n_members": 45,
    "n_sources": 24,
    "counts": {
     "left": 3,
@@ -501,11 +591,11 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.852,
+   "divergence": 0.849,
    "category": "international",
    "terms_left": [
-    "missile",
     "europe",
+    "missile",
     "gaz"
    ],
    "terms_right": [
@@ -561,12 +651,12 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.379,
+   "divergence": 0.367,
    "category": "international",
    "terms_left": [
-    "pénétrer",
-    "osé pénétrer",
-    "pénétrer terrain"
+    "blessés",
+    "adolescente",
+    "morts blessés"
    ],
    "terms_right": [
     "bousculade concert",
@@ -577,7 +667,7 @@
   {
    "title": "Présidentielle 2027 : David Lisnard veut «rétablir le septennat, renouvelable une fois»",
    "url": "https://www.europe1.fr/politique/presidentielle-2027-pourquoi-les-favoris-des-sondages-de-decembre-ne-sont-pas-toujours-les-grands-gagnants-davril-1263575",
-   "n_members": 63,
+   "n_members": 65,
    "n_sources": 23,
    "counts": {
     "left": 3,
@@ -591,23 +681,23 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.628,
+   "divergence": 0.63,
    "category": "politique",
    "terms_left": [
+    "candidature",
     "fois",
-    "pouvoir",
-    "tente"
+    "pouvoir"
    ],
    "terms_right": [
+    "présidentielle",
     "septennat",
-    "gouvernement",
     "pen"
    ]
   },
   {
    "title": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
    "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-allemagne-italie-et-liban-les-informations-de-la-nuit_296510",
-   "n_members": 58,
+   "n_members": 60,
    "n_sources": 23,
    "counts": {
     "left": 3,
@@ -621,77 +711,77 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.763,
+   "divergence": 0.773,
    "category": "international",
    "terms_left": [
     "new",
-    "york",
-    "new york"
+    "new york",
+    "york"
    ],
    "terms_right": [
-    "guerre",
     "chine",
+    "guerre",
     "états-unis"
    ]
   },
   {
-   "title": "Près de 190 millions d'entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
-   "url": "https://www.bfmtv.com/economie/la-croissance-slovene-frole-les-4-en-2026-le-petit-pays-de-2-millions-d-habitants-est-sacre-economie-de-l-annee-par-the-economist-tandis-que-la-france-degringole-de-23-places-au-classement_AV-202612260082.html",
-   "n_members": 46,
+   "title": "Selon Trump, les dirigeants cubains “discutent”, mais la presse américaine pense qu’ils ne céderont pas",
+   "url": "https://www.humanite.fr/-/-/largentine-de-javier-milei-soutient-les-objectifs-de-trump",
+   "n_members": 60,
    "n_sources": 23,
    "counts": {
-    "left": 4,
-    "centre": 8,
-    "right": 11
+    "left": 3,
+    "centre": 11,
+    "right": 9
    },
    "style_counts": {
-    "factuel": 10,
-    "mixte": 8,
-    "opinion": 5
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 4
    },
-   "blindspot_score": 0.467,
+   "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.688,
-   "category": "culture",
+   "divergence": 0.734,
+   "category": "international",
    "terms_left": [
-    "millions spectateurs",
-    "spectateurs",
-    "meilleure année"
+    "conseil",
+    "militaire",
+    "devant"
    ],
    "terms_right": [
-    "entrées",
-    "français",
-    "millions entrées"
+    "américaines",
+    "frappes américaines",
+    "président"
    ]
   },
   {
-   "title": "Finances publiques. Budgets 2027 : le Conseil constitutionnel valide l'essentiel des textes, la « taxe lapin » censurée",
-   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
-   "n_members": 46,
+   "title": "Cyberattaques : Sébastien Lecornu veut \"accélérer\" la sécurisation de l'État face à une vague \"sans précédent\"",
+   "url": "https://www.tf1info.fr/societe/le-plan-vigipirate-maintenu-en-vigilance-renforcee-pour-la-periode-hiver-printemps-2027-2485365.html",
+   "n_members": 42,
    "n_sources": 23,
    "counts": {
-    "left": 4,
-    "centre": 11,
-    "right": 8
+    "left": 3,
+    "centre": 13,
+    "right": 7
    },
    "style_counts": {
-    "factuel": 14,
+    "factuel": 15,
     "mixte": 7,
-    "opinion": 2
+    "opinion": 1
    },
-   "blindspot_score": 0.333,
+   "blindspot_score": 0.4,
    "blindspot_for": null,
-   "divergence": 0.4,
-   "category": "économie",
+   "divergence": 0.645,
+   "category": "société",
    "terms_left": [
-    "budget",
-    "contrats",
-    "valide essentiel"
+    "france",
+    "services",
+    "chargée"
    ],
    "terms_right": [
-    "budgets",
-    "sages",
-    "état"
+    "présidentielle",
+    "sébastien lecornu",
+    "sébastien"
    ]
   },
   {
@@ -741,7 +831,7 @@
    },
    "blindspot_score": 0.556,
    "blindspot_for": null,
-   "divergence": 0.82,
+   "divergence": 0.821,
    "category": "international",
    "terms_left": [
     "prisonniers guerre",
@@ -771,7 +861,7 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.463,
+   "divergence": 0.46,
    "category": "politique",
    "terms_left": [
     "personnalités",
@@ -785,9 +875,39 @@
    ]
   },
   {
+   "title": "Incendie de Crans-Montana : un an après, l'enquête piétine et les familles ne décolèrent pas",
+   "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/24/incendie-de-crans-montana-un-an-apres-la-dilution-des-responsabilites-au-coeur-de-l-enquete",
+   "n_members": 63,
+   "n_sources": 22,
+   "counts": {
+    "left": 3,
+    "centre": 13,
+    "right": 6
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 6,
+    "opinion": 2
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.545,
+   "category": "faits-divers",
+   "terms_left": [
+    "ski suisse",
+    "ski",
+    "station ski"
+   ],
+   "terms_right": [
+    "constellation",
+    "drame",
+    "an"
+   ]
+  },
+  {
    "title": "Trois jours avant l'arrivée des démocrates au Congrès, Donald Trump va-t-il encore frapper Cuba ?",
    "url": "https://www.leparisien.fr/international/etats-unis/cuba-alors-que-trump-promet-une-decision-dans-les-prochaines-semaines-les-democrates-et-certains-republicains-salarment-27-12-2026-I35FDYVB5FDRFD273P5FMOGQRU.php",
-   "n_members": 59,
+   "n_members": 61,
    "n_sources": 22,
    "counts": {
     "left": 3,
@@ -801,23 +921,23 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.696,
+   "divergence": 0.686,
    "category": "international",
    "terms_left": [
     "france",
-    "dénonce",
+    "cubaine",
     "bombardements"
    ],
    "terms_right": [
-    "américaine",
-    "américain",
-    "qu"
+    "congrès",
+    "castriste",
+    "américaine"
    ]
   },
   {
    "title": "Le nombre de migrants morts en tentant de rejoindre l’Espagne depuis l’Afrique a presque doublé en un an",
    "url": "https://www.leparisien.fr/societe/sante/ebola-le-kenya-declare-la-fin-de-sa-premiere-epidemie-qui-a-fait-deux-morts-sur-neuf-cas-confirmes-23-12-2026-6M725JP5FVHE5OEBBDL7WFZNU4.php",
-   "n_members": 54,
+   "n_members": 55,
    "n_sources": 22,
    "counts": {
     "left": 5,
@@ -831,7 +951,7 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.893,
+   "divergence": 0.897,
    "category": "international",
    "terms_left": [
     "morts",
@@ -842,36 +962,6 @@
     "personnes",
     "noël",
     "vie"
-   ]
-  },
-  {
-   "title": "Cyberattaques : Sébastien Lecornu veut \"accélérer\" la sécurisation de l'État face à une vague \"sans précédent\"",
-   "url": "https://www.tf1info.fr/societe/le-plan-vigipirate-maintenu-en-vigilance-renforcee-pour-la-periode-hiver-printemps-2027-2485365.html",
-   "n_members": 38,
-   "n_sources": 22,
-   "counts": {
-    "left": 3,
-    "centre": 12,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 7,
-    "opinion": 1
-   },
-   "blindspot_score": 0.4,
-   "blindspot_for": null,
-   "divergence": 0.632,
-   "category": "politique",
-   "terms_left": [
-    "france",
-    "services",
-    "cybersécurité"
-   ],
-   "terms_right": [
-    "sébastien lecornu",
-    "sébastien",
-    "lecornu"
    ]
   },
   {
@@ -891,17 +981,17 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.218,
+   "divergence": 0.206,
    "category": "faits-divers",
    "terms_left": [
+    "valentin meurthe-et-moselle",
     "disparu",
-    "disparu nuit",
-    "nuit"
+    "mort adolescente"
    ],
    "terms_right": [
     "ans",
-    "rhin",
-    "marne rhin"
+    "disparition",
+    "jours"
    ]
   },
   {
@@ -921,17 +1011,17 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.545,
+   "divergence": 0.552,
    "category": "société",
    "terms_left": [
     "nouveau",
-    "ministère",
-    "homme"
+    "homme",
+    "ministère"
    ],
    "terms_right": [
     "suspendu",
-    "ligne",
-    "télépaiement"
+    "données",
+    "ligne"
    ]
   },
   {
@@ -951,17 +1041,47 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.562,
+   "divergence": 0.552,
    "category": "international",
    "terms_left": [
     "etats-unis",
     "havane",
-    "armée"
+    "avions"
    ],
    "terms_right": [
     "cuba",
     "états-unis",
-    "trump"
+    "face"
+   ]
+  },
+  {
+   "title": "Pourquoi certaines places de parking vont-elles disparaître à partir du 1ᵉʳ janvier 2027 ?",
+   "url": "https://www.ladepeche.fr/2026/12/22/assurances-quelle-est-cette-taxe-qui-va-augmenter-de-plus-de-30-des-le-1er-janvier-2027-pour-tous-les-assures-13716046.php",
+   "n_members": 60,
+   "n_sources": 21,
+   "counts": {
+    "left": 4,
+    "centre": 9,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 7,
+    "opinion": 2
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.729,
+   "category": "économie",
+   "terms_left": [
+    "gaz",
+    "entrera vigueur",
+    "entrera"
+   ],
+   "terms_right": [
+    "nouvelle",
+    "partir",
+    "taxe"
    ]
   },
   {
@@ -989,69 +1109,39 @@
     "dette france"
    ],
    "terms_right": [
-    "dollars",
     "nord",
+    "dollars",
     "corée nord"
    ]
   },
   {
-   "title": "A partir du 1er janvier, le stationnement devient interdit à proximité des passages piétons pour améliorer la visibilité",
-   "url": "https://www.ladepeche.fr/2026/12/22/assurances-quelle-est-cette-taxe-qui-va-augmenter-de-plus-de-30-des-le-1er-janvier-2027-pour-tous-les-assures-13716046.php",
-   "n_members": 59,
-   "n_sources": 21,
+   "title": "Grippe, Covid, bronchiolite... Les urgences sous pression face à une triple épidémie hivernale",
+   "url": "https://information.tv5monde.com/international/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve-2850268",
+   "n_members": 58,
+   "n_sources": 20,
    "counts": {
-    "left": 4,
-    "centre": 9,
-    "right": 8
+    "left": 3,
+    "centre": 11,
+    "right": 6
    },
    "style_counts": {
-    "factuel": 12,
-    "mixte": 7,
-    "opinion": 2
+    "factuel": 13,
+    "mixte": 6,
+    "opinion": 1
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.737,
-   "category": "économie",
+   "divergence": 0.633,
+   "category": "société",
    "terms_left": [
-    "taxe logements",
-    "gaz",
-    "entrera vigueur"
+    "prise",
+    "charge",
+    "prise charge"
    ],
    "terms_right": [
-    "nouvelle",
-    "partir",
-    "qu"
-   ]
-  },
-  {
-   "title": "Selon Trump, les dirigeants cubains “discutent”, mais la presse américaine pense qu’ils ne céderont pas",
-   "url": "https://www.humanite.fr/-/-/largentine-de-javier-milei-soutient-les-objectifs-de-trump",
-   "n_members": 54,
-   "n_sources": 21,
-   "counts": {
-    "left": 3,
-    "centre": 10,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 6,
-    "opinion": 3
-   },
-   "blindspot_score": 0.455,
-   "blindspot_for": null,
-   "divergence": 0.747,
-   "category": "international",
-   "terms_left": [
-    "états-unis",
-    "qu",
-    "gouvernement"
-   ],
-   "terms_right": [
-    "américaines",
-    "île",
-    "frappes américaines"
+    "grippe",
+    "remboursés",
+    "bronchiolite"
    ]
   },
   {
@@ -1077,108 +1167,34 @@
    "terms_right": []
   },
   {
-   "title": "Que sait-on des trois cas de Mers-CoV détectés en Chine ?",
-   "url": "https://sante.lefigaro.fr/social/sante-publique/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms-20261220",
-   "n_members": 48,
+   "title": "Un narcotrafiquant français remis en liberté après une erreur des magistrats est introuvable",
+   "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html",
+   "n_members": 55,
    "n_sources": 20,
    "counts": {
     "left": 3,
-    "centre": 11,
-    "right": 6
+    "centre": 8,
+    "right": 9
    },
    "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 2
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.292,
-   "category": "société",
-   "terms_left": [
-    "ans",
-    "détectés chine",
-    "sait"
-   ],
-   "terms_right": [
-    "cas",
-    "suisse cas",
-    "cas contacts"
-   ]
-  },
-  {
-   "title": "Lettres codées, manuscrits antiques... L'intelligence artificielle révèle des siècles d'histoire",
-   "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/quelques-semaines-apres-mistral-large-4-mistral-ai-lance-deux-nouveaux-modeles-dia-baptises-nemochonk-16e7121a-fa29-11f1-bc35-f5b0b2963f67",
-   "n_members": 40,
-   "n_sources": 20,
-   "counts": {
-    "left": 3,
-    "centre": 9,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 11,
+    "factuel": 10,
     "mixte": 6,
-    "opinion": 3
+    "opinion": 4
    },
-   "blindspot_score": 0.455,
+   "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.919,
-   "category": "sciences-tech",
-   "terms_left": [],
-   "terms_right": []
-  },
-  {
-   "title": "Nouvel An 2027 : vents jusqu’à 100 km/h, 18 °C près de la Méditerranée, arrivée de la tempête Eric… Quel temps va-t-il faire pour le dernier jour de l'année ?",
-   "url": "https://www.tf1info.fr/meteo/quel-temps-pour-noel-decouvrez-les-previsions-pour-le-reveillon-et-la-journee-du-25-2484178.html",
-   "n_members": 65,
-   "n_sources": 19,
-   "counts": {
-    "left": 3,
-    "centre": 9,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.4,
-   "blindspot_for": null,
-   "divergence": 0.986,
-   "category": "environnement",
+   "divergence": 0.412,
+   "category": "faits-divers",
    "terms_left": [
-    "soir",
-    "disparition",
-    "joy"
+    "détention",
+    "drogue",
+    "maire saint-etienne"
    ],
    "terms_right": [
-    "noël",
-    "jusqu",
-    "fin"
+    "ans",
+    "libéré",
+    "prison"
    ]
-  },
-  {
-   "title": "Un homme tué par balles à Valence, trois personnes en garde à vue",
-   "url": "https://www.franceinfo.fr/faits-divers/une-vague-fauche-de-nombreux-passants-sur-le-front-de-mer-a-anglet-15-personnes-ont-ete-legerement-blessees_8343314.html",
-   "n_members": 61,
-   "n_sources": 19,
-   "counts": {
-    "left": 2,
-    "centre": 10,
-    "right": 7
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.556,
-   "blindspot_for": null,
-   "divergence": 0.791,
-   "category": "faits-divers",
-   "terms_left": [],
-   "terms_right": []
   }
  ]
 }
