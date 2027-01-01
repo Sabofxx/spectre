@@ -1,13 +1,13 @@
 {
  "week": "2026-W53",
- "generated_at": "2027-01-01T11:36:48+00:00",
+ "generated_at": "2027-01-01T19:15:00+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
    "title": "DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane",
    "url": "https://www.tf1info.fr/international/video-c-est-toujours-tres-flou-mais-suffisamment-concret-une-operation-americaine-a-cuba-est-elle-deja-prevue-2483731.html",
-   "n_members": 502,
+   "n_members": 510,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -21,17 +21,17 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.279,
+   "divergence": 0.278,
    "category": "international",
    "terms_left": [
     "etats-unis",
-    "bombardement",
-    "force"
+    "bombardements",
+    "bombardement"
    ],
    "terms_right": [
     "américaines cuba",
-    "frappes américaines",
-    "américaines"
+    "américaines",
+    "frappes américaines"
    ]
   },
   {
@@ -125,6 +125,36 @@
    ]
   },
   {
+   "title": "Derniers vœux: Emmanuel Macron concède ne \"pas avoir tout réussi\" et \"en prend sa part\"",
+   "url": "https://www.leparisien.fr/politique/emmanuel-macron-prononcera-ses-derniers-voeux-jeudi-a-20-heures-28-12-2026-UPEWMVPQSJF77MI56ILAW5FC2U.php",
+   "n_members": 95,
+   "n_sources": 28,
+   "counts": {
+    "left": 6,
+    "centre": 13,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 8,
+    "opinion": 5
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.329,
+   "category": "politique",
+   "terms_left": [
+    "déclaré",
+    "exercice",
+    "ans"
+   ],
+   "terms_right": [
+    "état",
+    "présidentielle",
+    "défendre bilan"
+   ]
+  },
+  {
    "title": "Liban : le chef militaire du Hezbollah tué dans une frappe israélienne",
    "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
    "n_members": 93,
@@ -185,9 +215,9 @@
    ]
   },
   {
-   "title": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
+   "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
    "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 254,
+   "n_members": 256,
    "n_sources": 27,
    "counts": {
     "left": 6,
@@ -201,7 +231,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.226,
+   "divergence": 0.225,
    "category": "international",
    "terms_left": [
     "direct",
@@ -211,43 +241,43 @@
    "terms_right": [
     "kiev",
     "frappes",
-    "russe"
+    "ukraine kiev"
    ]
   },
   {
-   "title": "Derniers vœux: Emmanuel Macron concède ne \"pas avoir tout réussi\" et \"en prend sa part\"",
-   "url": "https://www.leparisien.fr/politique/emmanuel-macron-prononcera-ses-derniers-voeux-jeudi-a-20-heures-28-12-2026-UPEWMVPQSJF77MI56ILAW5FC2U.php",
-   "n_members": 90,
+   "title": "Tempête Éric : 67 départements en vigilance orange, des vents à 140 km/h attendus ce vendredi",
+   "url": "https://www.cnews.fr/monde/2026-12-28/etats-unis-les-images-impressionnantes-de-la-tempete-de-neige-qui-pris-au-piege",
+   "n_members": 149,
    "n_sources": 27,
    "counts": {
     "left": 6,
-    "centre": 13,
-    "right": 8
+    "centre": 12,
+    "right": 9
    },
    "style_counts": {
     "factuel": 15,
-    "mixte": 8,
-    "opinion": 4
+    "mixte": 9,
+    "opinion": 3
    },
-   "blindspot_score": 0.143,
+   "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.33,
-   "category": "politique",
+   "divergence": 0.374,
+   "category": "environnement",
    "terms_left": [
-    "ans",
-    "déclaré",
-    "histoire jugera"
+    "eric",
+    "tempête eric",
+    "tempêtes"
    ],
    "terms_right": [
-    "état",
-    "présidentielle",
-    "défendre bilan"
+    "éric",
+    "tempête éric",
+    "passage"
    ]
   },
   {
    "title": "La question pas si bête : Pourquoi les cyberattaques se multiplient ?",
    "url": "https://www.bfmtv.com/economie/replay-emissions/le-contre-pied/video-anthony-morel-face-a-etienne-bracq-cyber-faut-il-avoir-peur-pour-nos-comptes-en-banque-24-12_VN-202612240194.html",
-   "n_members": 64,
+   "n_members": 65,
    "n_sources": 27,
    "counts": {
     "left": 4,
@@ -261,17 +291,47 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.879,
+   "divergence": 0.872,
    "category": "économie",
    "terms_left": [
-    "cyberattaques",
     "état",
+    "cyberattaques",
     "menace"
    ],
    "terms_right": [
     "année",
     "france",
     "face"
+   ]
+  },
+  {
+   "title": "L'UE met fin à ses importations de GNL russe",
+   "url": "https://www.europe1.fr/international/ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-1263521",
+   "n_members": 61,
+   "n_sources": 27,
+   "counts": {
+    "left": 3,
+    "centre": 15,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 18,
+    "mixte": 7,
+    "opinion": 2
+   },
+   "blindspot_score": 0.5,
+   "blindspot_for": null,
+   "divergence": 0.808,
+   "category": "international",
+   "terms_left": [
+    "nouvel an",
+    "missile",
+    "ukrainien"
+   ],
+   "terms_right": [
+    "russe",
+    "gnl",
+    "er"
    ]
   },
   {
@@ -291,17 +351,17 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.451,
+   "divergence": 0.46,
    "category": "société",
    "terms_left": [
     "données",
-    "cyberattaque site",
-    "paiement amendes"
+    "paiement amendes",
+    "site assemblée"
    ],
    "terms_right": [
     "cyberattaques",
-    "gouv",
-    "jusqu"
+    "jusqu",
+    "cadastre"
    ]
   },
   {
@@ -337,7 +397,7 @@
   {
    "title": "Cyberattaques : Sébastien Lecornu veut \"accélérer\" la sécurisation de l'État face à une vague \"sans précédent\"",
    "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-chine-une-cyberattaque-dop%C3%A9e-%C3%A0-l-ia-vise-plus-d-une-cinquantaine-de-soci%C3%A9t%C3%A9s",
-   "n_members": 60,
+   "n_members": 61,
    "n_sources": 26,
    "counts": {
     "left": 3,
@@ -351,12 +411,12 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.672,
+   "divergence": 0.67,
    "category": "société",
    "terms_left": [
     "services",
     "france",
-    "numérique"
+    "chargée"
    ],
    "terms_right": [
     "sébastien lecornu",
@@ -381,7 +441,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.337,
+   "divergence": 0.336,
    "category": "économie",
    "terms_left": [
     "contrats",
@@ -395,33 +455,33 @@
    ]
   },
   {
-   "title": "Tempête Éric : 67 départements en vigilance orange, des vents à 140 km/h attendus ce vendredi",
-   "url": "https://www.cnews.fr/monde/2026-12-28/etats-unis-les-images-impressionnantes-de-la-tempete-de-neige-qui-pris-au-piege",
+   "title": "DIRECT. \"Aujourd’hui, j’ai peur d’une simple bougie\": une rescapée de l’incendie de Crans-Montana témoigne lors des hommages en Suisse",
+   "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/24/incendie-de-crans-montana-un-an-apres-la-dilution-des-responsabilites-au-coeur-de-l-enquete",
    "n_members": 118,
    "n_sources": 25,
    "counts": {
-    "left": 5,
-    "centre": 11,
-    "right": 9
+    "left": 4,
+    "centre": 15,
+    "right": 6
    },
    "style_counts": {
-    "factuel": 14,
-    "mixte": 8,
-    "opinion": 3
+    "factuel": 16,
+    "mixte": 7,
+    "opinion": 2
    },
-   "blindspot_score": 0.286,
+   "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.398,
-   "category": "environnement",
+   "divergence": 0.436,
+   "category": "international",
    "terms_left": [
-    "eric",
-    "tempête eric",
-    "limiter déplacements"
+    "crans-montana an",
+    "mort",
+    "avancer"
    ],
    "terms_right": [
-    "éric",
-    "tempête éric",
-    "passage"
+    "vie",
+    "constellation",
+    "crans-montana suisse"
    ]
   },
   {
@@ -457,7 +517,7 @@
   {
    "title": "Remboursement maladie, prix du gaz et du tabac… ce qui change au 1er janvier 2027",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-   "n_members": 68,
+   "n_members": 70,
    "n_sources": 25,
    "counts": {
     "left": 5,
@@ -471,7 +531,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.729,
+   "divergence": 0.73,
    "category": "économie",
    "terms_left": [
     "tva canal",
@@ -479,9 +539,39 @@
     "cinéma"
    ],
    "terms_right": [
-    "changements",
     "er",
-    "nouvelle"
+    "assurance",
+    "euros"
+   ]
+  },
+  {
+   "title": "Près de 190 millions d'entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
+   "url": "https://www.bfmtv.com/economie/la-croissance-slovene-frole-les-4-en-2026-le-petit-pays-de-2-millions-d-habitants-est-sacre-economie-de-l-annee-par-the-economist-tandis-que-la-france-degringole-de-23-places-au-classement_AV-202612260082.html",
+   "n_members": 59,
+   "n_sources": 25,
+   "counts": {
+    "left": 4,
+    "centre": 9,
+    "right": 12
+   },
+   "style_counts": {
+    "factuel": 11,
+    "mixte": 8,
+    "opinion": 6
+   },
+   "blindspot_score": 0.5,
+   "blindspot_for": null,
+   "divergence": 0.695,
+   "category": "culture",
+   "terms_left": [
+    "millions spectateurs",
+    "spectateurs",
+    "meilleure année"
+   ],
+   "terms_right": [
+    "entrées",
+    "ia",
+    "millions entrées"
    ]
   },
   {
@@ -512,36 +602,6 @@
     "camembert",
     "trump",
     "bientôt"
-   ]
-  },
-  {
-   "title": "DIRECT. \"Aujourd’hui, j’ai peur d’une simple bougie\": une rescapée de l’incendie de Crans-Montana témoigne lors des hommages en Suisse",
-   "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/24/incendie-de-crans-montana-un-an-apres-la-dilution-des-responsabilites-au-coeur-de-l-enquete",
-   "n_members": 98,
-   "n_sources": 24,
-   "counts": {
-    "left": 3,
-    "centre": 15,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 6,
-    "opinion": 2
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.447,
-   "category": "international",
-   "terms_left": [
-    "mort",
-    "mort personnes",
-    "crans-montana an"
-   ],
-   "terms_right": [
-    "jour",
-    "crans-montana suisse",
-    "bar constellation"
    ]
   },
   {
@@ -621,7 +681,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.391,
+   "divergence": 0.392,
    "category": "économie",
    "terms_left": [
     "grand",
@@ -632,66 +692,6 @@
     "bhv",
     "bhv marais",
     "marais"
-   ]
-  },
-  {
-   "title": "Près de 190 millions d'entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
-   "url": "https://www.bfmtv.com/economie/la-croissance-slovene-frole-les-4-en-2026-le-petit-pays-de-2-millions-d-habitants-est-sacre-economie-de-l-annee-par-the-economist-tandis-que-la-france-degringole-de-23-places-au-classement_AV-202612260082.html",
-   "n_members": 58,
-   "n_sources": 24,
-   "counts": {
-    "left": 4,
-    "centre": 9,
-    "right": 11
-   },
-   "style_counts": {
-    "factuel": 11,
-    "mixte": 8,
-    "opinion": 5
-   },
-   "blindspot_score": 0.467,
-   "blindspot_for": null,
-   "divergence": 0.701,
-   "category": "économie",
-   "terms_left": [
-    "millions spectateurs",
-    "spectateurs",
-    "meilleure année"
-   ],
-   "terms_right": [
-    "entrées",
-    "ia",
-    "millions entrées"
-   ]
-  },
-  {
-   "title": "Fin du GNL russe : TotalEnergies pourra toujours vendre en Europe",
-   "url": "https://www.europe1.fr/international/ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-1263521",
-   "n_members": 55,
-   "n_sources": 24,
-   "counts": {
-    "left": 3,
-    "centre": 13,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 16,
-    "mixte": 7,
-    "opinion": 1
-   },
-   "blindspot_score": 0.455,
-   "blindspot_for": null,
-   "divergence": 0.823,
-   "category": "international",
-   "terms_left": [
-    "nouvel an",
-    "ukrainien",
-    "direct"
-   ],
-   "terms_right": [
-    "russe",
-    "france",
-    "er"
    ]
   },
   {
@@ -745,8 +745,8 @@
    "category": "international",
    "terms_left": [
     "osé pénétrer",
-    "pénétrer",
-    "pénétrer terrain"
+    "pénétrer terrain",
+    "pénétrer"
    ],
    "terms_right": [
     "bousculade concert",
@@ -771,7 +771,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.6,
+   "divergence": 0.599,
    "category": "politique",
    "terms_left": [
     "fois",
@@ -779,9 +779,9 @@
     "guadeloupe teddy"
    ],
    "terms_right": [
-    "présidentielle",
     "place",
-    "grand"
+    "politique",
+    "présidentielle"
    ]
   },
   {
@@ -801,17 +801,17 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.748,
+   "divergence": 0.731,
    "category": "international",
    "terms_left": [
-    "conseil",
-    "sécurité",
-    "devant"
+    "politique",
+    "washington",
+    "discussions"
    ],
    "terms_right": [
     "trump",
-    "américaines",
-    "président"
+    "donald",
+    "donald trump"
    ]
   },
   {
@@ -831,23 +831,23 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.757,
+   "divergence": 0.778,
    "category": "international",
    "terms_left": [
+    "gaza",
     "new",
-    "york",
-    "new york"
+    "york"
    ],
    "terms_right": [
     "chine",
     "guerre",
-    "états-unis"
+    "trêve"
    ]
   },
   {
    "title": "Le président américain Donald Trump envisagerait une nouvelle série de frappes sur l'Iran",
    "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine",
-   "n_members": 57,
+   "n_members": 61,
    "n_sources": 23,
    "counts": {
     "left": 4,
@@ -861,17 +861,17 @@
    },
    "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.569,
+   "divergence": 0.572,
    "category": "international",
    "terms_left": [
-    "chine",
     "ans",
-    "américain"
+    "loi",
+    "chine"
    ],
    "terms_right": [
-    "année",
     "iran",
-    "cuba"
+    "téhéran",
+    "année"
    ]
   },
   {
@@ -925,13 +925,13 @@
    "category": "international",
    "terms_left": [
     "prisonniers guerre",
-    "russes",
-    "guerre"
+    "prisonniers",
+    "russes"
    ],
    "terms_right": [
     "noël",
     "pape",
-    "trump"
+    "léon"
    ]
   },
   {
@@ -951,7 +951,7 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.454,
+   "divergence": 0.453,
    "category": "politique",
    "terms_left": [
     "personnalités",
@@ -963,6 +963,28 @@
     "teddy riner",
     "teddy"
    ]
+  },
+  {
+   "title": "«Des gens qui ont fait des sacrifices» : à Lyon, l'entrée en vigueur de la surtaxe sur les logements vacants fait grincer des dents",
+   "url": "https://www.ladepeche.fr/2026/12/22/assurances-quelle-est-cette-taxe-qui-va-augmenter-de-plus-de-30-des-le-1er-janvier-2027-pour-tous-les-assures-13716046.php",
+   "n_members": 63,
+   "n_sources": 22,
+   "counts": {
+    "left": 4,
+    "centre": 10,
+    "right": 8
+   },
+   "style_counts": {
+    "factuel": 12,
+    "mixte": 8,
+    "opinion": 2
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.721,
+   "category": "économie",
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Trois jours avant l'arrivée des démocrates au Congrès, Donald Trump va-t-il encore frapper Cuba ?",
@@ -981,17 +1003,17 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.699,
+   "divergence": 0.704,
    "category": "international",
    "terms_left": [
     "dénonce",
-    "cubaine",
-    "france"
+    "américaines",
+    "frappes américaines"
    ],
    "terms_right": [
     "démocrates",
     "congrès",
-    "île"
+    "jours"
    ]
   },
   {
@@ -1011,7 +1033,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.751,
+   "divergence": 0.753,
    "category": "culture",
    "terms_left": [
     "films",
@@ -1041,18 +1063,40 @@
    },
    "blindspot_score": 0.0,
    "blindspot_for": null,
-   "divergence": 0.897,
+   "divergence": 0.906,
    "category": "international",
    "terms_left": [
     "morts",
     "rdc",
-    "année"
+    "an"
    ],
    "terms_right": [
     "personnes",
-    "noël",
-    "vie"
+    "vie",
+    "noël"
    ]
+  },
+  {
+   "title": "Bonne nouvelle pour les familles : pourquoi 2027 sera l'année idéale pour donner de l'argent à ses proches",
+   "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
+   "n_members": 46,
+   "n_sources": 22,
+   "counts": {
+    "left": 2,
+    "centre": 10,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 10,
+    "mixte": 7,
+    "opinion": 5
+   },
+   "blindspot_score": 0.667,
+   "blindspot_for": "gauche",
+   "divergence": null,
+   "category": "économie",
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : le corps découvert dans le canal est « très probablement » celui de l’adolescente",
@@ -1071,12 +1115,12 @@
    },
    "blindspot_score": 0.273,
    "blindspot_for": null,
-   "divergence": 0.21,
+   "divergence": 0.205,
    "category": "faits-divers",
    "terms_left": [
-    "nuit",
-    "disparu",
-    "valentin meurthe-et-moselle"
+    "valentin meurthe-et-moselle",
+    "mort adolescente",
+    "mort"
    ],
    "terms_right": [
     "disparition",
@@ -1101,7 +1145,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.509,
+   "divergence": 0.508,
    "category": "société",
    "terms_left": [
     "nouveau",
@@ -1112,36 +1156,6 @@
     "suspendu",
     "accès",
     "site"
-   ]
-  },
-  {
-   "title": "«Des gens qui ont fait des sacrifices» : à Lyon, l'entrée en vigueur de la surtaxe sur les logements vacants fait grincer des dents",
-   "url": "https://www.ladepeche.fr/2026/12/22/assurances-quelle-est-cette-taxe-qui-va-augmenter-de-plus-de-30-des-le-1er-janvier-2027-pour-tous-les-assures-13716046.php",
-   "n_members": 61,
-   "n_sources": 21,
-   "counts": {
-    "left": 4,
-    "centre": 9,
-    "right": 8
-   },
-   "style_counts": {
-    "factuel": 12,
-    "mixte": 7,
-    "opinion": 2
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.721,
-   "category": "économie",
-   "terms_left": [
-    "entrera vigueur",
-    "gaz",
-    "entrera"
-   ],
-   "terms_right": [
-    "nouvelle",
-    "partir",
-    "émeutes"
    ]
   },
   {
@@ -1172,36 +1186,6 @@
     "cuba",
     "états-unis",
     "face"
-   ]
-  },
-  {
-   "title": "La Corée du Nord a volé le montant record de 7 milliards de dollars en cryptomonnaies en 2026, selon Séoul",
-   "url": "https://www.sudouest.fr/ile-de-france/paris/feu-vert-de-l-europe-a-un-projet-d-aide-publique-a-la-poste-a-hauteur-de-3-milliards-d-euros-32000111.php",
-   "n_members": 59,
-   "n_sources": 21,
-   "counts": {
-    "left": 3,
-    "centre": 9,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 5,
-    "opinion": 3
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.512,
-   "category": "économie",
-   "terms_left": [
-    "gouvernement",
-    "accuse",
-    "dette france"
-   ],
-   "terms_right": [
-    "dollars",
-    "nord",
-    "corée nord"
    ]
   }
  ]
