@@ -1,13 +1,13 @@
 {
  "week": "2026-W53",
- "generated_at": "2027-01-02T07:23:34+00:00",
+ "generated_at": "2027-01-02T14:44:44+00:00",
  "license": "CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Spectre (https://sabofxx.github.io/spectre/)",
  "clusters": [
   {
-   "title": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump",
+   "title": "Frappes américaines à Cuba : un rapport de la CIA contredit Donald Trump sur la puissance des drones cubains",
    "url": "https://www.tf1info.fr/international/video-c-est-toujours-tres-flou-mais-suffisamment-concret-une-operation-americaine-a-cuba-est-elle-deja-prevue-2483731.html",
-   "n_members": 511,
+   "n_members": 512,
    "n_sources": 37,
    "counts": {
     "left": 7,
@@ -21,17 +21,17 @@
    },
    "blindspot_score": 0.3,
    "blindspot_for": null,
-   "divergence": 0.29,
+   "divergence": 0.287,
    "category": "international",
    "terms_left": [
     "etats-unis",
     "bombardement",
-    "force"
+    "sécurité"
    ],
    "terms_right": [
     "américaines cuba",
     "américaines",
-    "frappes"
+    "frappes américaines"
    ]
   },
   {
@@ -81,17 +81,77 @@
    },
    "blindspot_score": 0.25,
    "blindspot_for": null,
-   "divergence": 0.379,
+   "divergence": 0.373,
    "category": "société",
    "terms_left": [
+    "gouvernement",
     "vie",
-    "donne",
-    "espoir"
+    "donne"
    ],
    "terms_right": [
-    "maladie",
-    "has",
-    "assurance maladie"
+    "vitraux",
+    "notre-dame",
+    "mois"
+   ]
+  },
+  {
+   "title": "Moyen-Orient: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+   "n_members": 86,
+   "n_sources": 29,
+   "counts": {
+    "left": 5,
+    "centre": 13,
+    "right": 11
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 9,
+    "opinion": 5
+   },
+   "blindspot_score": 0.375,
+   "blindspot_for": null,
+   "divergence": 0.515,
+   "category": "international",
+   "terms_left": [
+    "eisenkot",
+    "site",
+    "gadi"
+   ],
+   "terms_right": [
+    "cibles",
+    "israélienne",
+    "opération"
+   ]
+  },
+  {
+   "title": "DIRECT. Tempête Éric: 52.000 foyers privés d’électricité, la Bretagne et les Pays-de-la-Loire particulièrement touchés",
+   "url": "https://www.cnews.fr/monde/2026-12-28/etats-unis-les-images-impressionnantes-de-la-tempete-de-neige-qui-pris-au-piege",
+   "n_members": 187,
+   "n_sources": 28,
+   "counts": {
+    "left": 6,
+    "centre": 13,
+    "right": 9
+   },
+   "style_counts": {
+    "factuel": 15,
+    "mixte": 10,
+    "opinion": 3
+   },
+   "blindspot_score": 0.2,
+   "blindspot_for": null,
+   "divergence": 0.366,
+   "category": "environnement",
+   "terms_left": [
+    "eric",
+    "tempête eric",
+    "tempêtes"
+   ],
+   "terms_right": [
+    "éric",
+    "tempête éric",
+    "pluie"
    ]
   },
   {
@@ -127,7 +187,7 @@
   {
    "title": "Derniers vœux: Emmanuel Macron concède ne \"pas avoir tout réussi\" et \"en prend sa part\"",
    "url": "https://www.leparisien.fr/politique/emmanuel-macron-prononcera-ses-derniers-voeux-jeudi-a-20-heures-28-12-2026-UPEWMVPQSJF77MI56ILAW5FC2U.php",
-   "n_members": 96,
+   "n_members": 97,
    "n_sources": 28,
    "counts": {
     "left": 6,
@@ -141,7 +201,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.328,
+   "divergence": 0.305,
    "category": "politique",
    "terms_left": [
     "déclaré",
@@ -150,8 +210,8 @@
    ],
    "terms_right": [
     "état",
-    "présidentielle",
-    "défendre bilan"
+    "année",
+    "présidentielle"
    ]
   },
   {
@@ -217,7 +277,7 @@
   {
    "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
    "url": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
-   "n_members": 258,
+   "n_members": 263,
    "n_sources": 27,
    "counts": {
     "left": 6,
@@ -231,7 +291,7 @@
    },
    "blindspot_score": 0.077,
    "blindspot_for": null,
-   "divergence": 0.217,
+   "divergence": 0.212,
    "category": "international",
    "terms_left": [
     "direct",
@@ -245,39 +305,9 @@
    ]
   },
   {
-   "title": "Tempête Éric : 67 départements en vigilance orange, des vents à 140 km/h attendus ce vendredi",
-   "url": "https://www.cnews.fr/monde/2026-12-28/etats-unis-les-images-impressionnantes-de-la-tempete-de-neige-qui-pris-au-piege",
-   "n_members": 179,
-   "n_sources": 27,
-   "counts": {
-    "left": 6,
-    "centre": 12,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 15,
-    "mixte": 9,
-    "opinion": 3
-   },
-   "blindspot_score": 0.2,
-   "blindspot_for": null,
-   "divergence": 0.366,
-   "category": "environnement",
-   "terms_left": [
-    "eric",
-    "tempête eric",
-    "tempêtes"
-   ],
-   "terms_right": [
-    "éric",
-    "tempête éric",
-    "pluie"
-   ]
-  },
-  {
-   "title": "La question pas si bête : Pourquoi les cyberattaques se multiplient ?",
+   "title": "Cyberattaques: l'IA «identifie l'aiguille dans la botte de foin, c'est-à-dire le point de faiblesse»",
    "url": "https://www.bfmtv.com/economie/replay-emissions/le-contre-pied/video-anthony-morel-face-a-etienne-bracq-cyber-faut-il-avoir-peur-pour-nos-comptes-en-banque-24-12_VN-202612240194.html",
-   "n_members": 65,
+   "n_members": 66,
    "n_sources": 27,
    "counts": {
     "left": 4,
@@ -291,7 +321,7 @@
    },
    "blindspot_score": 0.429,
    "blindspot_for": null,
-   "divergence": 0.872,
+   "divergence": 0.867,
    "category": "économie",
    "terms_left": [
     "état",
@@ -321,12 +351,12 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.808,
+   "divergence": 0.814,
    "category": "international",
    "terms_left": [
+    "nouvel",
     "nouvel an",
-    "missile",
-    "ukrainien"
+    "missile"
    ],
    "terms_right": [
     "russe",
@@ -351,17 +381,77 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.454,
+   "divergence": 0.437,
    "category": "société",
    "terms_left": [
+    "paiement amendes",
     "données",
-    "site assemblée",
-    "paiement amendes"
+    "cyberattaque"
    ],
    "terms_right": [
     "cyberattaques",
     "jusqu",
-    "cadastre"
+    "parcoursup"
+   ]
+  },
+  {
+   "title": "Remboursement maladie, prix du gaz et du tabac… ce qui change au 1er janvier 2027",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
+   "n_members": 74,
+   "n_sources": 26,
+   "counts": {
+    "left": 5,
+    "centre": 11,
+    "right": 10
+   },
+   "style_counts": {
+    "factuel": 13,
+    "mixte": 9,
+    "opinion": 4
+   },
+   "blindspot_score": 0.333,
+   "blindspot_for": null,
+   "divergence": 0.738,
+   "category": "économie",
+   "terms_left": [
+    "tva canal",
+    "tva",
+    "cinéma"
+   ],
+   "terms_right": [
+    "assurance",
+    "nouvelle",
+    "sud"
+   ]
+  },
+  {
+   "title": "Le président américain Donald Trump envisagerait une nouvelle série de frappes sur l'Iran",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine",
+   "n_members": 74,
+   "n_sources": 26,
+   "counts": {
+    "left": 4,
+    "centre": 11,
+    "right": 11
+   },
+   "style_counts": {
+    "factuel": 14,
+    "mixte": 8,
+    "opinion": 4
+   },
+   "blindspot_score": 0.467,
+   "blindspot_for": null,
+   "divergence": 0.55,
+   "category": "international",
+   "terms_left": [
+    "ans",
+    "loi",
+    "chine"
+   ],
+   "terms_right": [
+    "frappes",
+    "téhéran",
+    "année"
    ]
   },
   {
@@ -395,39 +485,9 @@
    ]
   },
   {
-   "title": "Remboursement maladie, prix du gaz et du tabac… ce qui change au 1er janvier 2027",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-   "n_members": 71,
-   "n_sources": 26,
-   "counts": {
-    "left": 5,
-    "centre": 11,
-    "right": 10
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 9,
-    "opinion": 4
-   },
-   "blindspot_score": 0.333,
-   "blindspot_for": null,
-   "divergence": 0.73,
-   "category": "économie",
-   "terms_left": [
-    "tva canal",
-    "tva",
-    "cinéma"
-   ],
-   "terms_right": [
-    "er",
-    "assurance",
-    "euros"
-   ]
-  },
-  {
-   "title": "Cyberattaques : Sébastien Lecornu veut \"accélérer\" la sécurisation de l'État face à une vague \"sans précédent\"",
+   "title": "Cyberattaques : la France à la merci des pirates ?",
    "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-chine-une-cyberattaque-dop%C3%A9e-%C3%A0-l-ia-vise-plus-d-une-cinquantaine-de-soci%C3%A9t%C3%A9s",
-   "n_members": 62,
+   "n_members": 64,
    "n_sources": 26,
    "counts": {
     "left": 3,
@@ -441,12 +501,12 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.669,
+   "divergence": 0.722,
    "category": "société",
    "terms_left": [
-    "services",
     "chargée",
-    "france"
+    "numérique",
+    "sécurisation"
    ],
    "terms_right": [
     "sébastien lecornu",
@@ -471,17 +531,17 @@
    },
    "blindspot_score": 0.412,
    "blindspot_for": null,
-   "divergence": 0.684,
+   "divergence": 0.696,
    "category": "économie",
    "terms_left": [
-    "millions spectateurs",
-    "spectateurs",
-    "meilleure année"
+    "meilleure année",
+    "meilleure",
+    "incendies"
    ],
    "terms_right": [
     "ia",
-    "français",
-    "année"
+    "année",
+    "cyberattaques"
    ]
   },
   {
@@ -501,23 +561,23 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.324,
+   "divergence": 0.326,
    "category": "économie",
    "terms_left": [
-    "contrats",
-    "publié",
-    "conseil"
+    "décision",
+    "projet",
+    "budget"
    ],
    "terms_right": [
     "sages",
     "budgets",
-    "état"
+    "budgets état"
    ]
   },
   {
    "title": "DIRECT. \"Aujourd’hui, j’ai peur d’une simple bougie\": une rescapée de l’incendie de Crans-Montana témoigne lors des hommages en Suisse",
    "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/24/incendie-de-crans-montana-un-an-apres-la-dilution-des-responsabilites-au-coeur-de-l-enquete",
-   "n_members": 122,
+   "n_members": 123,
    "n_sources": 25,
    "counts": {
     "left": 4,
@@ -531,7 +591,7 @@
    },
    "blindspot_score": 0.2,
    "blindspot_for": null,
-   "divergence": 0.43,
+   "divergence": 0.425,
    "category": "international",
    "terms_left": [
     "crans-montana an",
@@ -575,9 +635,9 @@
    ]
   },
   {
-   "title": "Camembert, tomme et munster : les fromages français et le gouvernement s’opposent au Farm Bill de Trump qui autorise l’utilisation des noms d’appellations protégées",
+   "title": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
    "url": "https://fr.euronews.com/2026/12/21/le-farm-bill-2026-des-etats-unis-autorise-lusage-generique-de-denominations-dop-italiennes",
-   "n_members": 50,
+   "n_members": 55,
    "n_sources": 25,
    "counts": {
     "left": 3,
@@ -591,12 +651,12 @@
    },
    "blindspot_score": 0.538,
    "blindspot_for": null,
-   "divergence": 0.637,
+   "divergence": 0.658,
    "category": "économie",
    "terms_left": [
     "etats-unis",
     "origine",
-    "protégée"
+    "pays"
    ],
    "terms_right": [
     "camembert",
@@ -711,7 +771,7 @@
    },
    "blindspot_score": -0.111,
    "blindspot_for": null,
-   "divergence": 0.409,
+   "divergence": 0.407,
    "category": "environnement",
    "terms_left": [
     "bilan",
@@ -744,44 +804,14 @@
    "divergence": 0.365,
    "category": "international",
    "terms_left": [
-    "osé pénétrer",
     "pénétrer terrain",
+    "osé pénétrer",
     "pénétrer"
    ],
    "terms_right": [
     "bousculade concert",
     "football",
     "match"
-   ]
-  },
-  {
-   "title": "Le président américain Donald Trump envisagerait une nouvelle série de frappes sur l'Iran",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine",
-   "n_members": 69,
-   "n_sources": 23,
-   "counts": {
-    "left": 4,
-    "centre": 10,
-    "right": 9
-   },
-   "style_counts": {
-    "factuel": 13,
-    "mixte": 6,
-    "opinion": 4
-   },
-   "blindspot_score": 0.385,
-   "blindspot_for": null,
-   "divergence": 0.586,
-   "category": "international",
-   "terms_left": [
-    "loi",
-    "chine",
-    "ans"
-   ],
-   "terms_right": [
-    "iran",
-    "états-unis",
-    "téhéran"
    ]
   },
   {
@@ -801,7 +831,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.603,
+   "divergence": 0.594,
    "category": "politique",
    "terms_left": [
     "fois",
@@ -810,8 +840,8 @@
    ],
    "terms_right": [
     "présidentielle",
-    "place",
-    "politique"
+    "politique",
+    "place"
    ]
   },
   {
@@ -831,7 +861,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.731,
+   "divergence": 0.73,
    "category": "international",
    "terms_left": [
     "politique",
@@ -841,7 +871,7 @@
    "terms_right": [
     "américaines",
     "frappes américaines",
-    "donald"
+    "président"
    ]
   },
   {
@@ -861,23 +891,23 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.778,
+   "divergence": 0.776,
    "category": "international",
    "terms_left": [
     "gaza",
-    "new",
-    "new york"
+    "tués",
+    "israélien"
    ],
    "terms_right": [
     "chine",
     "guerre",
-    "trêve"
+    "états-unis"
    ]
   },
   {
-   "title": "Pourquoi 2027 est l'année idéale pour donner à ses proches",
+   "title": "Bonne nouvelle pour les familles : pourquoi 2027 sera l'année idéale pour donner de l'argent à ses proches",
    "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
-   "n_members": 48,
+   "n_members": 49,
    "n_sources": 23,
    "counts": {
     "left": 2,
@@ -945,16 +975,8 @@
    "blindspot_for": null,
    "divergence": 0.814,
    "category": "international",
-   "terms_left": [
-    "prisonniers guerre",
-    "prisonniers",
-    "russes"
-   ],
-   "terms_right": [
-    "noël",
-    "pape",
-    "léon"
-   ]
+   "terms_left": [],
+   "terms_right": []
   },
   {
    "title": "Présidentielle 2027 : Teddy Riner, la grosse chute ! Le judoka star et candidat à l'élection perd 57 places au classement des personnalités préférées des Français",
@@ -973,7 +995,7 @@
    },
    "blindspot_score": 0.455,
    "blindspot_for": null,
-   "divergence": 0.452,
+   "divergence": 0.451,
    "category": "politique",
    "terms_left": [
     "personnalités",
@@ -982,8 +1004,8 @@
    ],
    "terms_right": [
     "françois",
-    "teddy riner",
-    "teddy"
+    "françois hollande",
+    "hollande"
    ]
   },
   {
@@ -1025,7 +1047,7 @@
    },
    "blindspot_score": 0.5,
    "blindspot_for": null,
-   "divergence": 0.691,
+   "divergence": 0.693,
    "category": "international",
    "terms_left": [
     "dénonce",
@@ -1034,8 +1056,8 @@
    ],
    "terms_right": [
     "jours",
-    "américaine",
-    "américain"
+    "américain",
+    "habitants"
    ]
   },
   {
@@ -1055,7 +1077,7 @@
    },
    "blindspot_score": 0.333,
    "blindspot_for": null,
-   "divergence": 0.752,
+   "divergence": 0.784,
    "category": "culture",
    "terms_left": [
     "films",
@@ -1064,8 +1086,8 @@
    ],
    "terms_right": [
     "français",
-    "marchand",
-    "personnalités"
+    "personnalités",
+    "marchand"
    ]
   },
   {
@@ -1099,33 +1121,33 @@
    ]
   },
   {
-   "title": "Moyen-Orient: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
-   "n_members": 41,
+   "title": "Présidentielle 2027 : les Français, inquiets, font davantage confiance à Marine Le Pen et David Lisnard pour redresser le pays",
+   "url": "https://www.liberation.fr/international/europe/en-italie-le-rapprochement-entre-giorgia-meloni-et-marine-le-pen-divise-lextreme-droite-au-pouvoir-20261227_B3EP6BDHMVHLVD5FFSROUCOGJM/",
+   "n_members": 50,
    "n_sources": 22,
    "counts": {
     "left": 4,
-    "centre": 12,
-    "right": 6
+    "centre": 9,
+    "right": 9
    },
    "style_counts": {
-    "factuel": 14,
-    "mixte": 5,
-    "opinion": 3
+    "factuel": 10,
+    "mixte": 8,
+    "opinion": 4
    },
-   "blindspot_score": 0.2,
+   "blindspot_score": 0.385,
    "blindspot_for": null,
-   "divergence": 0.642,
-   "category": "international",
+   "divergence": 0.747,
+   "category": "politique",
    "terms_left": [
-    "bombardements",
-    "nouvelle",
-    "lancé nouvelle"
+    "europe",
+    "elysée",
+    "pouvoir"
    ],
    "terms_right": [
-    "frappes",
-    "opération",
-    "iraniennes"
+    "français",
+    "présidentielle",
+    "france"
    ]
   },
   {
@@ -1156,36 +1178,6 @@
     "disparition",
     "disparition joy",
     "joy"
-   ]
-  },
-  {
-   "title": "Le service de consultation du plan cadastral victime d’une cyberattaque et d’un vol de données, annonce le ministère de l’Économie",
-   "url": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/",
-   "n_members": 63,
-   "n_sources": 21,
-   "counts": {
-    "left": 2,
-    "centre": 13,
-    "right": 6
-   },
-   "style_counts": {
-    "factuel": 14,
-    "mixte": 6,
-    "opinion": 1
-   },
-   "blindspot_score": 0.5,
-   "blindspot_for": null,
-   "divergence": 0.508,
-   "category": "société",
-   "terms_left": [
-    "nouveau",
-    "victime",
-    "vol"
-   ],
-   "terms_right": [
-    "suspendu",
-    "accès",
-    "site"
    ]
   }
  ]
